@@ -1,7 +1,7 @@
 import type { APIRoute } from 'astro';
 import { videoBySlug, isFree, type Video } from '../../../data/catalogue';
 import { streamFor } from '../../../data/stream';
-import { MEMBERSHIPS_LIVE } from '../../../data/links';
+import { MEMBERSHIPS_LIVE, STREAM_ONLY } from '../../../data/links';
 import { SESSION_COOKIE, sessionKey } from '../../../lib/auth';
 import { membership } from '../../../lib/billing';
 import { streamPlayerUrl, startPlay, BEAT_SECONDS } from '../../../lib/playback';
@@ -20,10 +20,23 @@ export const POST: APIRoute = async ({ params, url, cookies, locals }) => {
 
   const stream = streamFor(video.slug);
   const live = MEMBERSHIPS_LIVE || url.searchParams.get('preview') === 'members';
-  if (!stream || video.kind === 'short') return json({ mode: 'youtube', src: youtube(video) });
-  // Before launch everything plays as before; a video that's only on our site (not YouTube) plays from Stream.
-  if (!live && video.youtubeId) return json({ mode: 'youtube', src: youtube(video) });
-  if (!live) return json({ mode: 'stream', src: await streamPlayerUrl(stream.uid, stream.poster), free: true });
+  if (video.kind === 'short') {
+    return video.youtubeId ? json({ mode: 'youtube', src: youtube(video) }) : json({ mode: 'unavailable' });
+  }
+  if (!stream) {
+    if (!STREAM_ONLY && video.youtubeId) return json({ mode: 'youtube', src: youtube(video) });
+    return json({ mode: 'unavailable' });
+  }
+  // Before launch, videos with a YouTube id play from YouTube unless STREAM_ONLY is enabled.
+  if (!live && !STREAM_ONLY && video.youtubeId) return json({ mode: 'youtube', src: youtube(video) });
+  if (!live) {
+    try {
+      return json({ mode: 'stream', src: await streamPlayerUrl(stream.uid, stream.poster), free: true });
+    } catch (e) {
+      console.error('play failed', video.slug, (e as Error).message);
+      return json({ mode: 'error' }, 500);
+    }
+  }
 
   try {
     if (isFree(video)) return json({ mode: 'stream', src: await streamPlayerUrl(stream.uid, stream.poster), free: true });

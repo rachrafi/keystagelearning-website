@@ -1,9 +1,9 @@
 ---
 import Base from '../layouts/Base.astro';
 import Crumbs from '../components/Crumbs.astro';
-import { topicsFor, videosInTopic, ksLabel } from '../data/catalogue';
+import { subjects, topicsFor, videosInTopic, ksLabel } from '../data/catalogue';
 import { CONTACT_EMAIL, YT_CHANNEL } from '../data/links';
-const list = topicsFor('computing');
+const liveSubjects = subjects.filter((s) => s.live);
 ---
 <Base title="Parents and teachers" description="How to use Key Stage Learning at home and in class, and how each topic maps to the curriculum." active="parents">
   <div class="page-hero">
@@ -16,7 +16,7 @@ const list = topicsFor('computing');
   <section>
     <div class="wrap">
       <div class="grownups-grid">
-        <div class="feature"><div class="ico" aria-hidden="true">🎯</div><h3>Curriculum matched</h3><p>Checked against the England National Curriculum for Computing at KS2 and KS3.</p></div>
+        <div class="feature"><div class="ico" aria-hidden="true">🎯</div><h3>Curriculum matched</h3><p>Checked against the England National Curriculum for Computing, Science and Geography at KS2 and KS3.</p></div>
         <div class="feature"><div class="ico" aria-hidden="true">🛡️</div><h3>Safe by design</h3><p>No ads, no comments and no tracking cookies. Children never need an account.</p></div>
         <div class="feature"><div class="ico" aria-hidden="true">🆓</div><h3>Always free</h3><p>Every lesson is free, at school or at home. Each video has its own short link to share.</p></div>
       </div>
@@ -38,28 +38,36 @@ const list = topicsFor('computing');
       <div class="feature" style="margin-bottom:32px">
         <div class="ico" aria-hidden="true">📋</div>
         <h3>Curriculum map</h3>
-        <p>See every point of the National Curriculum for Computing at KS2 and KS3, and exactly which lessons teach it. Each video page also lists the curriculum points it covers.</p>
+        <p>See every point of the National Curriculum for Computing, Science and Geography at KS2 and KS3, and exactly which lessons teach it. Each video page also lists the curriculum points it covers.</p>
         <p style="margin-top:14px"><a class="btn btn-navy" href="/curriculum/">Open the curriculum map</a></p>
       </div>
       <h2>Topic map</h2>
-      <p class="intro">Every Computing topic and the key stages it covers.</p>
-      <div class="table-scroll">
-        <table class="map">
-          <thead><tr><th>Topic</th><th>Key stages</th><th>Videos</th></tr></thead>
-          <tbody>
-            {list.map((t) => {
-              const vs = videosInTopic(t.id);
-              return (
-                <tr>
-                  <td><a href={`/computing/${t.id}/`}><strong>{t.title}</strong></a></td>
-                  <td>{ksLabel([...new Set(vs.flatMap((v) => v.keyStages))])}</td>
-                  <td>{vs.map((v, i) => <>{i > 0 && ' · '}<a href={`/watch/${v.slug}/`}>{v.title}</a></>)}</td>
-                </tr>
-              );
-            })}
-          </tbody>
-        </table>
-      </div>
+      <p class="intro">Every topic across Computing, Science and Geography, and the key stages each one covers.</p>
+      {liveSubjects.map((s) => {
+        const list = topicsFor(s.id);
+        return (
+          <div style="margin-top:28px">
+            <h3 style="font-size:26px;margin:0 0 12px">{s.name}</h3>
+            <div class="table-scroll">
+              <table class="map">
+                <thead><tr><th>Topic</th><th>Key stages</th><th>Videos</th></tr></thead>
+                <tbody>
+                  {list.map((t) => {
+                    const vs = videosInTopic(t.id);
+                    return (
+                      <tr>
+                        <td><a href={`/${s.id}/${t.id}/`}><strong>{t.title}</strong></a></td>
+                        <td>{ksLabel([...new Set(vs.flatMap((v) => v.keyStages))])}</td>
+                        <td>{vs.map((v, i) => <>{i > 0 && ' · '}<a href={`/watch/${v.slug}/`}>{v.title}</a></>)}</td>
+                      </tr>
+                    );
+                  })}
+                </tbody>
+              </table>
+            </div>
+          </div>
+        );
+      })}
     </div>
   </section>
   <section class="white tight">

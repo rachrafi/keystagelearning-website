@@ -110,10 +110,10 @@ a.stage-card:hover { transform: translateY(-3px); }
 .stage-card .meta { font-weight: 700; font-size: 15px; color: var(--navy); }
 
 /* subjects */
-.subject-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 18px; }
+.subject-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 18px; }
 .subject { border-radius: var(--radius); padding: 24px; background: var(--cream); text-align: center; font-weight: 700; font-size: 19px; border: 3px dashed #d9cfee; color: var(--muted); }
 .subject .ico { width: 72px; height: 72px; margin: 0 auto 12px; border-radius: 50%; display: grid; place-items: center; background: #fff; font-size: 34px; }
-.subject.live { background: var(--navy); color: #fff; border: 3px solid var(--navy); grid-column: span 2; text-align: left; display: flex; gap: 20px; align-items: center; text-decoration: none; }
+.subject.live { background: var(--navy); color: #fff; border: 3px solid var(--navy); text-align: left; display: flex; gap: 20px; align-items: center; text-decoration: none; }
 .subject.live .ico { margin: 0; background: var(--yellow); flex: none; }
 .subject.live p { font-weight: 500; color: #dcd6ff; margin: 4px 0 0; font-size: 17px; }
 .subject.live strong { font-size: 24px; }
@@ -263,7 +263,7 @@ details form { margin-top: 16px; }
 .nc-map { display: grid; grid-template-columns: repeat(auto-fill, minmax(320px, 1fr)); gap: 20px; }
 .nc-point { background: var(--paper); border-radius: var(--radius); padding: 22px 24px; border: 2px solid #e3dcf3; scroll-margin-top: 90px; }
 .nc-point:target { border-color: var(--yellow); box-shadow: 0 0 0 4px rgba(255,209,102,.45); }
-.nc-point h3 { margin: 0 0 6px; font-size: 21px; }
+.nc-point h3, .nc-point h4 { margin: 0 0 6px; font-size: 21px; }
 .nc-point q { display: block; font-size: 15px; color: var(--muted); }
 .nc-point .nc-count { margin: 12px 0 6px; font-weight: 800; font-size: 15px; text-transform: uppercase; letter-spacing: .04em; color: var(--purple); }
 .nc-point ul { margin: 0; padding-left: 18px; display: grid; gap: 6px; }

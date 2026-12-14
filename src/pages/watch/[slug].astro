@@ -4,7 +4,7 @@ import Crumbs from '../../components/Crumbs.astro';
 import Player from '../../components/Player.astro';
 import Curriculum from '../../components/Curriculum.astro';
 import { videos, topicById, subjectById, videosInTopic, videoBySlug, thumb, ksLabel, isFree } from '../../data/catalogue';
-import { MEMBERSHIPS_LIVE } from '../../data/links';
+import { MEMBERSHIPS_LIVE, STREAM_ONLY } from '../../data/links';
 
 export function getStaticPaths() {
   return videos.map((v) => ({ params: { slug: v.slug } }));
@@ -20,10 +20,10 @@ const lesson = video.quizFor ? videoBySlug(video.quizFor) : undefined;
 const ksMain = video.keyStages[0];
 const ytUrl = video.kind === 'short' ? `https://www.youtube.com/shorts/${video.youtubeId}` : `https://www.youtube.com/watch?v=${video.youtubeId}`;
 const free = isFree(video);
-// Once memberships are live, members' videos are no longer linked to YouTube.
-const showYouTube = Boolean(video.youtubeId) && (!MEMBERSHIPS_LIVE || video.kind === 'short');
+// Once memberships or STREAM_ONLY are live, full lessons and quizzes are no longer linked to YouTube.
+const showYouTube = Boolean(video.youtubeId) && ((!MEMBERSHIPS_LIVE && !STREAM_ONLY) || video.kind === 'short');
 const desc = video.kind === 'quiz'
-  ? `${video.fullTitle}. A ${ksLabel(video.keyStages)} Computing quiz video from Key Stage Learning.`
+  ? `${video.fullTitle}. A ${ksLabel(video.keyStages)} ${subject.name} quiz video from Key Stage Learning.`
   : `${video.fullTitle}. A ${!MEMBERSHIPS_LIVE || free ? 'free ' : ''}${ksLabel(video.keyStages)} ${subject.name} lesson from Key Stage Learning.`;
 ---
 <Base title={video.title} description={desc} active={ksMain}>

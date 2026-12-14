@@ -1,5 +1,6 @@
 // The whole video catalogue lives in this file.
 // To add a new video: copy one line in `videos`, change the YouTube id, title, topic and key stages.
+import { STREAM_ONLY } from './links.ts';
 
 export type KeyStage = 'ks2' | 'ks3' | 'gcse';
 export type Kind = 'lesson' | 'quiz' | 'short';
@@ -33,8 +34,11 @@ export interface Subject {
 export const subjects: Subject[] = [
   { id: 'computing', name: 'Computing and IT', icon: '💻', live: true,
     blurb: 'Matched to the England National Curriculum for Computing at KS2 and KS3.' },
+  { id: 'science', name: 'Science', icon: '🧪', live: true,
+    blurb: 'Matched to the England National Curriculum for Science at KS2 and KS3.' },
+  { id: 'geography', name: 'Geography', icon: '🌍', live: true,
+    blurb: 'Matched to the England National Curriculum for Geography at KS2 and KS3.' },
   { id: 'maths', name: 'Maths', icon: '➗', live: false, blurb: 'Coming soon' },
-  { id: 'science', name: 'Science', icon: '🧪', live: false, blurb: 'Coming soon' },
 ];
 
 export interface Topic {
@@ -73,6 +77,8 @@ export const topics: Topic[] = [
     blurb: "Why a robot can't read blocks or English, then high-level and low-level languages, compilers, interpreters and assemblers." },
   { id: 'email-and-working-together', subject: 'computing', twoPart: true, title: 'Email and Working Together Online',
     blurb: "Send a proper email and work on a project together online with Selma and Zoe, then shared documents, version history and teamwork with Aaliyah's Penguin Times team." },
+  { id: 'binary-maths-and-hexadecimal', subject: 'computing', twoPart: true, title: 'Binary Maths and Hexadecimal',
+    blurb: "Count in binary with Selma's secret lamp code, then tackle binary addition, overflow and hexadecimal in Aaliyah's game score challenge." },
   { id: 'the-internet', subject: 'computing', title: 'The Internet',
     blurb: 'How the internet works: addresses, packets, servers, the padlock and the cloud.' },
   { id: 'online-safety', subject: 'computing', title: 'Online Safety',
@@ -81,12 +87,60 @@ export const topics: Topic[] = [
     blurb: 'Inside a computer, binary, logic, databases, smart devices and AI.' },
   { id: 'thinking-and-coding', subject: 'computing', title: 'Thinking and Coding',
     blurb: 'Algorithms, computational thinking, first steps in code, and secret codes.' },
+
+  // Science — Physics
+  { id: 'electricity', subject: 'science', twoPart: true, title: 'Electricity',
+    blurb: "Build simple circuits, switches and conductors in Selma's Lighthouse Circuit, then current, voltage, resistance and electromagnets in Aaliyah's Magnet Crane." },
+  { id: 'sound', subject: 'science', twoPart: true, title: 'Sound',
+    blurb: "Explore vibrations, pitch and volume in Selma's Sound Lab, then sound waves, frequency, amplitude and echoes in Aaliyah's Echo Sounder." },
+  { id: 'light', subject: 'science', twoPart: true, title: 'Light',
+    blurb: "Discover shadows, reflection and straight-line rays in Selma's Shadow Puppet Show, then refraction, lenses, colour and the eye in Aaliyah's Pinhole Camera." },
+  { id: 'forces-and-magnets', subject: 'science', twoPart: true, title: 'Forces and Magnets',
+    blurb: "Test friction, magnets, gravity and simple machines at Selma's Model Fairground, then speed, balanced forces, drag and pressure in Aaliyah's Raft Race." },
+  { id: 'earth-and-space', subject: 'science', twoPart: true, title: 'Earth and Space',
+    blurb: "Explore the Sun, Earth, Moon and planets in Selma's Model Solar System, then seasons, gravity, stars and galaxies in Aaliyah's Night at the Observatory." },
+  { id: 'energy', subject: 'science', title: 'Energy',
+    blurb: "Energy stores, transfers, power, electricity costs and renewable resources in Aaliyah's Eco Challenge." },
+
+  // Science — Chemistry
+  { id: 'states-of-matter', subject: 'science', twoPart: true, title: 'States of Matter',
+    blurb: "Solids, liquids, gases and the water cycle at Selma's Ice Lolly Stall, then the particle model, diffusion, gas pressure and density in Aaliyah's Hot Air Balloon." },
+  { id: 'materials', subject: 'science', twoPart: true, title: 'Materials',
+    blurb: "Choose materials by hardness, conductivity and magnetism in Selma's Reading Den, then atoms, elements, compounds and the periodic table in Aaliyah's Phone Recycling Mission." },
+  { id: 'mixtures-and-dissolving', subject: 'science', twoPart: true, title: 'Mixtures and Dissolving',
+    blurb: "Dissolving, sieving, filtering and evaporating in Pengbot's Big Mix-Up, then pure substances, distillation and chromatography in Aaliyah's Clean Water Challenge." },
+  { id: 'changing-materials', subject: 'science', twoPart: true, title: 'Changing Materials',
+    blurb: "Reversible and irreversible changes in Selma's Surprise Cake, then chemical reactions, acids, alkalis and word equations in Aaliyah's Mystery Powders." },
+  { id: 'rocks-soil-and-our-planet', subject: 'science', twoPart: true, title: 'Rocks, Soil and Our Planet',
+    blurb: "Rocks, fossils and soil on Selma's Fossil Hunt, then the rock cycle, Earth's structure, carbon cycle and climate change at Aaliyah's Planet Exhibition." },
+
+  // Science — Biology
+  { id: 'plants', subject: 'science', twoPart: true, title: 'Plants',
+    blurb: "Roots, stems, pollination and seed dispersal in Selma's Sunflower Race, then photosynthesis, leaf structure and plant reproduction in Aaliyah's Greenhouse Challenge." },
+  { id: 'food-and-digestion', subject: 'science', twoPart: true, title: 'Food and Digestion',
+    blurb: "Nutrition, teeth and the digestive system at Selma's Super Picnic, then balanced diets, enzymes and gut bacteria in Aaliyah's Fuel Lab." },
+  { id: 'skeletons-and-muscles', subject: 'science', twoPart: true, title: 'Skeletons and Muscles',
+    blurb: "Skeletons and muscles for support and movement on Selma's Museum Adventure, then bones, joints and antagonistic muscle pairs in Aaliyah's Sports Lab." },
+  { id: 'heart-lungs-and-healthy-living', subject: 'science', twoPart: true, title: 'Heart, Lungs and Healthy Living',
+    blurb: "The heart, blood vessels and healthy choices on Selma's Sports Day, then gas exchange, respiration and lifestyle choices at Aaliyah's Fun Run." },
+  { id: 'living-things-and-cells', subject: 'science', twoPart: true, title: 'Living Things and Cells',
+    blurb: "Classification keys and grouping living things on Selma's Bug Hunt, then microscopes, animal and plant cells and organ systems in Aaliyah's Microscope Mystery." },
+  { id: 'food-chains-and-habitats', subject: 'science', twoPart: true, title: 'Food Chains and Habitats',
+    blurb: "Producers, predators, prey and changing habitats in Selma's Wildlife Garden, then food webs, interdependence and ecosystems on Aaliyah's Lake Survey." },
+  { id: 'life-cycles-and-growing-up', subject: 'science', twoPart: true, title: 'Life Cycles and Growing Up',
+    blurb: "Animal life cycles and growing up in Selma's Nature Diary, then plant reproduction, pollination, seeds and clones in Seeds, Clones and Spreading Out." },
+  { id: 'evolution-and-inheritance', subject: 'science', twoPart: true, title: 'Evolution and Inheritance',
+    blurb: "Fossils, inherited traits and adaptation on Selma's Adaptation Trail, then DNA, genes, natural selection and seed vaults on Aaliyah's Seed Vault Mission." },
+
+  // Geography
+  { id: 'maps-compass-and-grid-references', subject: 'geography', twoPart: true, title: 'Maps, Compass and Grid References',
+    blurb: "Compass points, OS symbols and grid references on Selma's Orienteering Adventure, then contour lines, scale, satellite imagery and GIS on Aaliyah's GIS Field Survey." },
+  { id: 'our-world', subject: 'geography', twoPart: true, title: 'Our World: Latitude, Longitude and Regions',
+    blurb: "Continents, oceans, latitude, longitude, tropics and time zones on Selma's Around-the-World Flight." },
 ];
 
-/** Topics that are written or filmed but not on YouTube yet. Shown as "coming soon". */
-export const comingSoon: { subject: string; title: string }[] = [
-  { subject: 'computing', title: 'Binary Maths and Hexadecimal' },
-];
+/** Topics that are written or filmed but not live yet. Shown as "coming soon". */
+export const comingSoon: { subject: string; title: string }[] = [];
 
 export interface Video {
   /** '' while a video is only on our own site (not on YouTube) */
@@ -172,6 +226,10 @@ export const videos: Video[] = [
   v('', 'selma-and-zoes-penguin-project', "Selma and Zoe's Penguin Project", "Email and Working Together Online (Part 1): Selma and Zoe's Penguin Project", 'email-and-working-together', ['ks2'], 'lesson', 1),
   v('', 'aaliyahs-penguin-times-team', "Aaliyah's Penguin Times Team", "Email and Working Together Online (Part 2): Aaliyah's Penguin Times Team", 'email-and-working-together', ['ks3'], 'lesson', 2),
 
+  // Binary Maths and Hexadecimal
+  v('', 'selmas-secret-lamp-code', "Selma's Secret Lamp Code", "Binary Maths and Hexadecimal (Part 1): Selma's Secret Lamp Code", 'binary-maths-and-hexadecimal', ['ks2'], 'lesson', 1),
+  v('', 'aaliyahs-score-goes-back-to-zero', "Aaliyah's Score Goes Back to Zero", "Binary Maths and Hexadecimal (Part 2): Aaliyah's Score Goes Back to Zero", 'binary-maths-and-hexadecimal', ['ks3'], 'lesson', 2),
+
   // Networks
   v('x3e-MBmUvjE', 'pengbot-connects-penguin-school', 'Pengbot Connects Penguin School', 'Networks (Part 1): Pengbot Connects Penguin School', 'networks', ['ks2'], 'lesson', 1),
   v('jKL2YtCpV5E', 'networks-part-1-quiz', 'Networks Part 1: Bonus Quiz', 'Networks (Part 1): Bonus Quiz, 20 Questions', 'networks', ['ks2'], 'quiz', 1, 'pengbot-connects-penguin-school'),
@@ -217,10 +275,138 @@ export const videos: Video[] = [
   v('PfI6IpVir5g', 'pengbots-sports-day', "Computational Thinking: Pengbot's Sports Day", "Computational Thinking: Pengbot's Sports Day", 'thinking-and-coding', ['ks2', 'ks3']),
   v('EJWU5xTzBXs', 'pengbot-learns-to-code', 'Programming: Pengbot Learns to Code', 'Programming: Pengbot Learns to Code', 'thinking-and-coding', ['ks2', 'ks3']),
   v('_SEH7yVx70Y', 'sneaky-sid-and-the-surprise-party', 'Secret Codes: Sneaky Sid and the Surprise Party', 'Secret Codes: Sneaky Sid and the Surprise Party', 'thinking-and-coding', ['ks2', 'ks3']),
+
+  // ---------- SCIENCE ----------
+  // Electricity
+  v('', 'selmas-lighthouse-circuit', "Selma's Lighthouse Circuit", "Electricity (Part 1): Selma's Lighthouse Circuit", 'electricity', ['ks2'], 'lesson', 1),
+  v('', 'electricity-part-1-quiz', 'Electricity Part 1: Bonus Quiz', 'Electricity (Part 1): Bonus Quiz, 20 Questions', 'electricity', ['ks2'], 'quiz', 1, 'selmas-lighthouse-circuit'),
+  v('', 'aaliyahs-magnet-crane', "Aaliyah's Magnet Crane", "Electricity (Part 2): Aaliyah's Magnet Crane", 'electricity', ['ks3'], 'lesson', 2),
+  v('', 'electricity-part-2-quiz', 'Electricity Part 2: Bonus Quiz', 'Electricity (Part 2): Bonus Quiz, 20 Questions', 'electricity', ['ks3'], 'quiz', 2, 'aaliyahs-magnet-crane'),
+
+  // Sound
+  v('', 'selmas-sound-lab', "Selma's Sound Lab", "Sound (Part 1): Selma's Sound Lab", 'sound', ['ks2'], 'lesson', 1),
+  v('', 'sound-part-1-quiz', 'Sound Part 1: Bonus Quiz', 'Sound (Part 1): Bonus Quiz, 20 Questions', 'sound', ['ks2'], 'quiz', 1, 'selmas-sound-lab'),
+  v('', 'aaliyahs-echo-sounder', "Aaliyah's Echo Sounder", "Sound (Part 2): Aaliyah's Echo Sounder", 'sound', ['ks3'], 'lesson', 2),
+  v('', 'sound-part-2-quiz', 'Sound Part 2: Bonus Quiz', 'Sound (Part 2): Bonus Quiz, 20 Questions', 'sound', ['ks3'], 'quiz', 2, 'aaliyahs-echo-sounder'),
+
+  // Light
+  v('', 'selmas-shadow-puppet-show', "Selma's Shadow Puppet Show", "Light (Part 1): Selma's Shadow Puppet Show", 'light', ['ks2'], 'lesson', 1),
+  v('', 'light-part-1-quiz', 'Light Part 1: Bonus Quiz', 'Light (Part 1): Bonus Quiz, 20 Questions', 'light', ['ks2'], 'quiz', 1, 'selmas-shadow-puppet-show'),
+  v('', 'aaliyahs-pinhole-camera', "Aaliyah's Pinhole Camera", "Light (Part 2): Aaliyah's Pinhole Camera", 'light', ['ks3'], 'lesson', 2),
+  v('', 'light-part-2-quiz', 'Light Part 2: Bonus Quiz', 'Light (Part 2): Bonus Quiz, 20 Questions', 'light', ['ks3'], 'quiz', 2, 'aaliyahs-pinhole-camera'),
+
+  // Forces and Magnets
+  v('', 'selmas-model-fairground', "Selma's Model Fairground", "Forces and Magnets (Part 1): Selma's Model Fairground", 'forces-and-magnets', ['ks2'], 'lesson', 1),
+  v('', 'forces-and-magnets-part-1-quiz', 'Forces and Magnets Part 1: Bonus Quiz', 'Forces and Magnets (Part 1): Bonus Quiz, 20 Questions', 'forces-and-magnets', ['ks2'], 'quiz', 1, 'selmas-model-fairground'),
+  v('', 'aaliyahs-raft-race', "Aaliyah's Raft Race", "Forces and Magnets (Part 2): Aaliyah's Raft Race", 'forces-and-magnets', ['ks3'], 'lesson', 2),
+  v('', 'forces-and-magnets-part-2-quiz', 'Forces and Magnets Part 2: Bonus Quiz', 'Forces and Magnets (Part 2): Bonus Quiz, 20 Questions', 'forces-and-magnets', ['ks3'], 'quiz', 2, 'aaliyahs-raft-race'),
+
+  // Earth and Space
+  v('', 'selmas-model-solar-system', "Selma's Model Solar System", "Earth and Space (Part 1): Selma's Model Solar System", 'earth-and-space', ['ks2'], 'lesson', 1),
+  v('', 'earth-and-space-part-1-quiz', 'Earth and Space Part 1: Bonus Quiz', 'Earth and Space (Part 1): Bonus Quiz, 20 Questions', 'earth-and-space', ['ks2'], 'quiz', 1, 'selmas-model-solar-system'),
+  v('', 'aaliyahs-night-at-the-observatory', "Aaliyah's Night at the Observatory", "Earth and Space (Part 2): Aaliyah's Night at the Observatory", 'earth-and-space', ['ks3'], 'lesson', 2),
+  v('', 'earth-and-space-part-2-quiz', 'Earth and Space Part 2: Bonus Quiz', 'Earth and Space (Part 2): Bonus Quiz, 20 Questions', 'earth-and-space', ['ks3'], 'quiz', 2, 'aaliyahs-night-at-the-observatory'),
+
+  // Energy
+  v('', 'aaliyahs-eco-challenge', "Aaliyah's Eco Challenge", "Energy: Aaliyah's Eco Challenge", 'energy', ['ks3'], 'lesson'),
+  v('', 'energy-quiz', 'Energy: Bonus Quiz', 'Energy: Bonus Quiz, 20 Questions', 'energy', ['ks3'], 'quiz', undefined, 'aaliyahs-eco-challenge'),
+
+  // States of Matter
+  v('', 'selmas-ice-lolly-stall', "Selma's Ice Lolly Stall", "States of Matter (Part 1): Selma's Ice Lolly Stall", 'states-of-matter', ['ks2'], 'lesson', 1),
+  v('', 'states-of-matter-part-1-quiz', 'States of Matter Part 1: Bonus Quiz', 'States of Matter (Part 1): Bonus Quiz, 20 Questions', 'states-of-matter', ['ks2'], 'quiz', 1, 'selmas-ice-lolly-stall'),
+  v('', 'aaliyahs-hot-air-balloon', "Aaliyah's Hot Air Balloon", "States of Matter (Part 2): Aaliyah's Hot Air Balloon", 'states-of-matter', ['ks3'], 'lesson', 2),
+  v('', 'states-of-matter-part-2-quiz', 'States of Matter Part 2: Bonus Quiz', 'States of Matter (Part 2): Bonus Quiz, 20 Questions', 'states-of-matter', ['ks3'], 'quiz', 2, 'aaliyahs-hot-air-balloon'),
+
+  // Materials
+  v('', 'selmas-reading-den', "Selma's Reading Den", "Materials (Part 1): Selma's Reading Den", 'materials', ['ks2'], 'lesson', 1),
+  v('', 'materials-part-1-quiz', 'Materials Part 1: Bonus Quiz', 'Materials (Part 1): Bonus Quiz, 20 Questions', 'materials', ['ks2'], 'quiz', 1, 'selmas-reading-den'),
+  v('', 'aaliyahs-phone-recycling-mission', "Aaliyah's Phone Recycling Mission", "Materials (Part 2): Aaliyah's Phone Recycling Mission", 'materials', ['ks3'], 'lesson', 2),
+  v('', 'materials-part-2-quiz', 'Materials Part 2: Bonus Quiz', 'Materials (Part 2): Bonus Quiz, 20 Questions', 'materials', ['ks3'], 'quiz', 2, 'aaliyahs-phone-recycling-mission'),
+
+  // Mixtures and Dissolving
+  v('', 'pengbots-big-mix-up', "Pengbot's Big Mix-Up", "Mixtures and Dissolving (Part 1): Pengbot's Big Mix-Up", 'mixtures-and-dissolving', ['ks2'], 'lesson', 1),
+  v('', 'mixtures-and-dissolving-part-1-quiz', 'Mixtures and Dissolving Part 1: Bonus Quiz', 'Mixtures and Dissolving (Part 1): Bonus Quiz, 20 Questions', 'mixtures-and-dissolving', ['ks2'], 'quiz', 1, 'pengbots-big-mix-up'),
+  v('', 'aaliyahs-clean-water-challenge', "Aaliyah's Clean Water Challenge", "Mixtures and Dissolving (Part 2): Aaliyah's Clean Water Challenge", 'mixtures-and-dissolving', ['ks3'], 'lesson', 2),
+  v('', 'mixtures-and-dissolving-part-2-quiz', 'Mixtures and Dissolving Part 2: Bonus Quiz', 'Mixtures and Dissolving (Part 2): Bonus Quiz, 20 Questions', 'mixtures-and-dissolving', ['ks3'], 'quiz', 2, 'aaliyahs-clean-water-challenge'),
+
+  // Changing Materials
+  v('', 'selmas-surprise-cake', "Selma's Surprise Cake", "Changing Materials (Part 1): Selma's Surprise Cake", 'changing-materials', ['ks2'], 'lesson', 1),
+  v('', 'changing-materials-part-1-quiz', 'Changing Materials Part 1: Bonus Quiz', 'Changing Materials (Part 1): Bonus Quiz, 20 Questions', 'changing-materials', ['ks2'], 'quiz', 1, 'selmas-surprise-cake'),
+  v('', 'aaliyahs-mystery-powders', "Aaliyah's Mystery Powders", "Changing Materials (Part 2): Aaliyah's Mystery Powders", 'changing-materials', ['ks3'], 'lesson', 2),
+  v('', 'changing-materials-part-2-quiz', 'Changing Materials Part 2: Bonus Quiz', 'Changing Materials (Part 2): Bonus Quiz, 20 Questions', 'changing-materials', ['ks3'], 'quiz', 2, 'aaliyahs-mystery-powders'),
+
+  // Rocks, Soil and Our Planet
+  v('', 'selmas-fossil-hunt', "Selma's Fossil Hunt", "Rocks, Soil and Our Planet (Part 1): Selma's Fossil Hunt", 'rocks-soil-and-our-planet', ['ks2'], 'lesson', 1),
+  v('', 'rocks-soil-and-our-planet-part-1-quiz', 'Rocks, Soil and Our Planet Part 1: Bonus Quiz', 'Rocks, Soil and Our Planet (Part 1): Bonus Quiz, 20 Questions', 'rocks-soil-and-our-planet', ['ks2'], 'quiz', 1, 'selmas-fossil-hunt'),
+  v('', 'aaliyahs-planet-exhibition', "Aaliyah's Planet Exhibition", "Rocks, Soil and Our Planet (Part 2): Aaliyah's Planet Exhibition", 'rocks-soil-and-our-planet', ['ks3'], 'lesson', 2),
+  v('', 'rocks-soil-and-our-planet-part-2-quiz', 'Rocks, Soil and Our Planet Part 2: Bonus Quiz', 'Rocks, Soil and Our Planet (Part 2): Bonus Quiz, 20 Questions', 'rocks-soil-and-our-planet', ['ks3'], 'quiz', 2, 'aaliyahs-planet-exhibition'),
+
+  // Plants
+  v('', 'selmas-sunflower-race', "Selma's Sunflower Race", "Plants (Part 1): Selma's Sunflower Race", 'plants', ['ks2'], 'lesson', 1),
+  v('', 'plants-part-1-quiz', 'Plants Part 1: Bonus Quiz', 'Plants (Part 1): Bonus Quiz, 20 Questions', 'plants', ['ks2'], 'quiz', 1, 'selmas-sunflower-race'),
+  v('', 'aaliyahs-greenhouse-challenge', "Aaliyah's Greenhouse Challenge", "Plants (Part 2): Aaliyah's Greenhouse Challenge", 'plants', ['ks3'], 'lesson', 2),
+  v('', 'plants-part-2-quiz', 'Plants Part 2: Bonus Quiz', 'Plants (Part 2): Bonus Quiz, 20 Questions', 'plants', ['ks3'], 'quiz', 2, 'aaliyahs-greenhouse-challenge'),
+
+  // Food and Digestion
+  v('', 'selmas-super-picnic', "Selma's Super Picnic", "Food and Digestion (Part 1): Selma's Super Picnic", 'food-and-digestion', ['ks2'], 'lesson', 1),
+  v('', 'food-and-digestion-part-1-quiz', 'Food and Digestion Part 1: Bonus Quiz', 'Food and Digestion (Part 1): Bonus Quiz, 20 Questions', 'food-and-digestion', ['ks2'], 'quiz', 1, 'selmas-super-picnic'),
+  v('', 'aaliyahs-fuel-lab', "Aaliyah's Fuel Lab", "Food and Digestion (Part 2): Aaliyah's Fuel Lab", 'food-and-digestion', ['ks3'], 'lesson', 2),
+  v('', 'food-and-digestion-part-2-quiz', 'Food and Digestion Part 2: Bonus Quiz', 'Food and Digestion (Part 2): Bonus Quiz, 20 Questions', 'food-and-digestion', ['ks3'], 'quiz', 2, 'aaliyahs-fuel-lab'),
+
+  // Skeletons and Muscles
+  v('', 'selmas-museum-adventure', "Selma's Museum Adventure", "Skeletons and Muscles (Part 1): Selma's Museum Adventure", 'skeletons-and-muscles', ['ks2'], 'lesson', 1),
+  v('', 'skeletons-and-muscles-part-1-quiz', 'Skeletons and Muscles Part 1: Bonus Quiz', 'Skeletons and Muscles (Part 1): Bonus Quiz, 20 Questions', 'skeletons-and-muscles', ['ks2'], 'quiz', 1, 'selmas-museum-adventure'),
+  v('', 'aaliyahs-sports-lab', "Aaliyah's Sports Lab", "Skeletons and Muscles (Part 2): Aaliyah's Sports Lab", 'skeletons-and-muscles', ['ks3'], 'lesson', 2),
+  v('', 'skeletons-and-muscles-part-2-quiz', 'Skeletons and Muscles Part 2: Bonus Quiz', 'Skeletons and Muscles (Part 2): Bonus Quiz, 20 Questions', 'skeletons-and-muscles', ['ks3'], 'quiz', 2, 'aaliyahs-sports-lab'),
+
+  // Heart, Lungs and Healthy Living
+  v('', 'selmas-sports-day', "Selma's Sports Day", "Heart, Lungs and Healthy Living (Part 1): Selma's Sports Day", 'heart-lungs-and-healthy-living', ['ks2'], 'lesson', 1),
+  v('', 'heart-lungs-and-healthy-living-part-1-quiz', 'Heart, Lungs and Healthy Living Part 1: Bonus Quiz', 'Heart, Lungs and Healthy Living (Part 1): Bonus Quiz, 20 Questions', 'heart-lungs-and-healthy-living', ['ks2'], 'quiz', 1, 'selmas-sports-day'),
+  v('', 'aaliyahs-fun-run', "Aaliyah's Fun Run", "Heart, Lungs and Healthy Living (Part 2): Aaliyah's Fun Run", 'heart-lungs-and-healthy-living', ['ks3'], 'lesson', 2),
+  v('', 'heart-lungs-and-healthy-living-part-2-quiz', 'Heart, Lungs and Healthy Living Part 2: Bonus Quiz', 'Heart, Lungs and Healthy Living (Part 2): Bonus Quiz, 20 Questions', 'heart-lungs-and-healthy-living', ['ks3'], 'quiz', 2, 'aaliyahs-fun-run'),
+
+  // Living Things and Cells
+  v('', 'selmas-bug-hunt', "Selma's Bug Hunt", "Living Things and Cells (Part 1): Selma's Bug Hunt", 'living-things-and-cells', ['ks2'], 'lesson', 1),
+  v('', 'living-things-and-cells-part-1-quiz', 'Living Things and Cells Part 1: Bonus Quiz', 'Living Things and Cells (Part 1): Bonus Quiz, 20 Questions', 'living-things-and-cells', ['ks2'], 'quiz', 1, 'selmas-bug-hunt'),
+  v('', 'aaliyahs-microscope-mystery', "Aaliyah's Microscope Mystery", "Living Things and Cells (Part 2): Aaliyah's Microscope Mystery", 'living-things-and-cells', ['ks3'], 'lesson', 2),
+  v('', 'living-things-and-cells-part-2-quiz', 'Living Things and Cells Part 2: Bonus Quiz', 'Living Things and Cells (Part 2): Bonus Quiz, 20 Questions', 'living-things-and-cells', ['ks3'], 'quiz', 2, 'aaliyahs-microscope-mystery'),
+
+  // Food Chains and Habitats
+  v('', 'selmas-wildlife-garden', "Selma's Wildlife Garden", "Food Chains and Habitats (Part 1): Selma's Wildlife Garden", 'food-chains-and-habitats', ['ks2'], 'lesson', 1),
+  v('', 'food-chains-and-habitats-part-1-quiz', 'Food Chains and Habitats Part 1: Bonus Quiz', 'Food Chains and Habitats (Part 1): Bonus Quiz, 20 Questions', 'food-chains-and-habitats', ['ks2'], 'quiz', 1, 'selmas-wildlife-garden'),
+  v('', 'aaliyahs-lake-survey', "Aaliyah's Lake Survey", "Food Chains and Habitats (Part 2): Aaliyah's Lake Survey", 'food-chains-and-habitats', ['ks3'], 'lesson', 2),
+  v('', 'food-chains-and-habitats-part-2-quiz', 'Food Chains and Habitats Part 2: Bonus Quiz', 'Food Chains and Habitats (Part 2): Bonus Quiz, 20 Questions', 'food-chains-and-habitats', ['ks3'], 'quiz', 2, 'aaliyahs-lake-survey'),
+
+  // Life Cycles and Growing Up
+  v('', 'selmas-nature-diary', "Selma's Nature Diary", "Life Cycles and Growing Up (Part 1): Selma's Nature Diary", 'life-cycles-and-growing-up', ['ks2'], 'lesson', 1),
+  v('', 'life-cycles-and-growing-up-part-1-quiz', 'Life Cycles and Growing Up Part 1: Bonus Quiz', 'Life Cycles and Growing Up (Part 1): Bonus Quiz, 20 Questions', 'life-cycles-and-growing-up', ['ks2'], 'quiz', 1, 'selmas-nature-diary'),
+  v('', 'seeds-clones-and-spreading-out', 'Seeds, Clones and Spreading Out', 'Life Cycles and Growing Up (Part 2): Seeds, Clones and Spreading Out', 'life-cycles-and-growing-up', ['ks3'], 'lesson', 2),
+  v('', 'life-cycles-and-growing-up-part-2-quiz', 'Life Cycles and Growing Up Part 2: Bonus Quiz', 'Life Cycles and Growing Up (Part 2): Bonus Quiz, 20 Questions', 'life-cycles-and-growing-up', ['ks3'], 'quiz', 2, 'seeds-clones-and-spreading-out'),
+
+  // Evolution and Inheritance
+  v('', 'selmas-adaptation-trail', "Selma's Adaptation Trail", "Evolution and Inheritance (Part 1): Selma's Adaptation Trail", 'evolution-and-inheritance', ['ks2'], 'lesson', 1),
+  v('', 'evolution-and-inheritance-part-1-quiz', 'Evolution and Inheritance Part 1: Bonus Quiz', 'Evolution and Inheritance (Part 1): Bonus Quiz, 20 Questions', 'evolution-and-inheritance', ['ks2'], 'quiz', 1, 'selmas-adaptation-trail'),
+  v('', 'aaliyahs-seed-vault-mission', "Aaliyah's Seed Vault Mission", "Evolution and Inheritance (Part 2): Aaliyah's Seed Vault Mission", 'evolution-and-inheritance', ['ks3'], 'lesson', 2),
+  v('', 'evolution-and-inheritance-part-2-quiz', 'Evolution and Inheritance Part 2: Bonus Quiz', 'Evolution and Inheritance (Part 2): Bonus Quiz, 20 Questions', 'evolution-and-inheritance', ['ks3'], 'quiz', 2, 'aaliyahs-seed-vault-mission'),
+
+  // ---------- GEOGRAPHY ----------
+  // Maps, Compass and Grid References
+  v('', 'selmas-orienteering-adventure', "Selma's Orienteering Adventure", "Maps, Compass and Grid References (Part 1): Selma's Orienteering Adventure", 'maps-compass-and-grid-references', ['ks2'], 'lesson', 1),
+  v('', 'maps-compass-and-grid-references-part-1-quiz', 'Maps, Compass and Grid References Part 1: Bonus Quiz', 'Maps, Compass and Grid References (Part 1): Bonus Quiz, 20 Questions', 'maps-compass-and-grid-references', ['ks2'], 'quiz', 1, 'selmas-orienteering-adventure'),
+  v('', 'aaliyahs-gis-field-survey', "Aaliyah's GIS Field Survey", "Maps, Compass and Grid References (Part 2): Aaliyah's GIS Field Survey", 'maps-compass-and-grid-references', ['ks3'], 'lesson', 2),
+  v('', 'maps-compass-and-grid-references-part-2-quiz', 'Maps, Compass and Grid References Part 2: Bonus Quiz', 'Maps, Compass and Grid References (Part 2): Bonus Quiz, 20 Questions', 'maps-compass-and-grid-references', ['ks3'], 'quiz', 2, 'aaliyahs-gis-field-survey'),
+
+  // Our World: Latitude, Longitude and Regions
+  v('', 'selmas-around-the-world-flight', "Selma's Around-the-World Flight", "Our World: Latitude, Longitude and Regions (Part 1): Selma's Around-the-World Flight", 'our-world', ['ks2'], 'lesson', 1),
+  v('', 'our-world-part-1-quiz', 'Our World Part 1: Bonus Quiz', 'Our World: Latitude, Longitude and Regions (Part 1): Bonus Quiz, 20 Questions', 'our-world', ['ks2'], 'quiz', 1, 'selmas-around-the-world-flight'),
 ];
 
-// Newest uploads first, in the order YouTube lists them.
+// Newest videos first.
 export const newestFirst: string[] = [
+  'selmas-around-the-world-flight', 'aaliyahs-gis-field-survey', 'selmas-orienteering-adventure',
+  'aaliyahs-seed-vault-mission', 'selmas-adaptation-trail', 'seeds-clones-and-spreading-out',
+  'selmas-nature-diary', 'aaliyahs-lake-survey', 'selmas-wildlife-garden',
+  'aaliyahs-score-goes-back-to-zero', 'selmas-secret-lamp-code',
   'one-job-three-languages', 'aaliyahs-game-goes-pocket-sized', 'selmas-robot-translator',
   'aaliyah-and-the-data-detectives', 'selmas-fair-tech-mission', 'aaliyah-takes-back-control', 'selmas-screen-time-balance',
   'cyber-security-part-2-quiz', 'aaliyah-defends-the-penguin-times', 'cyber-security-part-1-quiz', 'selmas-safety-shield',
@@ -240,11 +426,14 @@ export const videosInTopic = (topicId: string) => videos.filter((x) => x.topic =
 export const topicsFor = (subjectId: string, ks?: KeyStage) =>
   topics.filter((t) => t.subject === subjectId && (!ks || videosInTopic(t.id).some((x) => x.keyStages.includes(ks))));
 export const ksLabel = (ks: KeyStage[]) => ks.map((k) => k.toUpperCase()).join(' & ');
-/** YouTube's picture while a video is on YouTube, otherwise our own poster. */
-export const thumb = (v: Video) => (v.youtubeId ? `https://i.ytimg.com/vi/${v.youtubeId}/hqdefault.jpg` : `/posters/${v.slug}.jpg`);
+/** YouTube's picture while a video plays from YouTube, otherwise our own Stream poster. */
+export const thumb = (v: Video) =>
+  v.youtubeId && (!STREAM_ONLY || v.kind === 'short') ? `https://i.ytimg.com/vi/${v.youtubeId}/hqdefault.jpg` : `/posters/${v.slug}.jpg`;
 export const quizzes = videos.filter((x) => x.kind === 'quiz');
 export const lessonCount = (subjectId: string) =>
   videos.filter((x) => topicById(x.topic).subject === subjectId && x.kind !== 'quiz').length;
+export const quizCount = (subjectId: string) =>
+  videos.filter((x) => topicById(x.topic).subject === subjectId && x.kind === 'quiz').length;
 
 // ---------- memberships ----------
 /** Free for everyone: every Short, every Online Safety lesson, and the first lesson of each topic. */

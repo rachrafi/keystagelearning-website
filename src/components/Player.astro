@@ -3,12 +3,15 @@
 // a free video or a member gets Cloudflare Stream (or YouTube while memberships are off);
 // anyone else is told how to watch (sign in / join).
 import { type Video, thumb, isFree } from '../data/catalogue';
-import { MEMBERSHIPS_LIVE } from '../data/links';
+import { MEMBERSHIPS_LIVE, STREAM_ONLY } from '../data/links';
 interface Props { video: Video }
 const { video } = Astro.props;
 const free = isFree(video);
+const usesYouTube = Boolean(video.youtubeId) && (!MEMBERSHIPS_LIVE && (!STREAM_ONLY || video.kind === 'short'));
 const note = !MEMBERSHIPS_LIVE
-  ? 'The video plays from YouTube when you press play. Captions are switched on.'
+  ? usesYouTube
+    ? 'The video plays from YouTube when you press play. Captions are switched on.'
+    : 'Free to watch. Captions are switched on.'
   : free ? 'Free to watch. Captions are switched on.' : 'For members. Captions are switched on.';
 ---
 <div class:list={['player', { short: video.kind === 'short' }]} data-slug={video.slug} data-title={video.fullTitle}>
@@ -20,7 +23,7 @@ const note = !MEMBERSHIPS_LIVE
 <p class="player-note" data-pagefind-ignore>{note}</p>
 
 <script>
-  type Answer = { mode: 'youtube' | 'stream' | 'signin' | 'join' | 'busy' | 'error' | 'missing'; src?: string; beat?: number };
+  type Answer = { mode: 'youtube' | 'stream' | 'signin' | 'join' | 'busy' | 'unavailable' | 'error' | 'missing'; src?: string; beat?: number };
 
   const message = (p: HTMLElement, title: string, text: string, buttons: [string, string][]) => {
     const box = document.createElement('div');
@@ -77,6 +80,8 @@ const note = !MEMBERSHIPS_LIVE
       } else if (answer.mode === 'busy') {
         message(p, 'Already playing on 2 devices', 'Your membership can play on 2 devices at the same time. Stop a video on one of them, then try again.',
           [['Try again', location.href]]);
+      } else if (answer.mode === 'unavailable') {
+        message(p, 'This video is on the way', 'This lesson is being prepared for streaming. Please check back shortly.', [['Back to subjects', '/subjects/']]);
       } else {
         message(p, "Sorry, the video didn't start", 'Please try again in a moment.', [['Try again', location.href]]);
       }

@@ -533,18 +533,18 @@
     },
     "60 - Binary Maths and Hexadecimal (Part 1) - Selma's Secret Lamp Code (KS2)": {
       "uid": "3993ccd8cc85d9ddeddf9abed6db1d75",
-      "slug": null,
+      "slug": "selmas-secret-lamp-code",
       "title": "Binary Maths and Hexadecimal (Part 1) - Selma's Secret Lamp Code",
-      "poster": null,
+      "poster": "/posters/selmas-secret-lamp-code.jpg",
       "captions": true,
       "duration": 1054,
       "ready": true
     },
     "61 - Binary Maths and Hexadecimal (Part 2) - Aaliyah's Score Goes Back to Zero (KS3)": {
       "uid": "f3d357c614c83003a156eb04a58c4a3c",
-      "slug": null,
+      "slug": "aaliyahs-score-goes-back-to-zero",
       "title": "Binary Maths and Hexadecimal (Part 2) - Aaliyah's Score Goes Back to Zero",
-      "poster": null,
+      "poster": "/posters/aaliyahs-score-goes-back-to-zero.jpg",
       "captions": true,
       "duration": 1156,
       "ready": true
@@ -637,6 +637,726 @@
       "poster": "/posters/images-and-sound-part-2-quiz.jpg",
       "captions": true,
       "duration": 657,
+      "ready": true
+    },
+    "72 - Electricity (Part 1) - Selma's Lighthouse Circuit (KS2)": {
+      "uid": "5e6bdce0c678f51a6b947ab1fe1ce27f",
+      "slug": "selmas-lighthouse-circuit",
+      "title": "Electricity (Part 1) - Selma's Lighthouse Circuit",
+      "poster": "/posters/selmas-lighthouse-circuit.jpg",
+      "captions": true,
+      "duration": 1154,
+      "ready": true
+    },
+    "73 - Electricity (Part 1) - Bonus Quiz (KS2)": {
+      "uid": "c619bd442aaf8bd8bf554df583625472",
+      "slug": "electricity-part-1-quiz",
+      "title": "Electricity (Part 1) - Bonus Quiz",
+      "poster": "/posters/electricity-part-1-quiz.jpg",
+      "captions": true,
+      "duration": 579,
+      "ready": true
+    },
+    "74 - Electricity (Part 2) - Aaliyah's Magnet Crane (KS3)": {
+      "uid": "7d8336de9ad64ddd372a2f6b88a71ffd",
+      "slug": "aaliyahs-magnet-crane",
+      "title": "Electricity (Part 2) - Aaliyah's Magnet Crane",
+      "poster": "/posters/aaliyahs-magnet-crane.jpg",
+      "captions": true,
+      "duration": 1089,
+      "ready": true
+    },
+    "75 - Electricity (Part 2) - Bonus Quiz (KS3)": {
+      "uid": "947fa173c27360c076b1442f610c72a9",
+      "slug": "electricity-part-2-quiz",
+      "title": "Electricity (Part 2) - Bonus Quiz",
+      "poster": "/posters/electricity-part-2-quiz.jpg",
+      "captions": true,
+      "duration": 595,
+      "ready": true
+    },
+    "76 - Sound (Part 1) - Selma's Sound Lab (KS2)": {
+      "uid": "ff3939803707e38815a863da7032c2ae",
+      "slug": "selmas-sound-lab",
+      "title": "Sound (Part 1) - Selma's Sound Lab",
+      "poster": "/posters/selmas-sound-lab.jpg",
+      "captions": true,
+      "duration": 1095,
+      "ready": true
+    },
+    "77 - Sound (Part 1) - Bonus Quiz (KS2)": {
+      "uid": "86d14e1845181b1f03ce84fcff2402e3",
+      "slug": "sound-part-1-quiz",
+      "title": "Sound (Part 1) - Bonus Quiz",
+      "poster": "/posters/sound-part-1-quiz.jpg",
+      "captions": true,
+      "duration": 589,
+      "ready": true
+    },
+    "78 - Sound (Part 2) - Aaliyah's Echo Sounder (KS3)": {
+      "uid": "14bca75d05b51bc811a9ca8909456992",
+      "slug": "aaliyahs-echo-sounder",
+      "title": "Sound (Part 2) - Aaliyah's Echo Sounder",
+      "poster": "/posters/aaliyahs-echo-sounder.jpg",
+      "captions": true,
+      "duration": 1132,
+      "ready": true
+    },
+    "79 - Sound (Part 2) - Bonus Quiz (KS3)": {
+      "uid": "742eb1ab35c2a2b6c95f19736f05c1a7",
+      "slug": "sound-part-2-quiz",
+      "title": "Sound (Part 2) - Bonus Quiz",
+      "poster": "/posters/sound-part-2-quiz.jpg",
+      "captions": true,
+      "duration": 612,
+      "ready": true
+    },
+    "80 - Light (Part 1) - Selma's Shadow Puppet Show (KS2)": {
+      "uid": "3b935db16efe7e738cdb87eadbf606af",
+      "slug": "selmas-shadow-puppet-show",
+      "title": "Light (Part 1) - Selma's Shadow Puppet Show",
+      "poster": "/posters/selmas-shadow-puppet-show.jpg",
+      "captions": true,
+      "duration": 1127,
+      "ready": true
+    },
+    "81 - Light (Part 1) - Bonus Quiz (KS2)": {
+      "uid": "019adefe31d84e03ed20e135f71ddc25",
+      "slug": "light-part-1-quiz",
+      "title": "Light (Part 1) - Bonus Quiz",
+      "poster": "/posters/light-part-1-quiz.jpg",
+      "captions": true,
+      "duration": 601,
+      "ready": true
+    },
+    "82 - Light (Part 2) - Aaliyah's Pinhole Camera (KS3)": {
+      "uid": "4f202882dd988636cfd027685fa233eb",
+      "slug": "aaliyahs-pinhole-camera",
+      "title": "Light (Part 2) - Aaliyah's Pinhole Camera",
+      "poster": "/posters/aaliyahs-pinhole-camera.jpg",
+      "captions": true,
+      "duration": 1299,
+      "ready": true
+    },
+    "83 - Light (Part 2) - Bonus Quiz (KS3)": {
+      "uid": "e0c32427dd4f3f7aa0c81210010d0e78",
+      "slug": "light-part-2-quiz",
+      "title": "Light (Part 2) - Bonus Quiz",
+      "poster": "/posters/light-part-2-quiz.jpg",
+      "captions": true,
+      "duration": 613,
+      "ready": true
+    },
+    "84 - Forces and Magnets (Part 1) - Selma's Model Fairground (KS2)": {
+      "uid": "054983653f6f7ed7d9db58e87888f7c7",
+      "slug": "selmas-model-fairground",
+      "title": "Forces and Magnets (Part 1) - Selma's Model Fairground",
+      "poster": "/posters/selmas-model-fairground.jpg",
+      "captions": true,
+      "duration": 1189,
+      "ready": true
+    },
+    "85 - Forces and Magnets (Part 1) - Bonus Quiz (KS2)": {
+      "uid": "b7e803290a06cb03359da9c8f7ef0be2",
+      "slug": "forces-and-magnets-part-1-quiz",
+      "title": "Forces and Magnets (Part 1) - Bonus Quiz",
+      "poster": "/posters/forces-and-magnets-part-1-quiz.jpg",
+      "captions": true,
+      "duration": 574,
+      "ready": true
+    },
+    "86 - Forces and Magnets (Part 2) - Aaliyah's Raft Race (KS3)": {
+      "uid": "03fe39c6b1427cab251759678a523d45",
+      "slug": "aaliyahs-raft-race",
+      "title": "Forces and Magnets (Part 2) - Aaliyah's Raft Race",
+      "poster": "/posters/aaliyahs-raft-race.jpg",
+      "captions": true,
+      "duration": 1359,
+      "ready": true
+    },
+    "87 - Forces and Magnets (Part 2) - Bonus Quiz (KS3)": {
+      "uid": "c15d6d37522ee436d60a2e9d1aab6290",
+      "slug": "forces-and-magnets-part-2-quiz",
+      "title": "Forces and Magnets (Part 2) - Bonus Quiz",
+      "poster": "/posters/forces-and-magnets-part-2-quiz.jpg",
+      "captions": true,
+      "duration": 650,
+      "ready": true
+    },
+    "88 - Earth and Space (Part 1) - Selma's Model Solar System (KS2)": {
+      "uid": "c009e0e309f576c6c6085b2c0371b711",
+      "slug": "selmas-model-solar-system",
+      "title": "Earth and Space (Part 1) - Selma's Model Solar System",
+      "poster": "/posters/selmas-model-solar-system.jpg",
+      "captions": true,
+      "duration": 1175,
+      "ready": true
+    },
+    "89 - Earth and Space (Part 1) - Bonus Quiz (KS2)": {
+      "uid": "7fdb2e5d8431a09b3f02233f54ff4120",
+      "slug": "earth-and-space-part-1-quiz",
+      "title": "Earth and Space (Part 1) - Bonus Quiz",
+      "poster": "/posters/earth-and-space-part-1-quiz.jpg",
+      "captions": true,
+      "duration": 583,
+      "ready": true
+    },
+    "90 - Earth and Space (Part 2) - Aaliyah's Night at the Observatory (KS3)": {
+      "uid": "0391343ae3bb1c55d38ff2c08e1e3a1b",
+      "slug": "aaliyahs-night-at-the-observatory",
+      "title": "Earth and Space (Part 2) - Aaliyah's Night at the Observatory",
+      "poster": "/posters/aaliyahs-night-at-the-observatory.jpg",
+      "captions": true,
+      "duration": 1115,
+      "ready": true
+    },
+    "91 - Earth and Space (Part 2) - Bonus Quiz (KS3)": {
+      "uid": "269a343e01b148c8b8014f149c673be8",
+      "slug": "earth-and-space-part-2-quiz",
+      "title": "Earth and Space (Part 2) - Bonus Quiz",
+      "poster": "/posters/earth-and-space-part-2-quiz.jpg",
+      "captions": true,
+      "duration": 617,
+      "ready": true
+    },
+    "92 - States of Matter (Part 1) - Selma's Ice Lolly Stall (KS2)": {
+      "uid": "7064378028d0df1eee4c36097d31ed12",
+      "slug": "selmas-ice-lolly-stall",
+      "title": "States of Matter (Part 1) - Selma's Ice Lolly Stall",
+      "poster": "/posters/selmas-ice-lolly-stall.jpg",
+      "captions": true,
+      "duration": 1154,
+      "ready": true
+    },
+    "93 - States of Matter (Part 1) - Bonus Quiz (KS2)": {
+      "uid": "77849a0920a03a88e9d0f7c012ba9449",
+      "slug": "states-of-matter-part-1-quiz",
+      "title": "States of Matter (Part 1) - Bonus Quiz",
+      "poster": "/posters/states-of-matter-part-1-quiz.jpg",
+      "captions": true,
+      "duration": 597,
+      "ready": true
+    },
+    "94 - States of Matter (Part 2) - Aaliyah's Hot Air Balloon (KS3)": {
+      "uid": "07b0a5e79425005aae6ef4db08af61fd",
+      "slug": "aaliyahs-hot-air-balloon",
+      "title": "States of Matter (Part 2) - Aaliyah's Hot Air Balloon",
+      "poster": "/posters/aaliyahs-hot-air-balloon.jpg",
+      "captions": true,
+      "duration": 1293,
+      "ready": true
+    },
+    "95 - States of Matter (Part 2) - Bonus Quiz (KS3)": {
+      "uid": "1d7a613c0a97cb1da153d16c627426e0",
+      "slug": "states-of-matter-part-2-quiz",
+      "title": "States of Matter (Part 2) - Bonus Quiz",
+      "poster": "/posters/states-of-matter-part-2-quiz.jpg",
+      "captions": true,
+      "duration": 659,
+      "ready": true
+    },
+    "96 - Energy - Aaliyah's Eco Challenge (KS3)": {
+      "uid": "05e298ac293ba150d4e7635cff56166e",
+      "slug": "aaliyahs-eco-challenge",
+      "title": "Energy - Aaliyah's Eco Challenge",
+      "poster": "/posters/aaliyahs-eco-challenge.jpg",
+      "captions": true,
+      "duration": 1084,
+      "ready": true
+    },
+    "97 - Energy - Bonus Quiz (KS3)": {
+      "uid": "7563568a47998c1e225ac93ead99caff",
+      "slug": "energy-quiz",
+      "title": "Energy - Bonus Quiz",
+      "poster": "/posters/energy-quiz.jpg",
+      "captions": true,
+      "duration": 655,
+      "ready": true
+    },
+    "98 - Materials (Part 1) - Selma's Reading Den (KS2)": {
+      "uid": "b92d5a0734806fb9e817ac7f9c6e1b11",
+      "slug": "selmas-reading-den",
+      "title": "Materials (Part 1) - Selma's Reading Den",
+      "poster": "/posters/selmas-reading-den.jpg",
+      "captions": true,
+      "duration": 1130,
+      "ready": true
+    },
+    "99 - Materials (Part 1) - Bonus Quiz (KS2)": {
+      "uid": "e50a12b17d65f16516668520cd27c332",
+      "slug": "materials-part-1-quiz",
+      "title": "Materials (Part 1) - Bonus Quiz",
+      "poster": "/posters/materials-part-1-quiz.jpg",
+      "captions": true,
+      "duration": 607,
+      "ready": true
+    },
+    "100 - Materials (Part 2) - Aaliyah's Phone Recycling Mission (KS3)": {
+      "uid": "f2c076169bc154c3f4539f6ba73d69bc",
+      "slug": "aaliyahs-phone-recycling-mission",
+      "title": "Materials (Part 2) - Aaliyah's Phone Recycling Mission",
+      "poster": "/posters/aaliyahs-phone-recycling-mission.jpg",
+      "captions": true,
+      "duration": 1172,
+      "ready": true
+    },
+    "101 - Materials (Part 2) - Bonus Quiz (KS3)": {
+      "uid": "4063ff1275724edc9ad7daa9a230572e",
+      "slug": "materials-part-2-quiz",
+      "title": "Materials (Part 2) - Bonus Quiz",
+      "poster": "/posters/materials-part-2-quiz.jpg",
+      "captions": true,
+      "duration": 607,
+      "ready": true
+    },
+    "102 - Mixtures and Dissolving (Part 1) - Pengbot's Big Mix-Up (KS2)": {
+      "uid": "0753c8a89f93f88c99c1f7ece186686a",
+      "slug": "pengbots-big-mix-up",
+      "title": "Mixtures and Dissolving (Part 1) - Pengbot's Big Mix-Up",
+      "poster": "/posters/pengbots-big-mix-up.jpg",
+      "captions": true,
+      "duration": 1081,
+      "ready": true
+    },
+    "103 - Mixtures and Dissolving (Part 1) - Bonus Quiz (KS2)": {
+      "uid": "ce0cb44ea91848b9add380b223e8e76f",
+      "slug": "mixtures-and-dissolving-part-1-quiz",
+      "title": "Mixtures and Dissolving (Part 1) - Bonus Quiz",
+      "poster": "/posters/mixtures-and-dissolving-part-1-quiz.jpg",
+      "captions": true,
+      "duration": 626,
+      "ready": true
+    },
+    "104 - Mixtures and Dissolving (Part 2) - Aaliyah's Clean Water Challenge (KS3)": {
+      "uid": "d7459720c75b27c383c479e1630c1f5a",
+      "slug": "aaliyahs-clean-water-challenge",
+      "title": "Mixtures and Dissolving (Part 2) - Aaliyah's Clean Water Challenge",
+      "poster": "/posters/aaliyahs-clean-water-challenge.jpg",
+      "captions": true,
+      "duration": 1192,
+      "ready": true
+    },
+    "105 - Mixtures and Dissolving (Part 2) - Bonus Quiz (KS3)": {
+      "uid": "fb27eec93e859b7f052c65341d8f45b5",
+      "slug": "mixtures-and-dissolving-part-2-quiz",
+      "title": "Mixtures and Dissolving (Part 2) - Bonus Quiz",
+      "poster": "/posters/mixtures-and-dissolving-part-2-quiz.jpg",
+      "captions": true,
+      "duration": 631,
+      "ready": true
+    },
+    "106 - Changing Materials (Part 1) - Selma's Surprise Cake (KS2)": {
+      "uid": "ee271ea8c44ea64db58d0be1ea4fc357",
+      "slug": "selmas-surprise-cake",
+      "title": "Changing Materials (Part 1) - Selma's Surprise Cake",
+      "poster": "/posters/selmas-surprise-cake.jpg",
+      "captions": true,
+      "duration": 1127,
+      "ready": true
+    },
+    "107 - Changing Materials (Part 1) - Bonus Quiz (KS2)": {
+      "uid": "71a5132d5b3f72bc7bf9f8e921d1889f",
+      "slug": "changing-materials-part-1-quiz",
+      "title": "Changing Materials (Part 1) - Bonus Quiz",
+      "poster": "/posters/changing-materials-part-1-quiz.jpg",
+      "captions": true,
+      "duration": 650,
+      "ready": true
+    },
+    "108 - Changing Materials (Part 2) - Aaliyah's Mystery Powders (KS3)": {
+      "uid": "8ef34bf9549b01f632547de82550f409",
+      "slug": "aaliyahs-mystery-powders",
+      "title": "Changing Materials (Part 2) - Aaliyah's Mystery Powders",
+      "poster": "/posters/aaliyahs-mystery-powders.jpg",
+      "captions": true,
+      "duration": 1236,
+      "ready": true
+    },
+    "109 - Changing Materials (Part 2) - Bonus Quiz (KS3)": {
+      "uid": "19523a60c5cc3c9c82ab716301923868",
+      "slug": "changing-materials-part-2-quiz",
+      "title": "Changing Materials (Part 2) - Bonus Quiz",
+      "poster": "/posters/changing-materials-part-2-quiz.jpg",
+      "captions": true,
+      "duration": 656,
+      "ready": true
+    },
+    "110 - Rocks, Soil and Our Planet (Part 1) - Selma's Fossil Hunt (KS2)": {
+      "uid": "6e905a517880ed2fb81caa5decd6bcba",
+      "slug": "selmas-fossil-hunt",
+      "title": "Rocks, Soil and Our Planet (Part 1) - Selma's Fossil Hunt",
+      "poster": "/posters/selmas-fossil-hunt.jpg",
+      "captions": true,
+      "duration": 1140,
+      "ready": true
+    },
+    "111 - Rocks, Soil and Our Planet (Part 1) - Bonus Quiz (KS2)": {
+      "uid": "f28327bc583b1f90163fbf377e8d0de3",
+      "slug": "rocks-soil-and-our-planet-part-1-quiz",
+      "title": "Rocks, Soil and Our Planet (Part 1) - Bonus Quiz",
+      "poster": "/posters/rocks-soil-and-our-planet-part-1-quiz.jpg",
+      "captions": true,
+      "duration": 658,
+      "ready": true
+    },
+    "112 - Rocks, Soil and Our Planet (Part 2) - Aaliyah's Planet Exhibition (KS3)": {
+      "uid": "21ad4808870b3e936547cf2edc771bb9",
+      "slug": "aaliyahs-planet-exhibition",
+      "title": "Rocks, Soil and Our Planet (Part 2) - Aaliyah's Planet Exhibition",
+      "poster": "/posters/aaliyahs-planet-exhibition.jpg",
+      "captions": true,
+      "duration": 1159,
+      "ready": true
+    },
+    "113 - Rocks, Soil and Our Planet (Part 2) - Bonus Quiz (KS3)": {
+      "uid": "85da33abc336a76000c7ea3cb353acd5",
+      "slug": "rocks-soil-and-our-planet-part-2-quiz",
+      "title": "Rocks, Soil and Our Planet (Part 2) - Bonus Quiz",
+      "poster": "/posters/rocks-soil-and-our-planet-part-2-quiz.jpg",
+      "captions": true,
+      "duration": 655,
+      "ready": true
+    },
+    "114 - Plants (Part 1) - Selma's Sunflower Race (KS2)": {
+      "uid": "21548c68cebeb0d0fae77627a8e56388",
+      "slug": "selmas-sunflower-race",
+      "title": "Plants (Part 1) - Selma's Sunflower Race",
+      "poster": "/posters/selmas-sunflower-race.jpg",
+      "captions": true,
+      "duration": 1018,
+      "ready": true
+    },
+    "115 - Plants (Part 1) - Bonus Quiz (KS2)": {
+      "uid": "edc7d4781c44caa9ed8f5b8927f0aed0",
+      "slug": "plants-part-1-quiz",
+      "title": "Plants (Part 1) - Bonus Quiz",
+      "poster": "/posters/plants-part-1-quiz.jpg",
+      "captions": true,
+      "duration": 632,
+      "ready": true
+    },
+    "116 - Plants (Part 2) - Aaliyah's Greenhouse Challenge (KS3)": {
+      "uid": "5f78adbe4a0b86b6b524e6c5d97bff56",
+      "slug": "aaliyahs-greenhouse-challenge",
+      "title": "Plants (Part 2) - Aaliyah's Greenhouse Challenge",
+      "poster": "/posters/aaliyahs-greenhouse-challenge.jpg",
+      "captions": true,
+      "duration": 1166,
+      "ready": true
+    },
+    "117 - Plants (Part 2) - Bonus Quiz (KS3)": {
+      "uid": "d6b79a16fe727ada0f3cafa939763de3",
+      "slug": "plants-part-2-quiz",
+      "title": "Plants (Part 2) - Bonus Quiz",
+      "poster": "/posters/plants-part-2-quiz.jpg",
+      "captions": true,
+      "duration": 619,
+      "ready": true
+    },
+    "118 - Food and Digestion (Part 1) - Selma's Super Picnic (KS2)": {
+      "uid": "a0d817d600207f7b97dc6a62a8c45393",
+      "slug": "selmas-super-picnic",
+      "title": "Food and Digestion (Part 1) - Selma's Super Picnic",
+      "poster": "/posters/selmas-super-picnic.jpg",
+      "captions": true,
+      "duration": 1039,
+      "ready": true
+    },
+    "119 - Food and Digestion (Part 1) - Bonus Quiz (KS2)": {
+      "uid": "f81584fd2c7ec5d45f97b4d69f1305b7",
+      "slug": "food-and-digestion-part-1-quiz",
+      "title": "Food and Digestion (Part 1) - Bonus Quiz",
+      "poster": "/posters/food-and-digestion-part-1-quiz.jpg",
+      "captions": true,
+      "duration": 601,
+      "ready": true
+    },
+    "120 - Food and Digestion (Part 2) - Aaliyah's Fuel Lab (KS3)": {
+      "uid": "857c820da21572d8c625f15513e4a717",
+      "slug": "aaliyahs-fuel-lab",
+      "title": "Food and Digestion (Part 2) - Aaliyah's Fuel Lab",
+      "poster": "/posters/aaliyahs-fuel-lab.jpg",
+      "captions": true,
+      "duration": 1150,
+      "ready": true
+    },
+    "121 - Food and Digestion (Part 2) - Bonus Quiz (KS3)": {
+      "uid": "14ee4b1df4565e441caa801870afe40a",
+      "slug": "food-and-digestion-part-2-quiz",
+      "title": "Food and Digestion (Part 2) - Bonus Quiz",
+      "poster": "/posters/food-and-digestion-part-2-quiz.jpg",
+      "captions": true,
+      "duration": 657,
+      "ready": true
+    },
+    "122 - Skeletons and Muscles (Part 1) - Selma's Museum Adventure (KS2)": {
+      "uid": "f1323b287b1d60bf682ccf5dde65c3e7",
+      "slug": "selmas-museum-adventure",
+      "title": "Skeletons and Muscles (Part 1) - Selma's Museum Adventure",
+      "poster": "/posters/selmas-museum-adventure.jpg",
+      "captions": true,
+      "duration": 967,
+      "ready": true
+    },
+    "123 - Skeletons and Muscles (Part 1) - Bonus Quiz (KS2)": {
+      "uid": "87100826181c2db91c1deb806b3234a1",
+      "slug": "skeletons-and-muscles-part-1-quiz",
+      "title": "Skeletons and Muscles (Part 1) - Bonus Quiz",
+      "poster": "/posters/skeletons-and-muscles-part-1-quiz.jpg",
+      "captions": true,
+      "duration": 602,
+      "ready": true
+    },
+    "124 - Skeletons and Muscles (Part 2) - Aaliyah's Sports Lab (KS3)": {
+      "uid": "a31aa7593d1311a41519b5b19947ef11",
+      "slug": "aaliyahs-sports-lab",
+      "title": "Skeletons and Muscles (Part 2) - Aaliyah's Sports Lab",
+      "poster": "/posters/aaliyahs-sports-lab.jpg",
+      "captions": true,
+      "duration": 1070,
+      "ready": true
+    },
+    "125 - Skeletons and Muscles (Part 2) - Bonus Quiz (KS3)": {
+      "uid": "31ded74af0fcb745855413f8a162d573",
+      "slug": "skeletons-and-muscles-part-2-quiz",
+      "title": "Skeletons and Muscles (Part 2) - Bonus Quiz",
+      "poster": "/posters/skeletons-and-muscles-part-2-quiz.jpg",
+      "captions": true,
+      "duration": 618,
+      "ready": true
+    },
+    "126 - Heart, Lungs and Healthy Living (Part 1) - Selma's Sports Day (KS2)": {
+      "uid": "8376eaed0fde91d9f4e1d0729c2ff34e",
+      "slug": "selmas-sports-day",
+      "title": "Heart, Lungs and Healthy Living (Part 1) - Selma's Sports Day",
+      "poster": "/posters/selmas-sports-day.jpg",
+      "captions": true,
+      "duration": 884,
+      "ready": true
+    },
+    "127 - Heart, Lungs and Healthy Living (Part 1) - Bonus Quiz (KS2)": {
+      "uid": "49b942f1fd630d7014858fd4e4b7f7a0",
+      "slug": "heart-lungs-and-healthy-living-part-1-quiz",
+      "title": "Heart, Lungs and Healthy Living (Part 1) - Bonus Quiz",
+      "poster": "/posters/heart-lungs-and-healthy-living-part-1-quiz.jpg",
+      "captions": true,
+      "duration": 585,
+      "ready": true
+    },
+    "128 - Heart, Lungs and Healthy Living (Part 2) - Aaliyah's Fun Run (KS3)": {
+      "uid": "0e86ea0a15ff0411f2776e06802230d0",
+      "slug": "aaliyahs-fun-run",
+      "title": "Heart, Lungs and Healthy Living (Part 2) - Aaliyah's Fun Run",
+      "poster": "/posters/aaliyahs-fun-run.jpg",
+      "captions": true,
+      "duration": 1143,
+      "ready": true
+    },
+    "129 - Heart, Lungs and Healthy Living (Part 2) - Bonus Quiz (KS3)": {
+      "uid": "aeed974b9539120727a7e8b2edeb8e45",
+      "slug": "heart-lungs-and-healthy-living-part-2-quiz",
+      "title": "Heart, Lungs and Healthy Living (Part 2) - Bonus Quiz",
+      "poster": "/posters/heart-lungs-and-healthy-living-part-2-quiz.jpg",
+      "captions": true,
+      "duration": 622,
+      "ready": true
+    },
+    "130 - Living Things and Cells (Part 1) - Selma's Bug Hunt (KS2)": {
+      "uid": "34642efec5e76c695960bb6ada677ad7",
+      "slug": "selmas-bug-hunt",
+      "title": "Living Things and Cells (Part 1) - Selma's Bug Hunt",
+      "poster": "/posters/selmas-bug-hunt.jpg",
+      "captions": true,
+      "duration": 948,
+      "ready": true
+    },
+    "131 - Living Things and Cells (Part 1) - Bonus Quiz (KS2)": {
+      "uid": "81a839ecfc0e189d3606015064b19e9c",
+      "slug": "living-things-and-cells-part-1-quiz",
+      "title": "Living Things and Cells (Part 1) - Bonus Quiz",
+      "poster": "/posters/living-things-and-cells-part-1-quiz.jpg",
+      "captions": true,
+      "duration": 564,
+      "ready": true
+    },
+    "132 - Living Things and Cells (Part 2) - Aaliyah's Microscope Mystery (KS3)": {
+      "uid": "078410ebc9cf09229dbafb13b420928b",
+      "slug": "aaliyahs-microscope-mystery",
+      "title": "Living Things and Cells (Part 2) - Aaliyah's Microscope Mystery",
+      "poster": "/posters/aaliyahs-microscope-mystery.jpg",
+      "captions": true,
+      "duration": 999,
+      "ready": true
+    },
+    "133 - Living Things and Cells (Part 2) - Bonus Quiz (KS3)": {
+      "uid": "58ab82ae4229561002377a62b00b9790",
+      "slug": "living-things-and-cells-part-2-quiz",
+      "title": "Living Things and Cells (Part 2) - Bonus Quiz",
+      "poster": "/posters/living-things-and-cells-part-2-quiz.jpg",
+      "captions": true,
+      "duration": 596,
+      "ready": true
+    },
+    "134 - Food Chains and Habitats (Part 1) - Selma's Wildlife Garden (KS2)": {
+      "uid": "98db504ef635f82bb62da7e65209e90e",
+      "slug": "selmas-wildlife-garden",
+      "title": "Food Chains and Habitats (Part 1) - Selma's Wildlife Garden",
+      "poster": "/posters/selmas-wildlife-garden.jpg",
+      "captions": true,
+      "duration": 935,
+      "ready": true
+    },
+    "135 - Food Chains and Habitats (Part 1) - Bonus Quiz (KS2)": {
+      "uid": "4472f84eba710d315cf6b721fdf83698",
+      "slug": "food-chains-and-habitats-part-1-quiz",
+      "title": "Food Chains and Habitats (Part 1) - Bonus Quiz",
+      "poster": "/posters/food-chains-and-habitats-part-1-quiz.jpg",
+      "captions": true,
+      "duration": 585,
+      "ready": true
+    },
+    "136 - Food Chains and Habitats (Part 2) - Aaliyah's Lake Survey (KS3)": {
+      "uid": "69c99173c9e702351dc94647962b1e58",
+      "slug": "aaliyahs-lake-survey",
+      "title": "Food Chains and Habitats (Part 2) - Aaliyah's Lake Survey",
+      "poster": "/posters/aaliyahs-lake-survey.jpg",
+      "captions": true,
+      "duration": 1021,
+      "ready": true
+    },
+    "137 - Food Chains and Habitats (Part 2) - Bonus Quiz (KS3)": {
+      "uid": "c4554f45d683c7cdc30570509ff707ee",
+      "slug": "food-chains-and-habitats-part-2-quiz",
+      "title": "Food Chains and Habitats (Part 2) - Bonus Quiz",
+      "poster": "/posters/food-chains-and-habitats-part-2-quiz.jpg",
+      "captions": true,
+      "duration": 606,
+      "ready": true
+    },
+    "138 - Life Cycles and Growing Up (Part 1) - Selma's Nature Diary (KS2)": {
+      "uid": "61ad722387fcabd492a45ca7625ebc00",
+      "slug": "selmas-nature-diary",
+      "title": "Life Cycles and Growing Up (Part 1) - Selma's Nature Diary",
+      "poster": "/posters/selmas-nature-diary.jpg",
+      "captions": true,
+      "duration": 1172,
+      "ready": true
+    },
+    "139 - Life Cycles and Growing Up (Part 1) - Bonus Quiz (KS2)": {
+      "uid": "7140cef8d00dddafa509de721e197f0a",
+      "slug": "life-cycles-and-growing-up-part-1-quiz",
+      "title": "Life Cycles and Growing Up (Part 1) - Bonus Quiz",
+      "poster": "/posters/life-cycles-and-growing-up-part-1-quiz.jpg",
+      "captions": true,
+      "duration": 648,
+      "ready": true
+    },
+    "140 - Life Cycles and Growing Up (Part 2) - Seeds, Clones and Spreading Out (KS3)": {
+      "uid": "6a41cfecb241dd1191009e3799ad6a12",
+      "slug": "seeds-clones-and-spreading-out",
+      "title": "Life Cycles and Growing Up (Part 2) - Seeds, Clones and Spreading Out",
+      "poster": "/posters/seeds-clones-and-spreading-out.jpg",
+      "captions": true,
+      "duration": 1410,
+      "ready": true
+    },
+    "141 - Life Cycles and Growing Up (Part 2) - Bonus Quiz (KS3)": {
+      "uid": "5e03c883cfde7a9fb1a4cbf10514221f",
+      "slug": "life-cycles-and-growing-up-part-2-quiz",
+      "title": "Life Cycles and Growing Up (Part 2) - Bonus Quiz",
+      "poster": "/posters/life-cycles-and-growing-up-part-2-quiz.jpg",
+      "captions": true,
+      "duration": 741,
+      "ready": true
+    },
+    "142 - Evolution and Inheritance (Part 1) - Selma's Adaptation Trail (KS2)": {
+      "uid": "eb24157dbc7a3dfc9f072eafa8ae0948",
+      "slug": "selmas-adaptation-trail",
+      "title": "Evolution and Inheritance (Part 1) - Selma's Adaptation Trail",
+      "poster": "/posters/selmas-adaptation-trail.jpg",
+      "captions": true,
+      "duration": 1437,
+      "ready": true
+    },
+    "143 - Evolution and Inheritance (Part 1) - Bonus Quiz (KS2)": {
+      "uid": "7c9aa3857be805e9ddec7df3772b17e3",
+      "slug": "evolution-and-inheritance-part-1-quiz",
+      "title": "Evolution and Inheritance (Part 1) - Bonus Quiz",
+      "poster": "/posters/evolution-and-inheritance-part-1-quiz.jpg",
+      "captions": true,
+      "duration": 810,
+      "ready": true
+    },
+    "144 - Evolution and Inheritance (Part 2) - Aaliyah's Seed Vault Mission (KS3)": {
+      "uid": "6bcda8ecdcb8f7db11d86cd5465029bb",
+      "slug": "aaliyahs-seed-vault-mission",
+      "title": "Evolution and Inheritance (Part 2) - Aaliyah's Seed Vault Mission",
+      "poster": "/posters/aaliyahs-seed-vault-mission.jpg",
+      "captions": true,
+      "duration": 1647,
+      "ready": true
+    },
+    "145 - Evolution and Inheritance (Part 2) - Bonus Quiz (KS3)": {
+      "uid": "08a42e39966418b7e6e3e99c2c33ac2c",
+      "slug": "evolution-and-inheritance-part-2-quiz",
+      "title": "Evolution and Inheritance (Part 2) - Bonus Quiz",
+      "poster": "/posters/evolution-and-inheritance-part-2-quiz.jpg",
+      "captions": true,
+      "duration": 884,
+      "ready": true
+    },
+    "146 - Maps, Compass and Grid References (Part 1) - Selma's Orienteering Adventure (KS2)": {
+      "uid": "811047def6be75922dff4712f52d5371",
+      "slug": "selmas-orienteering-adventure",
+      "title": "Maps, Compass and Grid References (Part 1) - Selma's Orienteering Adventure",
+      "poster": "/posters/selmas-orienteering-adventure.jpg",
+      "captions": true,
+      "duration": 1339,
+      "ready": true
+    },
+    "147 - Maps, Compass and Grid References (Part 1) - Bonus Quiz (KS2)": {
+      "uid": "5affc7a16df95fc8b0c28412bd614521",
+      "slug": "maps-compass-and-grid-references-part-1-quiz",
+      "title": "Maps, Compass and Grid References (Part 1) - Bonus Quiz",
+      "poster": "/posters/maps-compass-and-grid-references-part-1-quiz.jpg",
+      "captions": true,
+      "duration": 797,
+      "ready": true
+    },
+    "148 - Maps, Compass and Grid References (Part 2) - Aaliyah's GIS Field Survey (KS3)": {
+      "uid": "b28585e52e13861bceb36371177ed31e",
+      "slug": "aaliyahs-gis-field-survey",
+      "title": "Maps, Compass and Grid References (Part 2) - Aaliyah's GIS Field Survey",
+      "poster": "/posters/aaliyahs-gis-field-survey.jpg",
+      "captions": true,
+      "duration": 1492,
+      "ready": true
+    },
+    "149 - Maps, Compass and Grid References (Part 2) - Bonus Quiz (KS3)": {
+      "uid": "9b8dc75f749fcb4f91c7cfb59d4906a8",
+      "slug": "maps-compass-and-grid-references-part-2-quiz",
+      "title": "Maps, Compass and Grid References (Part 2) - Bonus Quiz",
+      "poster": "/posters/maps-compass-and-grid-references-part-2-quiz.jpg",
+      "captions": true,
+      "duration": 975,
+      "ready": true
+    },
+    "150 - Our World - Latitude, Longitude and Regions (Part 1) - Selma's Around-the-World Flight (KS2)": {
+      "uid": "431b93b0e5b76328a24b27ad8feff745",
+      "slug": "selmas-around-the-world-flight",
+      "title": "Our World - Latitude, Longitude and Regions (Part 1) - Selma's Around-the-World Flight",
+      "poster": "/posters/selmas-around-the-world-flight.jpg",
+      "captions": true,
+      "duration": 1366,
+      "ready": true
+    },
+    "151 - Our World - Latitude, Longitude and Regions (Part 1) - Bonus Quiz (KS2)": {
+      "uid": "dc309c693a1de11d4ceb54b8d7846999",
+      "slug": "our-world-part-1-quiz",
+      "title": "Our World - Latitude, Longitude and Regions (Part 1) - Bonus Quiz",
+      "poster": "/posters/our-world-part-1-quiz.jpg",
+      "captions": true,
+      "duration": 835,
       "ready": true
     }
   }

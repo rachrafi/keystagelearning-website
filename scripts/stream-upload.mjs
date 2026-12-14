@@ -3,7 +3,9 @@
 // and records which Stream video belongs to which page in src/data/stream.json.
 //
 //   npm run stream -- --dry-run        show what would be uploaded (no internet needed)
+//   npm run stream -- --posters        generate any missing poster images locally (no internet needed)
 //   npm run stream -- --only 40        upload one video (the folder starting "40 - ")
+//   npm run stream -- --only 72-150    upload a range of video numbers
 //   npm run stream                     upload everything that isn't on Stream yet
 //   npm run stream -- --status         check processing and finish any missing captions
 //   npm run stream -- --signing-key    make the key the website uses to sign video passes
@@ -32,7 +34,8 @@ const POSTER_DIR = path.join(ROOT, 'public/posters');
 const args = process.argv.slice(2);
 const flag = (name) => args.includes(name);
 const value = (name) => { const i = args.indexOf(name); return i >= 0 ? args[i + 1] : undefined; };
-const VIDEOS_DIR = value('--dir') ?? path.join(os.homedir(), 'Desktop/KeyStageLearning/Videos');
+const BASE_DIR = path.join(os.homedir(), 'Desktop/KeyStageLearning');
+const EXPLICIT_DIR = value('--dir');
 
 // ---------- matching a folder to a page on the site ----------
 const norm = (s) => s.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase()
@@ -55,12 +58,43 @@ function folderFiles(dir) {
   return { mp4: mp4 && path.join(dir, mp4), srt: srt && path.join(dir, srt), png: png && path.join(dir, png) };
 }
 
+function videoRoots() {
+  if (EXPLICIT_DIR) {
+    if (!fs.existsSync(EXPLICIT_DIR)) throw new Error(`Can't find the videos folder: ${EXPLICIT_DIR}`);
+    return [EXPLICIT_DIR];
+  }
+  const roots = [];
+  const legacy = path.join(BASE_DIR, 'Videos');
+  if (fs.existsSync(legacy)) roots.push(legacy);
+  if (fs.existsSync(BASE_DIR)) {
+    for (const d of fs.readdirSync(BASE_DIR, { withFileTypes: true })) {
+      if (!d.isDirectory()) continue;
+      const sub = path.join(BASE_DIR, d.name, 'Videos');
+      if (fs.existsSync(sub)) roots.push(sub);
+    }
+  }
+  if (!roots.length) throw new Error(`Can't find any Videos folders under: ${BASE_DIR}`);
+  return roots.sort();
+}
+
 function listFolders() {
-  if (!fs.existsSync(VIDEOS_DIR)) throw new Error(`Can't find the videos folder: ${VIDEOS_DIR}`);
-  return fs.readdirSync(VIDEOS_DIR, { withFileTypes: true })
-    .filter((d) => d.isDirectory() && /^\d+\s*-/.test(d.name))
-    .map((d) => d.name)
-    .sort((a, b) => parseInt(a) - parseInt(b));
+  const seen = new Map();
+  for (const root of videoRoots()) {
+    for (const d of fs.readdirSync(root, { withFileTypes: true })) {
+      if (d.isDirectory() && /^\d+\s*-/.test(d.name)) {
+        seen.set(d.name, { name: d.name, dir: path.join(root, d.name) });
+      }
+    }
+  }
+  return [...seen.values()].sort((a, b) => parseInt(a.name) - parseInt(b.name));
+}
+
+function matchesOnly(name, only) {
+  if (!only) return true;
+  const num = parseInt(name);
+  const range = String(only).match(/^(\d+)-(\d+)$/);
+  if (range) return num >= parseInt(range[1]) && num <= parseInt(range[2]);
+  return num === parseInt(only);
 }
 
 // ---------- saved state ----------
@@ -169,37 +203,64 @@ async function makePoster(png, slug) {
 
 // ---------- commands ----------
 function dryRun() {
+  const roots = videoRoots();
   const folders = listFolders();
-  let total = 0, matched = 0;
-  console.log(`Videos folder: ${VIDEOS_DIR}\n`);
-  for (const f of folders) {
+  const state = loadState();
+  let total = 0, matched = 0, pending = 0, pendingBytes = 0;
+  console.log(`Videos folders:\n  ${roots.join('\n  ')}\n`);
+  for (const { name: f, dir } of folders) {
     const info = folderInfo(f);
-    const files = folderFiles(path.join(VIDEOS_DIR, f));
+    const files = folderFiles(dir);
     const size = files.mp4 ? fs.statSync(files.mp4).size : 0;
     total += size;
     if (info?.slug) matched++;
+    const onStream = Boolean(state.videos[f]?.uid);
+    if (!onStream) { pending++; pendingBytes += size; }
     const problems = [!files.mp4 && 'NO MP4', !files.srt && 'no captions', !files.png && 'no thumbnail'].filter(Boolean);
-    console.log(`${f}\n   → ${info?.slug ? `page /watch/${info.slug}/` : 'not on the website yet (uploaded and kept for later)'}` +
+    console.log(`${onStream ? '✓' : '•'} ${f}\n   → ${info?.slug ? `page /watch/${info.slug}/` : 'not on the website yet (uploaded and kept for later)'}` +
       `   ${(size / 1e6).toFixed(0)} MB${problems.length ? '   ⚠ ' + problems.join(', ') : ''}`);
   }
   const onSite = videos.filter((v) => v.kind !== 'short');
-  const missing = onSite.filter((v) => !folders.some((f) => folderInfo(f)?.slug === v.slug));
+  const missing = onSite.filter((v) => !folders.some(({ name: f }) => folderInfo(f)?.slug === v.slug));
   console.log(`\n${folders.length} videos, ${(total / 1e9).toFixed(1)} GB. ${matched} match a page on the site.`);
+  console.log(`${folders.length - pending} already in stream.json; ${pending} to upload (${(pendingBytes / 1e9).toFixed(1)} GB).`);
   if (missing.length) console.log(`Pages with no video folder found: ${missing.map((v) => v.slug).join(', ')}`);
+}
+
+async function generatePosters() {
+  const folders = listFolders();
+  const state = loadState();
+  let made = 0;
+  for (const { name: f, dir } of folders) {
+    const info = folderInfo(f);
+    if (!info?.slug) continue;
+    const files = folderFiles(dir);
+    if (!files.png) continue;
+    const out = path.join(POSTER_DIR, `${info.slug}.jpg`);
+    const existed = fs.existsSync(out);
+    const poster = await makePoster(files.png, info.slug);
+    if (!existed) made++;
+    if (state.videos[f]) {
+      state.videos[f].slug = info.slug;
+      state.videos[f].poster = poster;
+    }
+  }
+  saveState(state);
+  console.log(`Generated ${made} new poster(s) in public/posters/.`);
 }
 
 async function upload(only) {
   CF = await credentials();
   const state = loadState();
-  const folders = listFolders().filter((f) => !only || parseInt(f) === parseInt(only));
-  if (!folders.length) throw new Error(`No folder starting "${only} - " in ${VIDEOS_DIR}`);
+  const folders = listFolders().filter(({ name: f }) => matchesOnly(f, only));
+  if (!folders.length) throw new Error(`No folder matching "${only}" under ${EXPLICIT_DIR ?? BASE_DIR}`);
   console.log('Checking what is already on Stream…');
   const existing = await existingByFolder();
   let n = 0;
-  for (const f of folders) {
+  for (const { name: f, dir } of folders) {
     n++;
     const info = folderInfo(f);
-    const files = folderFiles(path.join(VIDEOS_DIR, f));
+    const files = folderFiles(dir);
     console.log(`\n[${n}/${folders.length}] ${f}`);
     if (!files.mp4) { console.log('   ⚠ no .mp4 in this folder, skipped'); continue; }
 
@@ -210,8 +271,12 @@ async function upload(only) {
       v = null;
     }
     let uid = v?.uid;
-    if (uid) console.log('   already on Stream');
-    else {
+    if (uid) {
+      console.log('   already on Stream');
+      if (info?.slug && v.meta?.ksl_slug !== info.slug) {
+        await api('POST', `/${uid}`, { requireSignedURLs: true, meta: { ...v.meta, name: info?.title ?? f, ksl_folder: f, ksl_slug: info.slug } });
+      }
+    } else {
       uid = await tusUpload(files.mp4, `${info?.num ?? ''} ${info?.title ?? f}`.trim());
       await api('POST', `/${uid}`, { requireSignedURLs: true, meta: { name: info?.title ?? f, ksl_folder: f, ksl_slug: info?.slug ?? '' } });
       console.log('   uploaded');
@@ -222,6 +287,8 @@ async function upload(only) {
     rec.slug = info?.slug ?? null;
     rec.title = info?.title ?? f;
     rec.poster = await makePoster(files.png, info?.slug);
+    if (v && rec.duration === undefined && v.duration) rec.duration = Math.round(v.duration);
+    if (v && rec.ready === undefined) rec.ready = Boolean(v.readyToStream);
     if (!rec.captions && files.srt) {
       try { await uploadCaptions(uid, files.srt); rec.captions = true; console.log('   captions added'); }
       catch (e) { rec.captions = false; console.log(`   captions will be added later (${e.message})`); }
@@ -236,14 +303,21 @@ async function upload(only) {
 async function status() {
   CF = await credentials();
   const state = loadState();
+  const dirByName = new Map(listFolders().map(({ name, dir }) => [name, dir]));
   let ready = 0, waiting = 0, failed = 0;
   for (const [f, rec] of Object.entries(state.videos)) {
     const v = await api('GET', `/${rec.uid}`).catch(() => null);
     if (!v) { console.log(`✗ ${f}: not found on Stream (run the upload again)`); failed++; continue; }
     rec.duration = Math.round(v.duration ?? 0);
     rec.ready = Boolean(v.readyToStream);
-    if (!rec.captions) {
-      const srt = folderFiles(path.join(VIDEOS_DIR, f)).srt;
+    const info = folderInfo(f);
+    if (info?.slug && !rec.slug) rec.slug = info.slug;
+    const dir = dirByName.get(f);
+    if (dir && info?.slug && !rec.poster) {
+      rec.poster = await makePoster(folderFiles(dir).png, info.slug);
+    }
+    if (!rec.captions && dir) {
+      const srt = folderFiles(dir).srt;
       if (srt) try { await uploadCaptions(rec.uid, srt); rec.captions = true; } catch { /* try again next time */ }
     }
     const state_ = v.status?.state;
@@ -271,6 +345,7 @@ async function signingKey() {
 try {
   if (flag('--signing-key')) await signingKey();
   else if (flag('--dry-run')) dryRun();
+  else if (flag('--posters')) await generatePosters();
   else if (flag('--status')) await status();
   else await upload(value('--only'));
 } catch (e) {

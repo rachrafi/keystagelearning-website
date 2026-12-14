@@ -2,9 +2,18 @@
 import Base from '../layouts/Base.astro';
 import Crumbs from '../components/Crumbs.astro';
 import VideoCard from '../components/VideoCard.astro';
-import { quizzes } from '../data/catalogue';
-const ks2 = quizzes.filter((q) => q.keyStages.includes('ks2'));
-const ks3 = quizzes.filter((q) => q.keyStages.includes('ks3'));
+import { quizzes, subjects, topicById } from '../data/catalogue';
+const liveSubjects = subjects.filter((s) => s.live);
+const bySubject = liveSubjects
+  .map((s) => {
+    const all = quizzes.filter((q) => topicById(q.topic).subject === s.id);
+    return {
+      subject: s,
+      ks2: all.filter((q) => q.keyStages.includes('ks2')),
+      ks3: all.filter((q) => q.keyStages.includes('ks3')),
+    };
+  })
+  .filter((g) => g.ks2.length || g.ks3.length);
 ---
 <Base title="Quizzes" description="Bonus quiz videos: 20 questions to check what you learned." active="quizzes">
   <div class="page-hero">
@@ -12,18 +21,30 @@ const ks3 = quizzes.filter((q) => q.keyStages.includes('ks3'));
       <Crumbs items={[{ label: 'Quizzes' }]} />
       <h1>Bonus quizzes</h1>
       <p>Twenty questions to check what stuck. Watch the lesson first, then pause the quiz before each answer and have a think.</p>
+      <div class="cta-row" style="margin-top:20px">
+        {bySubject.map(({ subject }) => (
+          <a class="btn btn-ghost" href={`#${subject.id}`}>{subject.name}</a>
+        ))}
+      </div>
     </div>
   </div>
-  <section class="tight">
-    <div class="wrap">
-      <h2><span class="badge ks2" style="font-size:20px;padding:4px 14px">KS2</span> quizzes</h2>
-      <div class="video-grid">{ks2.map((v) => <VideoCard video={v} showTopic />)}</div>
-    </div>
-  </section>
-  <section class="tight white">
-    <div class="wrap">
-      <h2><span class="badge ks3" style="font-size:20px;padding:4px 14px">KS3</span> quizzes</h2>
-      <div class="video-grid">{ks3.map((v) => <VideoCard video={v} showTopic />)}</div>
-    </div>
-  </section>
+  {bySubject.map(({ subject, ks2, ks3 }, idx) => (
+    <section id={subject.id} class:list={['tight', { white: idx % 2 === 1 }]} style="scroll-margin-top:76px">
+      <div class="wrap">
+        <h2>{subject.name} quizzes</h2>
+        {ks2.length > 0 && (
+          <div style="margin-top:24px">
+            <h3 style="font-size:24px;margin:0 0 16px"><span class="badge ks2" style="font-size:16px;padding:4px 12px">KS2</span> quizzes</h3>
+            <div class="video-grid">{ks2.map((v) => <VideoCard video={v} showTopic />)}</div>
+          </div>
+        )}
+        {ks3.length > 0 && (
+          <div style="margin-top:32px">
+            <h3 style="font-size:24px;margin:0 0 16px"><span class="badge ks3" style="font-size:16px;padding:4px 12px">KS3</span> quizzes</h3>
+            <div class="video-grid">{ks3.map((v) => <VideoCard video={v} showTopic />)}</div>
+          </div>
+        )}
+      </div>
+    </section>
+  ))}
 </Base>
