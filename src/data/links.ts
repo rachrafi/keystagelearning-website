@@ -6,7 +6,7 @@ export const MEMBERSHIPS_LIVE = false;
 
 // Turn on to serve every full lesson and quiz from Cloudflare Stream (with local /posters/ thumbnails)
 // instead of YouTube embeds, even while MEMBERSHIPS_LIVE is off.
-export const STREAM_ONLY = false;
+export const STREAM_ONLY = true;
 
 // Grown-ups' contact address.
 export const CONTACT_EMAIL = 'support@keystagelearning.org';
