@@ -136,7 +136,27 @@ export const topics: Topic[] = [
   { id: 'maps-compass-and-grid-references', subject: 'geography', twoPart: true, title: 'Maps, Compass and Grid References',
     blurb: "Compass points, OS symbols and grid references on Selma's Orienteering Adventure, then contour lines, scale, satellite imagery and GIS on Aaliyah's GIS Field Survey." },
   { id: 'our-world', subject: 'geography', twoPart: true, title: 'Our World: Latitude, Longitude and Regions',
-    blurb: "Continents, oceans, latitude, longitude, tropics and time zones on Selma's Around-the-World Flight." },
+    blurb: "Continents, oceans, latitude, longitude, tropics and time zones on Selma's Around-the-World Flight, then Africa, Russia, the Middle East and Asia on Aaliyah's Global Spatial Expedition." },
+  { id: 'volcanoes-earthquakes-and-plate-tectonics', subject: 'geography', twoPart: true, title: 'Volcanoes, Earthquakes and Plate Tectonics',
+    blurb: "Earth's layers, fold mountains, volcanoes and earthquakes in Selma's Moving Earth Museum, then Pangaea, plate boundaries, hazard management and soils in Aaliyah's Tectonic Hazard Lab." },
+  { id: 'rivers-and-the-water-cycle', subject: 'geography', twoPart: true, title: 'Rivers and the Water Cycle',
+    blurb: "The water cycle, source-to-sea river landforms and fieldwork on Selma's River Expedition, then drainage basins, erosion, storm hydrographs and flood management in Aaliyah's Flood Hydrology Lab." },
+  { id: 'coasts-and-glaciation', subject: 'geography', twoPart: true, title: 'Coasts and Glaciation',
+    blurb: "UK nations, waves, headlands, caves, arches, stacks and sea defences on Selma's UK Coastal Voyage, then longshore drift, spits and Ice Age glacial valleys on Aaliyah's Coastal & Glacier Survey." },
+  { id: 'weather-climate-and-climate-change', subject: 'geography', twoPart: true, title: 'Weather, Climate and Climate Change',
+    blurb: "Weather vs climate, world climate zones and weather instruments at Selma's School Weather Station, then UK air masses, depressions, rainfall types and climate change in Aaliyah's Met Office Climate Lab." },
+  { id: 'biomes-and-extreme-deserts', subject: 'geography', twoPart: true, title: 'Biomes and Extreme Deserts',
+    blurb: "Rainforests, savannahs, deserts, forests and tundra on Selma's World Biomes Expedition, then Hadley cells, Sahel desertification and polar stewardship in Aaliyah's Extreme Desert Lab." },
+  { id: 'settlements-land-use-and-urbanisation', subject: 'geography', twoPart: true, title: 'Settlements, Land Use and Urbanisation',
+    blurb: "UK cities, settlement hierarchy, site factors and urban zones in Selma's Town & City Time Machine, then global population growth, megacities and sustainable eco-cities in Aaliyah's Megacity Futures Lab." },
+  { id: 'economic-activity-trade-and-development', subject: 'geography', twoPart: true, title: 'Economic Activity, Trade and Development',
+    blurb: "Imports, exports, global supply chains and Fairtrade in Selma's Global Trade Workshop, then economic sectors, HDI, uneven development and closing the gap in Aaliyah's Global Economy Lab." },
+  { id: 'natural-resources-and-sustainability', subject: 'geography', twoPart: true, title: 'Natural Resources and Sustainability',
+    blurb: "Energy, food, minerals, water conservation and food miles on Selma's Eco-Resources Quest, then clean energy mixes, water-food security and circular futures in Aaliyah's Sustainable Futures Lab." },
+  { id: 'regions-uk-europe-and-africa', subject: 'geography', twoPart: true, title: 'Regions of the World: UK, Europe and Africa',
+    blurb: "Comparing the Lake District with Italy's Bay of Naples in Selma's UK & Europe Explorer, then Kenya's Great Rift Valley, altitude climates, Nairobi and innovation in Aaliyah's East Africa & Kenya Study." },
+  { id: 'regions-the-americas-and-asia', subject: 'geography', twoPart: true, title: 'Regions of the World: The Americas and Asia',
+    blurb: "Comparing the UK with Brazil's Amazon Basin in Selma's UK & Amazon Basin Explorer, then India, China, Russia, the Middle East, Himalayas, monsoons and megacities in Aaliyah's Asia Regional Study." },
 ];
 
 /** Topics that are written or filmed but not live yet. Shown as "coming soon". */
@@ -399,10 +419,83 @@ export const videos: Video[] = [
   // Our World: Latitude, Longitude and Regions
   v('', 'selmas-around-the-world-flight', "Selma's Around-the-World Flight", "Our World: Latitude, Longitude and Regions (Part 1): Selma's Around-the-World Flight", 'our-world', ['ks2'], 'lesson', 1),
   v('', 'our-world-part-1-quiz', 'Our World Part 1: Bonus Quiz', 'Our World: Latitude, Longitude and Regions (Part 1): Bonus Quiz, 20 Questions', 'our-world', ['ks2'], 'quiz', 1, 'selmas-around-the-world-flight'),
+  v('', 'aaliyahs-global-spatial-expedition', "Aaliyah's Global Spatial Expedition", "Our World - Latitude, Longitude and Regions (Part 2): Aaliyah's Global Spatial Expedition", 'our-world', ['ks3'], 'lesson', 2),
+  v('', 'our-world-part-2-quiz', 'Our World Part 2: Bonus Quiz', 'Our World - Latitude, Longitude and Regions (Part 2): Bonus Quiz, 20 Questions', 'our-world', ['ks3'], 'quiz', 2, 'aaliyahs-global-spatial-expedition'),
+
+  // Volcanoes, Earthquakes and Plate Tectonics
+  v('', 'selmas-moving-earth-museum', "Selma's Moving Earth Museum", "Volcanoes, Earthquakes and Plate Tectonics (Part 1): Selma's Moving Earth Museum", 'volcanoes-earthquakes-and-plate-tectonics', ['ks2'], 'lesson', 1),
+  v('', 'volcanoes-earthquakes-and-plate-tectonics-part-1-quiz', 'Volcanoes, Earthquakes and Plate Tectonics Part 1: Bonus Quiz', 'Volcanoes, Earthquakes and Plate Tectonics (Part 1): Bonus Quiz, 20 Questions', 'volcanoes-earthquakes-and-plate-tectonics', ['ks2'], 'quiz', 1, 'selmas-moving-earth-museum'),
+  v('', 'aaliyahs-tectonic-hazard-lab', "Aaliyah's Tectonic Hazard Lab", "Volcanoes, Earthquakes and Plate Tectonics (Part 2): Aaliyah's Tectonic Hazard Lab", 'volcanoes-earthquakes-and-plate-tectonics', ['ks3'], 'lesson', 2),
+  v('', 'volcanoes-earthquakes-and-plate-tectonics-part-2-quiz', 'Volcanoes, Earthquakes and Plate Tectonics Part 2: Bonus Quiz', 'Volcanoes, Earthquakes and Plate Tectonics (Part 2): Bonus Quiz, 20 Questions', 'volcanoes-earthquakes-and-plate-tectonics', ['ks3'], 'quiz', 2, 'aaliyahs-tectonic-hazard-lab'),
+
+  // Rivers and the Water Cycle
+  v('', 'selmas-river-expedition', "Selma's River Expedition", "Rivers and the Water Cycle (Part 1): Selma's River Expedition", 'rivers-and-the-water-cycle', ['ks2'], 'lesson', 1),
+  v('', 'rivers-and-the-water-cycle-part-1-quiz', 'Rivers and the Water Cycle Part 1: Bonus Quiz', 'Rivers and the Water Cycle (Part 1): Bonus Quiz, 20 Questions', 'rivers-and-the-water-cycle', ['ks2'], 'quiz', 1, 'selmas-river-expedition'),
+  v('', 'aaliyahs-flood-hydrology-lab', "Aaliyah's Flood Hydrology Lab", "Rivers and the Water Cycle (Part 2): Aaliyah's Flood Hydrology Lab", 'rivers-and-the-water-cycle', ['ks3'], 'lesson', 2),
+  v('', 'rivers-and-the-water-cycle-part-2-quiz', 'Rivers and the Water Cycle Part 2: Bonus Quiz', 'Rivers and the Water Cycle (Part 2): Bonus Quiz, 20 Questions', 'rivers-and-the-water-cycle', ['ks3'], 'quiz', 2, 'aaliyahs-flood-hydrology-lab'),
+
+  // Coasts and Glaciation
+  v('', 'selmas-uk-coastal-voyage', "Selma's UK Coastal Voyage", "Coasts and Glaciation (Part 1): Selma's UK Coastal Voyage", 'coasts-and-glaciation', ['ks2'], 'lesson', 1),
+  v('', 'coasts-and-glaciation-part-1-quiz', 'Coasts and Glaciation Part 1: Bonus Quiz', 'Coasts and Glaciation (Part 1): Bonus Quiz, 20 Questions', 'coasts-and-glaciation', ['ks2'], 'quiz', 1, 'selmas-uk-coastal-voyage'),
+  v('', 'aaliyahs-coastal-and-glacier-survey', "Aaliyah's Coastal & Glacier Survey", "Coasts and Glaciation (Part 2): Aaliyah's Coastal & Glacier Survey", 'coasts-and-glaciation', ['ks3'], 'lesson', 2),
+  v('', 'coasts-and-glaciation-part-2-quiz', 'Coasts and Glaciation Part 2: Bonus Quiz', 'Coasts and Glaciation (Part 2): Bonus Quiz, 20 Questions', 'coasts-and-glaciation', ['ks3'], 'quiz', 2, 'aaliyahs-coastal-and-glacier-survey'),
+
+  // Weather, Climate and Climate Change
+  v('', 'selmas-school-weather-station', "Selma's School Weather Station", "Weather, Climate and Climate Change (Part 1): Selma's School Weather Station", 'weather-climate-and-climate-change', ['ks2'], 'lesson', 1),
+  v('', 'weather-climate-and-climate-change-part-1-quiz', 'Weather, Climate and Climate Change Part 1: Bonus Quiz', 'Weather, Climate and Climate Change (Part 1): Bonus Quiz, 20 Questions', 'weather-climate-and-climate-change', ['ks2'], 'quiz', 1, 'selmas-school-weather-station'),
+  v('', 'aaliyahs-met-office-climate-lab', "Aaliyah's Met Office Climate Lab", "Weather, Climate and Climate Change (Part 2): Aaliyah's Met Office Climate Lab", 'weather-climate-and-climate-change', ['ks3'], 'lesson', 2),
+  v('', 'weather-climate-and-climate-change-part-2-quiz', 'Weather, Climate and Climate Change Part 2: Bonus Quiz', 'Weather, Climate and Climate Change (Part 2): Bonus Quiz, 20 Questions', 'weather-climate-and-climate-change', ['ks3'], 'quiz', 2, 'aaliyahs-met-office-climate-lab'),
+
+  // Biomes and Extreme Deserts
+  v('', 'selmas-world-biomes-expedition', "Selma's World Biomes Expedition", "Biomes and Extreme Deserts (Part 1): Selma's World Biomes Expedition", 'biomes-and-extreme-deserts', ['ks2'], 'lesson', 1),
+  v('', 'biomes-and-extreme-deserts-part-1-quiz', 'Biomes and Extreme Deserts Part 1: Bonus Quiz', 'Biomes and Extreme Deserts (Part 1): Bonus Quiz, 20 Questions', 'biomes-and-extreme-deserts', ['ks2'], 'quiz', 1, 'selmas-world-biomes-expedition'),
+  v('', 'aaliyahs-extreme-desert-lab', "Aaliyah's Extreme Desert Lab", "Biomes and Extreme Deserts (Part 2): Aaliyah's Extreme Desert Lab", 'biomes-and-extreme-deserts', ['ks3'], 'lesson', 2),
+  v('', 'biomes-and-extreme-deserts-part-2-quiz', 'Biomes and Extreme Deserts Part 2: Bonus Quiz', 'Biomes and Extreme Deserts (Part 2): Bonus Quiz, 20 Questions', 'biomes-and-extreme-deserts', ['ks3'], 'quiz', 2, 'aaliyahs-extreme-desert-lab'),
+
+  // Settlements, Land Use and Urbanisation
+  v('', 'selmas-town-and-city-time-machine', "Selma's Town & City Time Machine", "Settlements, Land Use and Urbanisation (Part 1): Selma's Town & City Time Machine", 'settlements-land-use-and-urbanisation', ['ks2'], 'lesson', 1),
+  v('', 'settlements-land-use-and-urbanisation-part-1-quiz', 'Settlements, Land Use and Urbanisation Part 1: Bonus Quiz', 'Settlements, Land Use and Urbanisation (Part 1): Bonus Quiz, 20 Questions', 'settlements-land-use-and-urbanisation', ['ks2'], 'quiz', 1, 'selmas-town-and-city-time-machine'),
+  v('', 'aaliyahs-megacity-futures-lab', "Aaliyah's Megacity Futures Lab", "Settlements, Land Use and Urbanisation (Part 2): Aaliyah's Megacity Futures Lab", 'settlements-land-use-and-urbanisation', ['ks3'], 'lesson', 2),
+  v('', 'settlements-land-use-and-urbanisation-part-2-quiz', 'Settlements, Land Use and Urbanisation Part 2: Bonus Quiz', 'Settlements, Land Use and Urbanisation (Part 2): Bonus Quiz, 20 Questions', 'settlements-land-use-and-urbanisation', ['ks3'], 'quiz', 2, 'aaliyahs-megacity-futures-lab'),
+
+  // Economic Activity, Trade and Development
+  v('', 'selmas-global-trade-workshop', "Selma's Global Trade Workshop", "Economic Activity, Trade and Development (Part 1): Selma's Global Trade Workshop", 'economic-activity-trade-and-development', ['ks2'], 'lesson', 1),
+  v('', 'economic-activity-trade-and-development-part-1-quiz', 'Economic Activity, Trade and Development Part 1: Bonus Quiz', 'Economic Activity, Trade and Development (Part 1): Bonus Quiz, 20 Questions', 'economic-activity-trade-and-development', ['ks2'], 'quiz', 1, 'selmas-global-trade-workshop'),
+  v('', 'aaliyahs-global-economy-lab', "Aaliyah's Global Economy Lab", "Economic Activity, Trade and Development (Part 2): Aaliyah's Global Economy Lab", 'economic-activity-trade-and-development', ['ks3'], 'lesson', 2),
+  v('', 'economic-activity-trade-and-development-part-2-quiz', 'Economic Activity, Trade and Development Part 2: Bonus Quiz', 'Economic Activity, Trade and Development (Part 2): Bonus Quiz, 20 Questions', 'economic-activity-trade-and-development', ['ks3'], 'quiz', 2, 'aaliyahs-global-economy-lab'),
+
+  // Natural Resources and Sustainability
+  v('', 'selmas-eco-resources-quest', "Selma's Eco-Resources Quest", "Natural Resources and Sustainability (Part 1): Selma's Eco-Resources Quest", 'natural-resources-and-sustainability', ['ks2'], 'lesson', 1),
+  v('', 'natural-resources-and-sustainability-part-1-quiz', 'Natural Resources and Sustainability Part 1: Bonus Quiz', 'Natural Resources and Sustainability (Part 1): Bonus Quiz, 20 Questions', 'natural-resources-and-sustainability', ['ks2'], 'quiz', 1, 'selmas-eco-resources-quest'),
+  v('', 'aaliyahs-sustainable-futures-lab', "Aaliyah's Sustainable Futures Lab", "Natural Resources and Sustainability (Part 2): Aaliyah's Sustainable Futures Lab", 'natural-resources-and-sustainability', ['ks3'], 'lesson', 2),
+  v('', 'natural-resources-and-sustainability-part-2-quiz', 'Natural Resources and Sustainability Part 2: Bonus Quiz', 'Natural Resources and Sustainability (Part 2): Bonus Quiz, 20 Questions', 'natural-resources-and-sustainability', ['ks3'], 'quiz', 2, 'aaliyahs-sustainable-futures-lab'),
+
+  // Regions of the World: UK, Europe and Africa
+  v('', 'selmas-uk-and-europe-explorer', "Selma's UK & Europe Explorer", "Regions of the World - UK, Europe and Africa (Part 1): Selma's UK & Europe Explorer", 'regions-uk-europe-and-africa', ['ks2'], 'lesson', 1),
+  v('', 'regions-uk-europe-and-africa-part-1-quiz', 'Regions of the World (UK & Europe) Part 1: Bonus Quiz', 'Regions of the World - UK, Europe and Africa (Part 1): Bonus Quiz, 20 Questions', 'regions-uk-europe-and-africa', ['ks2'], 'quiz', 1, 'selmas-uk-and-europe-explorer'),
+  v('', 'aaliyahs-east-africa-and-kenya-study', "Aaliyah's East Africa & Kenya Study", "Regions of the World - UK, Europe and Africa (Part 2): Aaliyah's East Africa & Kenya Study", 'regions-uk-europe-and-africa', ['ks3'], 'lesson', 2),
+  v('', 'regions-uk-europe-and-africa-part-2-quiz', 'Regions of the World (Africa) Part 2: Bonus Quiz', 'Regions of the World - UK, Europe and Africa (Part 2): Bonus Quiz, 20 Questions', 'regions-uk-europe-and-africa', ['ks3'], 'quiz', 2, 'aaliyahs-east-africa-and-kenya-study'),
+
+  // Regions of the World: The Americas and Asia
+  v('', 'selmas-uk-and-amazon-basin-explorer', "Selma's UK & Amazon Basin Explorer", "Regions of the World - The Americas and Asia (Part 1): Selma's UK & Amazon Basin Explorer", 'regions-the-americas-and-asia', ['ks2'], 'lesson', 1),
+  v('', 'regions-the-americas-and-asia-part-1-quiz', 'Regions of the World (Americas) Part 1: Bonus Quiz', 'Regions of the World - The Americas and Asia (Part 1): Bonus Quiz, 20 Questions', 'regions-the-americas-and-asia', ['ks2'], 'quiz', 1, 'selmas-uk-and-amazon-basin-explorer'),
+  v('', 'aaliyahs-asia-regional-study', "Aaliyah's Asia Regional Study", "Regions of the World - The Americas and Asia (Part 2): Aaliyah's Asia Regional Study", 'regions-the-americas-and-asia', ['ks3'], 'lesson', 2),
+  v('', 'regions-the-americas-and-asia-part-2-quiz', 'Regions of the World (Asia) Part 2: Bonus Quiz', 'Regions of the World - The Americas and Asia (Part 2): Bonus Quiz, 20 Questions', 'regions-the-americas-and-asia', ['ks3'], 'quiz', 2, 'aaliyahs-asia-regional-study'),
 ];
 
 // Newest videos first.
 export const newestFirst: string[] = [
+  'aaliyahs-asia-regional-study', 'selmas-uk-and-amazon-basin-explorer',
+  'aaliyahs-east-africa-and-kenya-study', 'selmas-uk-and-europe-explorer',
+  'aaliyahs-sustainable-futures-lab', 'selmas-eco-resources-quest',
+  'aaliyahs-global-economy-lab', 'selmas-global-trade-workshop',
+  'aaliyahs-megacity-futures-lab', 'selmas-town-and-city-time-machine',
+  'aaliyahs-extreme-desert-lab', 'selmas-world-biomes-expedition',
+  'aaliyahs-met-office-climate-lab', 'selmas-school-weather-station',
+  'aaliyahs-coastal-and-glacier-survey', 'selmas-uk-coastal-voyage',
+  'aaliyahs-flood-hydrology-lab', 'selmas-river-expedition',
+  'aaliyahs-tectonic-hazard-lab', 'selmas-moving-earth-museum',
+  'aaliyahs-global-spatial-expedition',
   'selmas-around-the-world-flight', 'aaliyahs-gis-field-survey', 'selmas-orienteering-adventure',
   'aaliyahs-seed-vault-mission', 'selmas-adaptation-trail', 'seeds-clones-and-spreading-out',
   'selmas-nature-diary', 'aaliyahs-lake-survey', 'selmas-wildlife-garden',

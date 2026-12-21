@@ -1358,6 +1358,384 @@
       "captions": true,
       "duration": 835,
       "ready": true
+    },
+    "152 - Our World - Latitude, Longitude and Regions (Part 2) - Aaliyah's Global Spatial Expedition (KS3)": {
+      "uid": "764cd6db8970b684cf5283b00810a32b",
+      "slug": "aaliyahs-global-spatial-expedition",
+      "title": "Our World - Latitude, Longitude and Regions (Part 2) - Aaliyah's Global Spatial Expedition",
+      "poster": "/posters/aaliyahs-global-spatial-expedition.jpg",
+      "captions": true,
+      "duration": 1507,
+      "ready": true
+    },
+    "153 - Our World - Latitude, Longitude and Regions (Part 2) - Bonus Quiz (KS3)": {
+      "uid": "14d2b24e0dbdd83b5b3ab7c905bfe4f1",
+      "slug": "our-world-part-2-quiz",
+      "title": "Our World - Latitude, Longitude and Regions (Part 2) - Bonus Quiz",
+      "poster": "/posters/our-world-part-2-quiz.jpg",
+      "captions": true,
+      "duration": 856,
+      "ready": true
+    },
+    "154 - Volcanoes, Earthquakes and Plate Tectonics (Part 1) - Selma's Moving Earth Museum (KS2)": {
+      "uid": "e55549acf7acef26090bf220335b3ddb",
+      "slug": "selmas-moving-earth-museum",
+      "title": "Volcanoes, Earthquakes and Plate Tectonics (Part 1) - Selma's Moving Earth Museum",
+      "poster": "/posters/selmas-moving-earth-museum.jpg",
+      "captions": true,
+      "duration": 1285,
+      "ready": true
+    },
+    "155 - Volcanoes, Earthquakes and Plate Tectonics (Part 1) - Bonus Quiz (KS2)": {
+      "uid": "e45ed506a9d502fa0606d513897ba57a",
+      "slug": "volcanoes-earthquakes-and-plate-tectonics-part-1-quiz",
+      "title": "Volcanoes, Earthquakes and Plate Tectonics (Part 1) - Bonus Quiz",
+      "poster": "/posters/volcanoes-earthquakes-and-plate-tectonics-part-1-quiz.jpg",
+      "captions": true,
+      "duration": 864,
+      "ready": true
+    },
+    "156 - Volcanoes, Earthquakes and Plate Tectonics (Part 2) - Aaliyah's Tectonic Hazard Lab (KS3)": {
+      "uid": "7270259618c16e712a30e3461e3f2150",
+      "slug": "aaliyahs-tectonic-hazard-lab",
+      "title": "Volcanoes, Earthquakes and Plate Tectonics (Part 2) - Aaliyah's Tectonic Hazard Lab",
+      "poster": "/posters/aaliyahs-tectonic-hazard-lab.jpg",
+      "captions": true,
+      "duration": 1579,
+      "ready": true
+    },
+    "157 - Volcanoes, Earthquakes and Plate Tectonics (Part 2) - Bonus Quiz (KS3)": {
+      "uid": "44944c668c6ad9f875be5af2e26b0bae",
+      "slug": "volcanoes-earthquakes-and-plate-tectonics-part-2-quiz",
+      "title": "Volcanoes, Earthquakes and Plate Tectonics (Part 2) - Bonus Quiz",
+      "poster": "/posters/volcanoes-earthquakes-and-plate-tectonics-part-2-quiz.jpg",
+      "captions": true,
+      "duration": 959,
+      "ready": true
+    },
+    "158 - Rivers and the Water Cycle (Part 1) - Selma's River Expedition (KS2)": {
+      "uid": "7b88a7284564c08b9523dfceb859b40e",
+      "slug": "selmas-river-expedition",
+      "title": "Rivers and the Water Cycle (Part 1) - Selma's River Expedition",
+      "poster": "/posters/selmas-river-expedition.jpg",
+      "captions": true,
+      "duration": 1289,
+      "ready": true
+    },
+    "159 - Rivers and the Water Cycle (Part 1) - Bonus Quiz (KS2)": {
+      "uid": "02d493d8beca173d34a2060e6cb73b31",
+      "slug": "rivers-and-the-water-cycle-part-1-quiz",
+      "title": "Rivers and the Water Cycle (Part 1) - Bonus Quiz",
+      "poster": "/posters/rivers-and-the-water-cycle-part-1-quiz.jpg",
+      "captions": true,
+      "duration": 812,
+      "ready": true
+    },
+    "160 - Rivers and the Water Cycle (Part 2) - Aaliyah's Flood Hydrology Lab (KS3)": {
+      "uid": "5d627f46c99d4a34bbfa05464c791111",
+      "slug": "aaliyahs-flood-hydrology-lab",
+      "title": "Rivers and the Water Cycle (Part 2) - Aaliyah's Flood Hydrology Lab",
+      "poster": "/posters/aaliyahs-flood-hydrology-lab.jpg",
+      "captions": true,
+      "duration": 1442,
+      "ready": true
+    },
+    "161 - Rivers and the Water Cycle (Part 2) - Bonus Quiz (KS3)": {
+      "uid": "29d541d391fe699dc657d5d9ab570eb7",
+      "slug": "rivers-and-the-water-cycle-part-2-quiz",
+      "title": "Rivers and the Water Cycle (Part 2) - Bonus Quiz",
+      "poster": "/posters/rivers-and-the-water-cycle-part-2-quiz.jpg",
+      "captions": true,
+      "duration": 954,
+      "ready": true
+    },
+    "162 - Coasts and Glaciation (Part 1) - Selma's UK Coastal Voyage (KS2)": {
+      "uid": "06232b2e81d639b60e53a9ff43eedabd",
+      "slug": "selmas-uk-coastal-voyage",
+      "title": "Coasts and Glaciation (Part 1) - Selma's UK Coastal Voyage",
+      "poster": "/posters/selmas-uk-coastal-voyage.jpg",
+      "captions": true,
+      "duration": 1252,
+      "ready": true
+    },
+    "163 - Coasts and Glaciation (Part 1) - Bonus Quiz (KS2)": {
+      "uid": "1d2eaea0d891196bb8ddc9731a57e480",
+      "slug": "coasts-and-glaciation-part-1-quiz",
+      "title": "Coasts and Glaciation (Part 1) - Bonus Quiz",
+      "poster": "/posters/coasts-and-glaciation-part-1-quiz.jpg",
+      "captions": true,
+      "duration": 835,
+      "ready": true
+    },
+    "164 - Coasts and Glaciation (Part 2) - Aaliyah's Coastal & Glacier Survey (KS3)": {
+      "uid": "976b9242608ecdb654d697dc8c7a763b",
+      "slug": "aaliyahs-coastal-and-glacier-survey",
+      "title": "Coasts and Glaciation (Part 2) - Aaliyah's Coastal & Glacier Survey",
+      "poster": "/posters/aaliyahs-coastal-and-glacier-survey.jpg",
+      "captions": true,
+      "duration": 1626,
+      "ready": true
+    },
+    "165 - Coasts and Glaciation (Part 2) - Bonus Quiz (KS3)": {
+      "uid": "54bd2c0845d0e73707f3ea6b571a9bae",
+      "slug": "coasts-and-glaciation-part-2-quiz",
+      "title": "Coasts and Glaciation (Part 2) - Bonus Quiz",
+      "poster": "/posters/coasts-and-glaciation-part-2-quiz.jpg",
+      "captions": true,
+      "duration": 875,
+      "ready": true
+    },
+    "166 - Weather, Climate and Climate Change (Part 1) - Selma's School Weather Station (KS2)": {
+      "uid": "0d7402f3e98cc04eac950c0f8167bfa6",
+      "slug": "selmas-school-weather-station",
+      "title": "Weather, Climate and Climate Change (Part 1) - Selma's School Weather Station",
+      "poster": "/posters/selmas-school-weather-station.jpg",
+      "captions": true,
+      "duration": 1378,
+      "ready": true
+    },
+    "167 - Weather, Climate and Climate Change (Part 1) - Bonus Quiz (KS2)": {
+      "uid": "7a9517f397e05d132fe3d3bbab50fdc0",
+      "slug": "weather-climate-and-climate-change-part-1-quiz",
+      "title": "Weather, Climate and Climate Change (Part 1) - Bonus Quiz",
+      "poster": "/posters/weather-climate-and-climate-change-part-1-quiz.jpg",
+      "captions": true,
+      "duration": 895,
+      "ready": true
+    },
+    "168 - Weather, Climate and Climate Change (Part 2) - Aaliyah's Met Office Climate Lab (KS3)": {
+      "uid": "e222e6b7a0de51da2e6f5e08ccc6f6eb",
+      "slug": "aaliyahs-met-office-climate-lab",
+      "title": "Weather, Climate and Climate Change (Part 2) - Aaliyah's Met Office Climate Lab",
+      "poster": "/posters/aaliyahs-met-office-climate-lab.jpg",
+      "captions": true,
+      "duration": 1769,
+      "ready": true
+    },
+    "169 - Weather, Climate and Climate Change (Part 2) - Bonus Quiz (KS3)": {
+      "uid": "e9dd8b0aab5624289a9f5591819ab558",
+      "slug": "weather-climate-and-climate-change-part-2-quiz",
+      "title": "Weather, Climate and Climate Change (Part 2) - Bonus Quiz",
+      "poster": "/posters/weather-climate-and-climate-change-part-2-quiz.jpg",
+      "captions": true,
+      "duration": 859,
+      "ready": true
+    },
+    "170 - Biomes and Extreme Deserts (Part 1) - Selma's World Biomes Expedition (KS2)": {
+      "uid": "aa2774fce6b30c0fbc14138859b8f1d6",
+      "slug": "selmas-world-biomes-expedition",
+      "title": "Biomes and Extreme Deserts (Part 1) - Selma's World Biomes Expedition",
+      "poster": "/posters/selmas-world-biomes-expedition.jpg",
+      "captions": true,
+      "duration": 1494,
+      "ready": true
+    },
+    "171 - Biomes and Extreme Deserts (Part 1) - Bonus Quiz (KS2)": {
+      "uid": "639fced75d3d79d2f4995782dee717bd",
+      "slug": "biomes-and-extreme-deserts-part-1-quiz",
+      "title": "Biomes and Extreme Deserts (Part 1) - Bonus Quiz",
+      "poster": "/posters/biomes-and-extreme-deserts-part-1-quiz.jpg",
+      "captions": true,
+      "duration": 892,
+      "ready": true
+    },
+    "172 - Biomes and Extreme Deserts (Part 2) - Aaliyah's Extreme Desert Lab (KS3)": {
+      "uid": "a477cfeb22684e5737950d9c9ea72bc9",
+      "slug": "aaliyahs-extreme-desert-lab",
+      "title": "Biomes and Extreme Deserts (Part 2) - Aaliyah's Extreme Desert Lab",
+      "poster": "/posters/aaliyahs-extreme-desert-lab.jpg",
+      "captions": true,
+      "duration": 1618,
+      "ready": true
+    },
+    "173 - Biomes and Extreme Deserts (Part 2) - Bonus Quiz (KS3)": {
+      "uid": "7ffc5e1c330aea9d85f3c0ef7dc4bc41",
+      "slug": "biomes-and-extreme-deserts-part-2-quiz",
+      "title": "Biomes and Extreme Deserts (Part 2) - Bonus Quiz",
+      "poster": "/posters/biomes-and-extreme-deserts-part-2-quiz.jpg",
+      "captions": true,
+      "duration": 985,
+      "ready": true
+    },
+    "174 - Settlements, Land Use and Urbanisation (Part 1) - Selma's Town & City Time Machine (KS2)": {
+      "uid": "5c79b5ef058d27931fe5ae0a6ae6c0f4",
+      "slug": "selmas-town-and-city-time-machine",
+      "title": "Settlements, Land Use and Urbanisation (Part 1) - Selma's Town & City Time Machine",
+      "poster": "/posters/selmas-town-and-city-time-machine.jpg",
+      "captions": true,
+      "duration": 1309,
+      "ready": true
+    },
+    "175 - Settlements, Land Use and Urbanisation (Part 1) - Bonus Quiz (KS2)": {
+      "uid": "01e784e1b1b4111425d733ff477a1209",
+      "slug": "settlements-land-use-and-urbanisation-part-1-quiz",
+      "title": "Settlements, Land Use and Urbanisation (Part 1) - Bonus Quiz",
+      "poster": "/posters/settlements-land-use-and-urbanisation-part-1-quiz.jpg",
+      "captions": true,
+      "duration": 862,
+      "ready": true
+    },
+    "176 - Settlements, Land Use and Urbanisation (Part 2) - Aaliyah's Megacity Futures Lab (KS3)": {
+      "uid": "532020afa4e58a11bfa2a291bd0b6531",
+      "slug": "aaliyahs-megacity-futures-lab",
+      "title": "Settlements, Land Use and Urbanisation (Part 2) - Aaliyah's Megacity Futures Lab",
+      "poster": "/posters/aaliyahs-megacity-futures-lab.jpg",
+      "captions": true,
+      "duration": 1458,
+      "ready": true
+    },
+    "177 - Settlements, Land Use and Urbanisation (Part 2) - Bonus Quiz (KS3)": {
+      "uid": "3f1847dd353f6a63095270afc3e99f9b",
+      "slug": "settlements-land-use-and-urbanisation-part-2-quiz",
+      "title": "Settlements, Land Use and Urbanisation (Part 2) - Bonus Quiz",
+      "poster": "/posters/settlements-land-use-and-urbanisation-part-2-quiz.jpg",
+      "captions": true,
+      "duration": 900,
+      "ready": true
+    },
+    "178 - Economic Activity, Trade and Development (Part 1) - Selma's Global Trade Workshop (KS2)": {
+      "uid": "b4bc8a74851720d29213afe71d009791",
+      "slug": "selmas-global-trade-workshop",
+      "title": "Economic Activity, Trade and Development (Part 1) - Selma's Global Trade Workshop",
+      "poster": "/posters/selmas-global-trade-workshop.jpg",
+      "captions": true,
+      "duration": 1269,
+      "ready": true
+    },
+    "179 - Economic Activity, Trade and Development (Part 1) - Bonus Quiz (KS2)": {
+      "uid": "c3298fa5d9fe22c6ef42cc61f49b6730",
+      "slug": "economic-activity-trade-and-development-part-1-quiz",
+      "title": "Economic Activity, Trade and Development (Part 1) - Bonus Quiz",
+      "poster": "/posters/economic-activity-trade-and-development-part-1-quiz.jpg",
+      "captions": true,
+      "duration": 867,
+      "ready": true
+    },
+    "180 - Economic Activity, Trade and Development (Part 2) - Aaliyah's Global Economy Lab (KS3)": {
+      "uid": "61de8c29d4aec156d9ba53878fb5b729",
+      "slug": "aaliyahs-global-economy-lab",
+      "title": "Economic Activity, Trade and Development (Part 2) - Aaliyah's Global Economy Lab",
+      "poster": "/posters/aaliyahs-global-economy-lab.jpg",
+      "captions": true,
+      "duration": 1421,
+      "ready": true
+    },
+    "181 - Economic Activity, Trade and Development (Part 2) - Bonus Quiz (KS3)": {
+      "uid": "ad646bb1458a681d48e96fb17811fd2f",
+      "slug": "economic-activity-trade-and-development-part-2-quiz",
+      "title": "Economic Activity, Trade and Development (Part 2) - Bonus Quiz",
+      "poster": "/posters/economic-activity-trade-and-development-part-2-quiz.jpg",
+      "captions": true,
+      "duration": 871,
+      "ready": true
+    },
+    "182 - Natural Resources and Sustainability (Part 1) - Selma's Eco-Resources Quest (KS2)": {
+      "uid": "cca7d6a20170baf80ca240095a3bff15",
+      "slug": "selmas-eco-resources-quest",
+      "title": "Natural Resources and Sustainability (Part 1) - Selma's Eco-Resources Quest",
+      "poster": "/posters/selmas-eco-resources-quest.jpg",
+      "captions": true,
+      "duration": 1204,
+      "ready": true
+    },
+    "183 - Natural Resources and Sustainability (Part 1) - Bonus Quiz (KS2)": {
+      "uid": "0237d90053aa639e4f87558524bf6cd6",
+      "slug": "natural-resources-and-sustainability-part-1-quiz",
+      "title": "Natural Resources and Sustainability (Part 1) - Bonus Quiz",
+      "poster": "/posters/natural-resources-and-sustainability-part-1-quiz.jpg",
+      "captions": true,
+      "duration": 801,
+      "ready": true
+    },
+    "184 - Natural Resources and Sustainability (Part 2) - Aaliyah's Sustainable Futures Lab (KS3)": {
+      "uid": "43b954f9f373798efd041976166a4d81",
+      "slug": "aaliyahs-sustainable-futures-lab",
+      "title": "Natural Resources and Sustainability (Part 2) - Aaliyah's Sustainable Futures Lab",
+      "poster": "/posters/aaliyahs-sustainable-futures-lab.jpg",
+      "captions": true,
+      "duration": 1315,
+      "ready": true
+    },
+    "185 - Natural Resources and Sustainability (Part 2) - Bonus Quiz (KS3)": {
+      "uid": "e75c5c840bdc3e71c72dc98716ce99ba",
+      "slug": "natural-resources-and-sustainability-part-2-quiz",
+      "title": "Natural Resources and Sustainability (Part 2) - Bonus Quiz",
+      "poster": "/posters/natural-resources-and-sustainability-part-2-quiz.jpg",
+      "captions": true,
+      "duration": 904,
+      "ready": true
+    },
+    "186 - Regions of the World - UK, Europe and Africa (Part 1) - Selma's UK & Europe Explorer (KS2)": {
+      "uid": "9c7aa8c226021304f9d6770d7f0a1f4b",
+      "slug": "selmas-uk-and-europe-explorer",
+      "title": "Regions of the World - UK, Europe and Africa (Part 1) - Selma's UK & Europe Explorer",
+      "poster": "/posters/selmas-uk-and-europe-explorer.jpg",
+      "captions": true,
+      "duration": 1129,
+      "ready": true
+    },
+    "187 - Regions of the World - UK, Europe and Africa (Part 1) - Bonus Quiz (KS2)": {
+      "uid": "8ae9d2b3698cc8eb439f9746a8cecbbd",
+      "slug": "regions-uk-europe-and-africa-part-1-quiz",
+      "title": "Regions of the World - UK, Europe and Africa (Part 1) - Bonus Quiz",
+      "poster": "/posters/regions-uk-europe-and-africa-part-1-quiz.jpg",
+      "captions": true,
+      "duration": 750,
+      "ready": true
+    },
+    "188 - Regions of the World - UK, Europe and Africa (Part 2) - Aaliyah's East Africa & Kenya Study (KS3)": {
+      "uid": "dd68e9e51c0b1379fb3804ed9f6597e9",
+      "slug": "aaliyahs-east-africa-and-kenya-study",
+      "title": "Regions of the World - UK, Europe and Africa (Part 2) - Aaliyah's East Africa & Kenya Study",
+      "poster": "/posters/aaliyahs-east-africa-and-kenya-study.jpg",
+      "captions": true,
+      "duration": 1258,
+      "ready": true
+    },
+    "189 - Regions of the World - UK, Europe and Africa (Part 2) - Bonus Quiz (KS3)": {
+      "uid": "a18de5656b2750dea5471a134bb74b0a",
+      "slug": "regions-uk-europe-and-africa-part-2-quiz",
+      "title": "Regions of the World - UK, Europe and Africa (Part 2) - Bonus Quiz",
+      "poster": "/posters/regions-uk-europe-and-africa-part-2-quiz.jpg",
+      "captions": true,
+      "duration": 824,
+      "ready": true
+    },
+    "190 - Regions of the World - The Americas and Asia (Part 1) - Selma's UK & Amazon Basin Explorer (KS2)": {
+      "uid": "e48f0b67a1caa0885abefcd3eed5eca2",
+      "slug": "selmas-uk-and-amazon-basin-explorer",
+      "title": "Regions of the World - The Americas and Asia (Part 1) - Selma's UK & Amazon Basin Explorer",
+      "poster": "/posters/selmas-uk-and-amazon-basin-explorer.jpg",
+      "captions": true,
+      "duration": 1169,
+      "ready": true
+    },
+    "191 - Regions of the World - The Americas and Asia (Part 1) - Bonus Quiz (KS2)": {
+      "uid": "fb21a3423bd958e2fa8ae75f24d85d4b",
+      "slug": "regions-the-americas-and-asia-part-1-quiz",
+      "title": "Regions of the World - The Americas and Asia (Part 1) - Bonus Quiz",
+      "poster": "/posters/regions-the-americas-and-asia-part-1-quiz.jpg",
+      "captions": true,
+      "duration": 793,
+      "ready": true
+    },
+    "192 - Regions of the World - The Americas and Asia (Part 2) - Aaliyah's Asia Regional Study (KS3)": {
+      "uid": "383c41f1d7a24308d06bd8cdb891ecb4",
+      "slug": "aaliyahs-asia-regional-study",
+      "title": "Regions of the World - The Americas and Asia (Part 2) - Aaliyah's Asia Regional Study",
+      "poster": "/posters/aaliyahs-asia-regional-study.jpg",
+      "captions": true,
+      "duration": 1238,
+      "ready": true
+    },
+    "193 - Regions of the World - The Americas and Asia (Part 2) - Bonus Quiz (KS3)": {
+      "uid": "18169740d3389f55447c2fd1379242fc",
+      "slug": "regions-the-americas-and-asia-part-2-quiz",
+      "title": "Regions of the World - The Americas and Asia (Part 2) - Bonus Quiz",
+      "poster": "/posters/regions-the-americas-and-asia-part-2-quiz.jpg",
+      "captions": true,
+      "duration": 837,
+      "ready": true
     }
   }
 }
