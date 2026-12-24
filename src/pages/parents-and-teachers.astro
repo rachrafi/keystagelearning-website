@@ -16,7 +16,7 @@ const liveSubjects = subjects.filter((s) => s.live);
   <section>
     <div class="wrap">
       <div class="grownups-grid">
-        <div class="feature"><div class="ico" aria-hidden="true">🎯</div><h3>Curriculum matched</h3><p>Checked against the England National Curriculum for Computing, Science and Geography at KS2 and KS3.</p></div>
+        <div class="feature"><div class="ico" aria-hidden="true">🎯</div><h3>Curriculum matched</h3><p>Checked against the England National Curriculum for Computing, Science, Geography and Citizenship at KS2 and KS3.</p></div>
         <div class="feature"><div class="ico" aria-hidden="true">🛡️</div><h3>Safe by design</h3><p>No ads, no comments and no tracking cookies. Children never need an account.</p></div>
         <div class="feature"><div class="ico" aria-hidden="true">🆓</div><h3>Always free</h3><p>Every lesson is free, at school or at home. Each video has its own short link to share.</p></div>
       </div>
@@ -38,11 +38,11 @@ const liveSubjects = subjects.filter((s) => s.live);
       <div class="feature" style="margin-bottom:32px">
         <div class="ico" aria-hidden="true">📋</div>
         <h3>Curriculum map</h3>
-        <p>See every point of the National Curriculum for Computing, Science and Geography at KS2 and KS3, and exactly which lessons teach it. Each video page also lists the curriculum points it covers.</p>
+        <p>See every point of the National Curriculum for Computing, Science, Geography and Citizenship at KS2 and KS3, and exactly which lessons teach it. Each video page also lists the curriculum points it covers.</p>
         <p style="margin-top:14px"><a class="btn btn-navy" href="/curriculum/">Open the curriculum map</a></p>
       </div>
       <h2>Topic map</h2>
-      <p class="intro">Every topic across Computing, Science and Geography, and the key stages each one covers.</p>
+      <p class="intro">Every topic across Computing, Science, Geography and Citizenship, and the key stages each one covers.</p>
       {liveSubjects.map((s) => {
         const list = topicsFor(s.id);
         return (

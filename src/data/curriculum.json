@@ -6282,5 +6282,809 @@
         "text": "understand, through the use of detailed place-based exemplars at a variety of scales, the key processes in human geography relating to: population and urbanisation; international development; economic activity in the primary, secondary, tertiary and quaternary sectors; and the use of natural resources"
       }
     ]
+  },
+  "selmas-school-council-challenge": {
+    "subject": "citizenship",
+    "stages": [
+      "KS2"
+    ],
+    "summary": "Children take on a School Council Challenge to discover what democracy means, how fair voting and compromise work, how local councils run everyday neighbourhood services, and how young citizens can make their voices heard peacefully. They unpack the ancient Greek origins of democracy (demos + kratos = rule by the people) and contrast it with an autocracy where one ruler decides alone without fair elections. Using a playground-budget vote between a quiet reading bench, a wildlife garden pond and extra football hoops, they follow respectful debate, private secret-ballot voting inside a booth and sealed ballot box, majority decision-making and fair compromise that still listens to minority views. Next, they step outside the school gates to explore how elected local town, borough and city councillors manage everyday public services funded by council tax and national grants — parks, playgrounds, free public libraries, weekly bin and recycling collections, local roads, pavements, zebra crossings, streetlamps, leisure centres and schools. Finally, they travel to the Palace of Westminster in London to see how each constituency elects one Member of Parliament (MP) who holds local surgeries and debates national laws, learn practical peaceful ways children can participate before age 18 (school councils, eco-clubs, polite letters to councillors or MPs, respectful petitions and local volunteering), and connect all three tiers on a UK Civic Ladder (School Council → Local Council → UK Parliament). It covers KS2 Citizenship: understanding democracy, basic local and national institutions, taking part in making rules and recognising community action.",
+    "points": [
+      {
+        "ks": "KS2",
+        "label": "KS2 Preparing to play an active role as citizens",
+        "lead": "Pupils should be taught to",
+        "text": "understand what democracy is, and about the basic institutions that support it locally and nationally"
+      },
+      {
+        "ks": "KS2",
+        "label": "KS2 Preparing to play an active role as citizens",
+        "lead": "Pupils should be taught to",
+        "text": "research, discuss and debate topical issues, problems and events, and learn why and how rules and laws are made and enforced, why different rules are needed in different situations and how to take part in making and changing rules"
+      },
+      {
+        "ks": "KS2",
+        "label": "KS2 Preparing to play an active role as citizens",
+        "lead": "Pupils should be taught to",
+        "text": "recognise the role of voluntary, community and pressure groups and realise the consequences of anti-social and aggressive behaviours on individuals and communities"
+      }
+    ]
+  },
+  "democracy-government-and-the-uk-part-1-quiz": {
+    "subject": "citizenship",
+    "stages": [
+      "KS2"
+    ],
+    "summary": "This 20-question quiz checks understanding of the lesson \"Democracy, Government and the UK (Part 1) - Selma's School Council Challenge (KS2)\", so it covers the same curriculum points as that video.",
+    "points": [
+      {
+        "ks": "KS2",
+        "label": "KS2 Preparing to play an active role as citizens",
+        "lead": "Pupils should be taught to",
+        "text": "understand what democracy is, and about the basic institutions that support it locally and nationally"
+      },
+      {
+        "ks": "KS2",
+        "label": "KS2 Preparing to play an active role as citizens",
+        "lead": "Pupils should be taught to",
+        "text": "research, discuss and debate topical issues, problems and events, and learn why and how rules and laws are made and enforced, why different rules are needed in different situations and how to take part in making and changing rules"
+      },
+      {
+        "ks": "KS2",
+        "label": "KS2 Preparing to play an active role as citizens",
+        "lead": "Pupils should be taught to",
+        "text": "recognise the role of voluntary, community and pressure groups and realise the consequences of anti-social and aggressive behaviours on individuals and communities"
+      }
+    ]
+  },
+  "aaliyahs-democracy-timeline": {
+    "subject": "citizenship",
+    "stages": [
+      "KS3"
+    ],
+    "summary": "Pupils step inside a Constitutional Archive Studio to trace the eight-hundred-year evolution of UK democratic government, unpack Britain's constitutional monarchy, separate the roles of citizens, Parliament, Government and an independent Judiciary, and map devolution across all four UK nations. Building briefly on Part 1 democratic foundations (rule by the people, local councils and Westminster MPs), they trace key milestones from Magna Carta (1215, establishing that even the Monarch is subject to the law) and Simon de Montfort's 1265 early representative Parliament through the 1689 Bill of Rights (parliamentary supremacy over laws and taxes), the 1832 Great Reform Act, Suffragist (Millicent Fawcett) and Suffragette (Emmeline Pankhurst) campaigns winning women's voting rights in 1918 and equal suffrage in 1928, and the 1969 reduction of the voting age to 18. Next, they examine the UK's constitutional monarchy ('the Monarch reigns, but does not rule': ceremonial State Opening, Royal Assent and strict political neutrality paired with peaceful democratic transfers of power), and clearly distinguish the three constitutional branches accountable to citizens: Parliament as legislature (House of Commons, House of Lords and Monarch making and scrutinising laws), Government as executive (Prime Minister and Cabinet proposing budgets and running public departments) and the independent Judiciary (judges and courts upholding the rule of law impartially, including judicial review). Finally, they map post-1998/99 UK devolution across Westminster (reserved UK-wide powers such as defence, foreign affairs, immigration and currency plus England-wide matters alongside Metro Mayors), the Scottish Parliament at Holyrood (Edinburgh), Senedd Cymru (Cardiff) and the power-sharing Northern Ireland Assembly at Stormont (Belfast), and critically evaluate strengths (peaceful change, scrutiny, tailored local policy) alongside ongoing challenges (voter turnout, clarity over tiers and regional balance). It covers KS3 Citizenship: the development of the political system of democratic government in the United Kingdom, including the roles of citizens, Parliament and the monarch.",
+    "points": [
+      {
+        "ks": "KS3",
+        "label": "KS3 Citizenship",
+        "lead": "Democracy and government: pupils should be taught about",
+        "text": "the development of the political system of democratic government in the United Kingdom, including the roles of citizens, Parliament and the monarch"
+      },
+      {
+        "ks": "KS3",
+        "label": "KS3 Citizenship",
+        "lead": "Active citizenship: pupils should be taught about",
+        "text": "the roles played by public institutions and voluntary groups in society, and the ways in which citizens work together to improve their communities, including opportunities to participate in school-based activities"
+      }
+    ]
+  },
+  "democracy-government-and-the-uk-part-2-quiz": {
+    "subject": "citizenship",
+    "stages": [
+      "KS3"
+    ],
+    "summary": "This 20-question quiz checks understanding of the lesson \"Democracy, Government and the UK (Part 2) - Aaliyah's Democracy Timeline (KS3)\", so it covers the same curriculum points as that video.",
+    "points": [
+      {
+        "ks": "KS3",
+        "label": "KS3 Citizenship",
+        "lead": "Democracy and government: pupils should be taught about",
+        "text": "the development of the political system of democratic government in the United Kingdom, including the roles of citizens, Parliament and the monarch"
+      },
+      {
+        "ks": "KS3",
+        "label": "KS3 Citizenship",
+        "lead": "Active citizenship: pupils should be taught about",
+        "text": "the roles played by public institutions and voluntary groups in society, and the ways in which citizens work together to improve their communities, including opportunities to participate in school-based activities"
+      }
+    ]
+  },
+  "selmas-election-day-studio": {
+    "subject": "citizenship",
+    "stages": [
+      "KS2"
+    ],
+    "summary": "Children step into an Election Day Studio to discover how UK elections work from start to finish, why every single vote counts, and what elected Members of Parliament (MPs) actually do once chosen. First, they follow the journey from campaign ideas to an election result: candidates standing for local constituencies, publishing manifestos setting out clear promises, answering residents' questions at public hustings and leafleting fairly, before voters visit a friendly local polling station (checking the electoral register, marking a single cross in a private secret booth, and posting a folded ballot paper into a sealed ballot box) and independent volunteer tellers sort and count every ballot openly on election night with observers watching. Next, they unpack why every single vote genuinely matters — exploring voter turnout, close constituency margins won by only a few dozen votes, formal recounts, and practical ways under-18s participate peacefully right now (mock school elections, researching manifestos, writing polite letters and joining community projects). Finally, they follow a working week in the life of an MP across four core duties (constituency surgeries helping every local resident regardless of how they voted, House of Commons debates on green leather benches, cross-party committee inquiries, and voting through the Aye and No division lobbies) and trace the five-step Election Journey Ladder (Manifestos & Hustings → Polling Station → Transparent Count → MP Elected → Serving & Representing All). It covers KS2 Citizenship: understanding democracy and basic local and national institutions, taking part in making and changing rules, and recognising active community participation.",
+    "points": [
+      {
+        "ks": "KS2",
+        "label": "KS2 Preparing to play an active role as citizens",
+        "lead": "Pupils should be taught to",
+        "text": "understand what democracy is, and about the basic institutions that support it locally and nationally"
+      },
+      {
+        "ks": "KS2",
+        "label": "KS2 Preparing to play an active role as citizens",
+        "lead": "Pupils should be taught to",
+        "text": "research, discuss and debate topical issues, problems and events, and learn why and how rules and laws are made and enforced, why different rules are needed in different situations and how to take part in making and changing rules"
+      },
+      {
+        "ks": "KS2",
+        "label": "KS2 Preparing to play an active role as citizens",
+        "lead": "Pupils should be taught to",
+        "text": "recognise the role of voluntary, community and pressure groups and realise the consequences of anti-social and aggressive behaviours on individuals and communities"
+      }
+    ]
+  },
+  "parliament-elections-and-voting-part-1-quiz": {
+    "subject": "citizenship",
+    "stages": [
+      "KS2"
+    ],
+    "summary": "This 20-question quiz checks understanding of the lesson \"Parliament, Elections and Voting (Part 1) - Selma's Election Day Studio (KS2)\", so it covers the same curriculum points as that video.",
+    "points": [
+      {
+        "ks": "KS2",
+        "label": "KS2 Preparing to play an active role as citizens",
+        "lead": "Pupils should be taught to",
+        "text": "understand what democracy is, and about the basic institutions that support it locally and nationally"
+      },
+      {
+        "ks": "KS2",
+        "label": "KS2 Preparing to play an active role as citizens",
+        "lead": "Pupils should be taught to",
+        "text": "research, discuss and debate topical issues, problems and events, and learn why and how rules and laws are made and enforced, why different rules are needed in different situations and how to take part in making and changing rules"
+      },
+      {
+        "ks": "KS2",
+        "label": "KS2 Preparing to play an active role as citizens",
+        "lead": "Pupils should be taught to",
+        "text": "recognise the role of voluntary, community and pressure groups and realise the consequences of anti-social and aggressive behaviours on individuals and communities"
+      }
+    ]
+  },
+  "aaliyahs-parliament-briefing": {
+    "subject": "citizenship",
+    "stages": [
+      "KS3"
+    ],
+    "summary": "Pupils enter a Parliament Briefing Studio to examine the internal operation of the UK's bicameral Parliament, trace exactly how a Bill becomes an Act of Parliament, and evaluate political parties, General Elections and competing electoral systems with strict political impartiality. Building briefly on Part 1 election foundations, they compare the elected House of Commons (650 constituency MPs on emerald-green benches, Government Front Bench, Backbenchers, His Majesty's Official Opposition and Shadow Cabinet, weekly Prime Minister's Questions across the Dispatch Boxes, and the strictly impartial Speaker) with the appointed revising House of Lords (life peers and non-party crossbenchers bringing specialist expertise who review legislation without permanently blocking financial bills or elected manifesto commitments) alongside cross-party Select Committees that gather expert evidence, question ministers and publish public reports. Next, they follow the complete legislative process from Green Papers (early consultation) and White Papers (firmer policy proposals) through First Reading, Second Reading (debating core principles), Committee Stage (line-by-line clause scrutiny and amendments), Report Stage, Third Reading, House of Lords revision, parliamentary 'Ping-Pong' to agree identical wording, and ceremonial Royal Assent turning a Bill into an enforceable Act of Parliament — alongside Private Members' Bills. Finally, they explore the role of political parties, manifestos, party whips and UK General Elections (650 seats, maximum five-year intervals, 326-seat single-party majority vs hung parliaments, coalitions, minority governments, by-elections, safe seats and marginal seats), and weigh First-Past-the-Post (Westminster: simple single cross, clear 1-to-1 local MP link and decisive majorities vs disproportionate seat-to-vote ratios and safe seats) against Proportional Representation (used in adapted forms at Holyrood, Senedd Cymru and Stormont: closer vote-to-seat fairness vs post-election coalition negotiations and weaker single-constituency links). It covers KS3 Citizenship: the operation of Parliament, including voting and elections, and the role of political parties.",
+    "points": [
+      {
+        "ks": "KS3",
+        "label": "KS3 Citizenship",
+        "lead": "Parliament and elections: pupils should be taught about",
+        "text": "the operation of Parliament, including voting and elections, and the role of political parties"
+      },
+      {
+        "ks": "KS3",
+        "label": "KS3 Citizenship",
+        "lead": "Democracy and government: pupils should be taught about",
+        "text": "the development of the political system of democratic government in the United Kingdom, including the roles of citizens, Parliament and the monarch"
+      }
+    ]
+  },
+  "parliament-elections-and-voting-part-2-quiz": {
+    "subject": "citizenship",
+    "stages": [
+      "KS3"
+    ],
+    "summary": "This 20-question quiz checks understanding of the lesson \"Parliament, Elections and Voting (Part 2) - Aaliyah's Parliament Briefing (KS3)\", so it covers the same curriculum points as that video.",
+    "points": [
+      {
+        "ks": "KS3",
+        "label": "KS3 Citizenship",
+        "lead": "Parliament and elections: pupils should be taught about",
+        "text": "the operation of Parliament, including voting and elections, and the role of political parties"
+      },
+      {
+        "ks": "KS3",
+        "label": "KS3 Citizenship",
+        "lead": "Democracy and government: pupils should be taught about",
+        "text": "the development of the political system of democratic government in the United Kingdom, including the roles of citizens, Parliament and the monarch"
+      }
+    ]
+  },
+  "selmas-rights-charter": {
+    "subject": "citizenship",
+    "stages": [
+      "KS2"
+    ],
+    "summary": "Children open a Rights Charter Workshop to distinguish essential human needs from everyday wants, explore the 1989 United Nations Convention on the Rights of the Child (UNCRC), discover why every right carries a matching responsibility, and practise respectful ways to stand up for fairness. First, they separate basic survival needs (clean drinking water, nutritious food, safe warm shelter, healthcare and schooling) from enjoyable extras and luxuries, seeing how human rights protect universal needs and human dignity from birth without having to be earned, and examine four core UNCRC protections for every child under 18 (Article 28 education, Articles 6/19/24 health and safety, Article 31 play and rest, and Article 12 voice and being heard). Next, they pair everyday rights with matching duties at school (letting classmates focus, listening politely and caring for shared books) and in the neighbourhood (binning litter, helping neighbours and following road safety), learning how to resolve clashing needs calmly through fair compromise such as wearing headphones or taking agreed turns. Finally, they practise four respectful ways to uphold fairness — including classmates left out at playtime as a kind upstander, speaking up promptly to trusted adults (teachers, parents, carers or safeguarding leads) whenever bullying or unsafe behaviour happens, co-creating a Class Rights Charter, and supporting community kindness such as foodbank drives and eco-care — summarised on a Four-Pillar Rights and Responsibilities Charter. It covers KS2 Citizenship: rights, rules and responsibilities at home, school and in the community, resolving conflicting duties fairly, and playing an active role as citizens.",
+    "points": [
+      {
+        "ks": "KS2",
+        "label": "KS2 Rights, rules and responsibilities",
+        "lead": "Pupils should be taught to",
+        "text": "realise that there are different kinds of responsibilities, rights and duties at home, at school and in the community, and that these can sometimes conflict with each other"
+      },
+      {
+        "ks": "KS2",
+        "label": "KS2 Preparing to play an active role as citizens",
+        "lead": "Pupils should be taught to",
+        "text": "research, discuss and debate topical issues, problems and events, and learn why and how rules and laws are made and enforced, why different rules are needed in different situations and how to take part in making and changing rules"
+      },
+      {
+        "ks": "KS2",
+        "label": "KS2 Preparing to play an active role as citizens",
+        "lead": "Pupils should be taught to",
+        "text": "recognise the role of voluntary, community and pressure groups and realise the consequences of anti-social and aggressive behaviours on individuals and communities"
+      }
+    ]
+  },
+  "rights-responsibilities-and-liberties-part-1-quiz": {
+    "subject": "citizenship",
+    "stages": [
+      "KS2"
+    ],
+    "summary": "This 20-question quiz checks understanding of the lesson \"Rights, Responsibilities and Liberties (Part 1) - Selma's Rights Charter (KS2)\", so it covers the same curriculum points as that video.",
+    "points": [
+      {
+        "ks": "KS2",
+        "label": "KS2 Rights, rules and responsibilities",
+        "lead": "Pupils should be taught to",
+        "text": "realise that there are different kinds of responsibilities, rights and duties at home, at school and in the community, and that these can sometimes conflict with each other"
+      },
+      {
+        "ks": "KS2",
+        "label": "KS2 Preparing to play an active role as citizens",
+        "lead": "Pupils should be taught to",
+        "text": "research, discuss and debate topical issues, problems and events, and learn why and how rules and laws are made and enforced, why different rules are needed in different situations and how to take part in making and changing rules"
+      },
+      {
+        "ks": "KS2",
+        "label": "KS2 Preparing to play an active role as citizens",
+        "lead": "Pupils should be taught to",
+        "text": "recognise the role of voluntary, community and pressure groups and realise the consequences of anti-social and aggressive behaviours on individuals and communities"
+      }
+    ]
+  },
+  "aaliyahs-liberty-forum": {
+    "subject": "citizenship",
+    "stages": [
+      "KS3"
+    ],
+    "summary": "Pupils step into a Liberty Forum to investigate the precious civil and political liberties enjoyed by UK citizens, trace modern human rights protections from the 1948 Universal Declaration of Human Rights to the Human Rights Act 1998, analyse how UK law balances competing rights, and examine democratic safeguards in everyday action. Building briefly on Part 1 children's rights and responsibilities foundations, they unpack four interlocking pillars of UK liberty: freedom of expression and a free press without state censorship, freedom of peaceful assembly and association, freedom of thought, conscience and belief, and personal liberty backed by historic habeas corpus protection against arbitrary detention alongside independent fair trials, presumption of innocence and privacy. They trace the post-WWII 1948 UN UDHR (30 global articles) and the 1950 Council of Europe European Convention on Human Rights (separate from the EU, drafted with major UK input) into the UK Human Rights Act 1998 — enabling citizens to defend Convention rights in British courts and binding public authorities (police, councils, schools and the NHS) while preserving Parliamentary sovereignty through Declarations of Incompatibility. Next, they distinguish absolute rights (freedom from torture and slavery — zero exceptions) from qualified rights (expression, assembly and privacy — restricted only when lawful, serving a legitimate public aim and strictly proportionate, such as protecting peaceful pavement marches while keeping ambulance lanes clear and outlawing incitement to violence or defamation). Finally, they explore everyday safeguards — digital privacy and UK GDPR alongside respectful online debate, independent courts, judicial review and free ombudsmen, voluntary charities and trade unions, and an ethical investigative free press — synthesised on a Legal Balance Framework. It covers KS3 Citizenship: the precious liberties enjoyed by the citizens of the United Kingdom.",
+    "points": [
+      {
+        "ks": "KS3",
+        "label": "KS3 Citizenship",
+        "lead": "Justice and the law: pupils should be taught about",
+        "text": "the precious liberties enjoyed by the citizens of the United Kingdom, and the nature of rules and laws and the justice system, including the role of the police and the operation of courts and tribunals"
+      },
+      {
+        "ks": "KS3",
+        "label": "KS3 Citizenship",
+        "lead": "Democracy and government: pupils should be taught about",
+        "text": "the development of the political system of democratic government in the United Kingdom, including the roles of citizens, Parliament and the monarch"
+      },
+      {
+        "ks": "KS3",
+        "label": "KS3 Citizenship",
+        "lead": "Active citizenship: pupils should be taught about",
+        "text": "the roles played by public institutions and voluntary groups in society, and the ways in which citizens work together to improve their communities, including opportunities to participate in school-based activities"
+      }
+    ]
+  },
+  "rights-responsibilities-and-liberties-part-2-quiz": {
+    "subject": "citizenship",
+    "stages": [
+      "KS3"
+    ],
+    "summary": "This 20-question quiz checks understanding of the lesson \"Rights, Responsibilities and Liberties (Part 2) - Aaliyah's Liberty Forum (KS3)\", so it covers the same curriculum points as that video.",
+    "points": [
+      {
+        "ks": "KS3",
+        "label": "KS3 Citizenship",
+        "lead": "Justice and the law: pupils should be taught about",
+        "text": "the precious liberties enjoyed by the citizens of the United Kingdom, and the nature of rules and laws and the justice system, including the role of the police and the operation of courts and tribunals"
+      },
+      {
+        "ks": "KS3",
+        "label": "KS3 Citizenship",
+        "lead": "Democracy and government: pupils should be taught about",
+        "text": "the development of the political system of democratic government in the United Kingdom, including the roles of citizens, Parliament and the monarch"
+      },
+      {
+        "ks": "KS3",
+        "label": "KS3 Citizenship",
+        "lead": "Active citizenship: pupils should be taught about",
+        "text": "the roles played by public institutions and voluntary groups in society, and the ways in which citizens work together to improve their communities, including opportunities to participate in school-based activities"
+      }
+    ]
+  },
+  "selmas-fairness-court": {
+    "subject": "citizenship",
+    "stages": [
+      "KS2"
+    ],
+    "summary": "Children step into a Fairness Court to distinguish everyday school, home and sports rules from national UK laws passed by Parliament, explore four core reasons communities need fair laws, learn why community policing stays separate from impartial judges, and practise peaceful conflict resolution and restorative fairness. First, they compare local rules agreed inside classrooms, playgrounds and families with national laws applying equally to everyone across the country (such as stopping at red lights, wearing seatbelts and not stealing), and unpack four big reasons laws exist: protecting human safety on roads and streets, safeguarding homes, bikes and shared parks, upholding equality under the law so nobody stands above the law, and settling disagreements peacefully without anger. Next, they explore what makes breaking a national law a crime alongside anti-social behaviour, see how community police officers prevent crime, support victims and gather honest evidence, and discover why independent courts and impartial judges listen calmly to both sides without taking favourites. Finally, they practise four calm steps for resolving everyday conflicts — pausing to cool down, listening fairly with calm 'I feel...' statements, making sincere apologies and putting mistakes right (restorative fairness), and seeking help from trained peer mediators or a trusted adult whenever safety is at risk — summarised on a Four-Step Fairness and Justice Guide. It covers KS2 Citizenship: why and how rules and laws are made and enforced, different responsibilities and duties, consequences of anti-social behaviour, and resolving differences peacefully.",
+    "points": [
+      {
+        "ks": "KS2",
+        "label": "KS2 Preparing to play an active role as citizens",
+        "lead": "Pupils should be taught to",
+        "text": "research, discuss and debate topical issues, problems and events, and learn why and how rules and laws are made and enforced, why different rules are needed in different situations and how to take part in making and changing rules"
+      },
+      {
+        "ks": "KS2",
+        "label": "KS2 Rights, rules and responsibilities",
+        "lead": "Pupils should be taught to",
+        "text": "realise that there are different kinds of responsibilities, rights and duties at home, at school and in the community, and that these can sometimes conflict with each other"
+      },
+      {
+        "ks": "KS2",
+        "label": "KS2 Preparing to play an active role as citizens",
+        "lead": "Pupils should be taught to",
+        "text": "recognise the role of voluntary, community and pressure groups and realise the consequences of anti-social and aggressive behaviours on individuals and communities"
+      }
+    ]
+  },
+  "rules-laws-and-the-justice-system-part-1-quiz": {
+    "subject": "citizenship",
+    "stages": [
+      "KS2"
+    ],
+    "summary": "This 20-question quiz checks understanding of the lesson \"Rules, Laws and the Justice System (Part 1) - Selma's Fairness Court (KS2)\", so it covers the same curriculum points as that video.",
+    "points": [
+      {
+        "ks": "KS2",
+        "label": "KS2 Preparing to play an active role as citizens",
+        "lead": "Pupils should be taught to",
+        "text": "research, discuss and debate topical issues, problems and events, and learn why and how rules and laws are made and enforced, why different rules are needed in different situations and how to take part in making and changing rules"
+      },
+      {
+        "ks": "KS2",
+        "label": "KS2 Rights, rules and responsibilities",
+        "lead": "Pupils should be taught to",
+        "text": "realise that there are different kinds of responsibilities, rights and duties at home, at school and in the community, and that these can sometimes conflict with each other"
+      },
+      {
+        "ks": "KS2",
+        "label": "KS2 Preparing to play an active role as citizens",
+        "lead": "Pupils should be taught to",
+        "text": "recognise the role of voluntary, community and pressure groups and realise the consequences of anti-social and aggressive behaviours on individuals and communities"
+      }
+    ]
+  },
+  "aaliyahs-justice-investigation": {
+    "subject": "citizenship",
+    "stages": [
+      "KS3"
+    ],
+    "summary": "Pupils conduct a Justice Investigation to examine the Rule of Law, UK policing and the independent Crown Prosecution Service (CPS), the divide between criminal and civil law, the operation of UK courts, juries and specialist tribunals, and the four statutory aims of sentencing. Building briefly on Part 1 rules-versus-laws foundations, they unpack the Rule of Law (nobody — citizen, police officer, minister or monarch — stands above the law; clear public laws; equal treatment; independent courts; presumption of innocence), note the age of criminal responsibility across the UK (10 in England, Wales and Northern Ireland; 12 in Scotland), and trace key policing safeguards including policing by consent, the police caution, free legal advice and independent CPS charging decisions (applying Evidential and Public Interest tests). Next, they contrast criminal law (offences against society prosecuted by the CPS and proven beyond reasonable doubt) with civil law (private disputes over contracts, faulty goods, tenancy or negligence decided on the balance of probabilities, resulting in damages or court injunctions), alongside Alternative Dispute Resolution such as mediation. They then explore four core tiers of courts and tribunals in England and Wales (noting Scotland and Northern Ireland's historic parallel court systems): Magistrates' Courts (volunteer lay magistrates advised by a legal clerk handling over 90% of criminal cases), Crown Courts (independent judge leading law and sentencing plus a jury of twelve randomly selected citizens deciding the verdict), Youth Courts (ages 10–17, less formal, closed to the public for privacy and focused on preventing reoffending), Specialist Tribunals (employment, benefits and immigration) and the UK Supreme Court in Parliament Square. Finally, they weigh the four core aims of sentencing — public protection and proportionate punishment, deterrence, rehabilitation and reparation / restorative justice — synthesised on a UK Justice System Analytical Pathways Chart. It covers KS3 Citizenship: the nature of rules and laws and the justice system, including the role of the police and the operation of courts and tribunals.",
+    "points": [
+      {
+        "ks": "KS3",
+        "label": "KS3 Citizenship",
+        "lead": "Justice and the law: pupils should be taught about",
+        "text": "the precious liberties enjoyed by the citizens of the United Kingdom, and the nature of rules and laws and the justice system, including the role of the police and the operation of courts and tribunals"
+      },
+      {
+        "ks": "KS3",
+        "label": "KS3 Citizenship",
+        "lead": "Democracy and government: pupils should be taught about",
+        "text": "the development of the political system of democratic government in the United Kingdom, including the roles of citizens, Parliament and the monarch"
+      }
+    ]
+  },
+  "rules-laws-and-the-justice-system-part-2-quiz": {
+    "subject": "citizenship",
+    "stages": [
+      "KS3"
+    ],
+    "summary": "This 20-question quiz checks understanding of the lesson \"Rules, Laws and the Justice System (Part 2) - Aaliyah's Justice Investigation (KS3)\", so it covers the same curriculum points as that video.",
+    "points": [
+      {
+        "ks": "KS3",
+        "label": "KS3 Citizenship",
+        "lead": "Justice and the law: pupils should be taught about",
+        "text": "the precious liberties enjoyed by the citizens of the United Kingdom, and the nature of rules and laws and the justice system, including the role of the police and the operation of courts and tribunals"
+      },
+      {
+        "ks": "KS3",
+        "label": "KS3 Citizenship",
+        "lead": "Democracy and government: pupils should be taught about",
+        "text": "the development of the political system of democratic government in the United Kingdom, including the roles of citizens, Parliament and the monarch"
+      }
+    ]
+  },
+  "selmas-community-action-project": {
+    "subject": "citizenship",
+    "stages": [
+      "KS2"
+    ],
+    "summary": "Children open a Community Action Hub to map the overlapping communities they belong to, compare tax-funded UK public services with independent charities, explore safe volunteering and everyday kindness, and plan a practical school or neighbourhood improvement project step by step. First, they connect four concentric communities — family and home, school and clubs, local neighbourhood and town, and the UK and global community — and distinguish essential public services funded through taxation (NHS hospitals and paramedics, fire and rescue, police, state schools, free public libraries and local council parks) from independent non-profit charities funded by voluntary donations, grants and fundraisers (such as RNLI coastal lifeboat crews, community foodbanks, animal rescue shelters and wildlife trusts). Next, they explore practical ways young citizens and families volunteer safely — supervised park litter-picks with gloves and pickers, planting native pollinator wildflowers, foodbank drives, supervised neighbour kindness and care-home cards, inclusive charity bake sales or sponsored reads, and school eco-clubs and playground buddies. Finally, they walk through four structured steps for leading a real community action project (Spot a Real Need & Ask Others → Make a Safe, Realistic Plan with adult permission and fair team roles → Take Teamwork Action together → Share Results, Thank Helpers & Reflect), summarised on a Four-Step Community Action Guide. It covers KS2 Citizenship: recognising the role of voluntary and community groups, understanding duties in school and the community, and preparing to play an active role as citizens.",
+    "points": [
+      {
+        "ks": "KS2",
+        "label": "KS2 Preparing to play an active role as citizens",
+        "lead": "Pupils should be taught to",
+        "text": "recognise the role of voluntary, community and pressure groups and realise the consequences of anti-social and aggressive behaviours on individuals and communities"
+      },
+      {
+        "ks": "KS2",
+        "label": "KS2 Preparing to play an active role as citizens",
+        "lead": "Pupils should be taught to",
+        "text": "research, discuss and debate topical issues, problems and events, and learn why and how rules and laws are made and enforced, why different rules are needed in different situations and how to take part in making and changing rules"
+      },
+      {
+        "ks": "KS2",
+        "label": "KS2 Rights, rules and responsibilities",
+        "lead": "Pupils should be taught to",
+        "text": "realise that there are different kinds of responsibilities, rights and duties at home, at school and in the community, and that these can sometimes conflict with each other"
+      }
+    ]
+  },
+  "communities-charities-and-active-citizenship-part-1-quiz": {
+    "subject": "citizenship",
+    "stages": [
+      "KS2"
+    ],
+    "summary": "This 20-question quiz checks understanding of the lesson \"Communities, Charities and Active Citizenship (Part 1) - Selma's Community Action Project (KS2)\", so it covers the same curriculum points as that video.",
+    "points": [
+      {
+        "ks": "KS2",
+        "label": "KS2 Preparing to play an active role as citizens",
+        "lead": "Pupils should be taught to",
+        "text": "recognise the role of voluntary, community and pressure groups and realise the consequences of anti-social and aggressive behaviours on individuals and communities"
+      },
+      {
+        "ks": "KS2",
+        "label": "KS2 Preparing to play an active role as citizens",
+        "lead": "Pupils should be taught to",
+        "text": "research, discuss and debate topical issues, problems and events, and learn why and how rules and laws are made and enforced, why different rules are needed in different situations and how to take part in making and changing rules"
+      },
+      {
+        "ks": "KS2",
+        "label": "KS2 Rights, rules and responsibilities",
+        "lead": "Pupils should be taught to",
+        "text": "realise that there are different kinds of responsibilities, rights and duties at home, at school and in the community, and that these can sometimes conflict with each other"
+      }
+    ]
+  },
+  "aaliyahs-civic-action-campaign": {
+    "subject": "citizenship",
+    "stages": [
+      "KS3"
+    ],
+    "summary": "Pupils launch a Civic Action Campaign to investigate the roles of public institutions, registered charities, international NGOs and pressure groups in UK society, evaluate insider and outsider campaigning methods, and apply the four-stage Active Citizenship Inquiry Cycle. Building briefly on Part 1 community and charity foundations, they distinguish statutory tax-funded public institutions (NHS, local councils, state schools and emergency services) from the independent voluntary third sector — Charity Commission-regulated charities meeting the public benefit test (boosted by Gift Aid and governed by volunteer trustees), global humanitarian NGOs, social enterprises, and sectional (e.g. trade unions) versus cause pressure groups that seek to influence policy without standing to form a government. Next, they compare insider campaigning methods (contacting MPs or councillors, submitting evidence to Parliamentary Select Committees, formal consultations, and official UK Parliament e-petitions where 10,000 signatures earn a written Government response and 100,000 are considered for debate) with outsider and grassroots methods (peaceful marches, local press and ethical social media, consumer boycotts and buycotts, fundraising and direct volunteering). Finally, they apply all four stages of the Active Citizenship Inquiry Cycle to a realistic school-gate cycling safety campaign — Research & Gather Balanced Evidence (primary and secondary data, unbiased questions, multiple viewpoints), Plan a SMART Strategy targeting the right decision-maker with risk assessments, Take Responsible Lawful Action, and Evaluate Real Impact honestly (outcomes versus outputs, financial transparency and school-based civic leadership including student councils, eco-committees and the UK Youth Parliament) — synthesised on a Strategic Impact Framework. It covers KS3 Citizenship: the roles played by public institutions and voluntary groups in society, and the ways in which citizens work together to improve their communities, including opportunities to participate in school-based activities.",
+    "points": [
+      {
+        "ks": "KS3",
+        "label": "KS3 Citizenship",
+        "lead": "Active citizenship: pupils should be taught about",
+        "text": "the roles played by public institutions and voluntary groups in society, and the ways in which citizens work together to improve their communities, including opportunities to participate in school-based activities"
+      },
+      {
+        "ks": "KS3",
+        "label": "KS3 Citizenship",
+        "lead": "Democracy and government: pupils should be taught about",
+        "text": "the development of the political system of democratic government in the United Kingdom, including the roles of citizens, Parliament and the monarch"
+      }
+    ]
+  },
+  "communities-charities-and-active-citizenship-part-2-quiz": {
+    "subject": "citizenship",
+    "stages": [
+      "KS3"
+    ],
+    "summary": "This 20-question quiz checks understanding of the lesson \"Communities, Charities and Active Citizenship (Part 2) - Aaliyah's Civic Action Campaign (KS3)\", so it covers the same curriculum points as that video.",
+    "points": [
+      {
+        "ks": "KS3",
+        "label": "KS3 Citizenship",
+        "lead": "Active citizenship: pupils should be taught about",
+        "text": "the roles played by public institutions and voluntary groups in society, and the ways in which citizens work together to improve their communities, including opportunities to participate in school-based activities"
+      },
+      {
+        "ks": "KS3",
+        "label": "KS3 Citizenship",
+        "lead": "Democracy and government: pupils should be taught about",
+        "text": "the development of the political system of democratic government in the United Kingdom, including the roles of citizens, Parliament and the monarch"
+      }
+    ]
+  },
+  "selmas-pocket-money-planner": {
+    "subject": "citizenship",
+    "stages": [
+      "KS2"
+    ],
+    "summary": "Children open a Pocket Money Planner to discover where money comes from, separate essential needs from fun wants, compare cash and digital ways to pay, plan a simple budget with Spend, Save and Share jars, and become smart shoppers who spot good value and stay safe from scams. First, they learn that money does not appear by magic — adults earn wages or salaries through real work, skills and effort (and children may receive gifts or pocket money for chores) — and separate essential needs (nutritious food, clean water, warm coats, sturdy shoes and a safe home) from enjoyable wants (extra sweets, toys and games), understanding that needs always come first. Next, they compare four everyday ways to pay and look after money in the UK: physical cash (pounds and pence), contactless debit cards (which spend real money straight from a bank account), adult-supervised online payments checking for the website padlock, and piggy banks or children's bank savings accounts that protect money and can pay interest. They then build a simple budget balancing money coming in against money going out, split pocket money across the Three-Jar Method (Spend, Save and Share), save steadily week by week toward a bigger goal, and beat impulse buying by pausing and waiting a day. Finally, they learn to judge good value for money by comparing durability and usefulness rather than flashy adverts, watch out for real-money in-app game costs and random loot boxes, close too-good-to-be-true prize scams immediately and tell a trusted adult, and keep bank PINs, card details and passwords strictly private — summarised on a Four-Step Pocket Money Planner. It covers KS2 Citizenship: managing money, looking after money and realising that future wants and needs may be met through saving, alongside personal responsibilities and thoughtful choices.",
+    "points": [
+      {
+        "ks": "KS2",
+        "label": "KS2 Managing money",
+        "lead": "Pupils should be taught to",
+        "text": "look after their money and realise that future wants and needs may be met through saving"
+      },
+      {
+        "ks": "KS2",
+        "label": "KS2 Rights, rules and responsibilities",
+        "lead": "Pupils should be taught to",
+        "text": "realise that there are different kinds of responsibilities, rights and duties at home, at school and in the community, and that these can sometimes conflict with each other"
+      },
+      {
+        "ks": "KS2",
+        "label": "KS2 Preparing to play an active role as citizens",
+        "lead": "Pupils should be taught to",
+        "text": "research, discuss and debate topical issues, problems and events, and learn why and how rules and laws are made and enforced, why different rules are needed in different situations and how to take part in making and changing rules"
+      }
+    ]
+  },
+  "money-budgeting-and-financial-skills-part-1-quiz": {
+    "subject": "citizenship",
+    "stages": [
+      "KS2"
+    ],
+    "summary": "This 20-question quiz checks understanding of the lesson \"Money, Budgeting and Financial Skills (Part 1) - Selma's Pocket Money Planner (KS2)\", so it covers the same curriculum points as that video.",
+    "points": [
+      {
+        "ks": "KS2",
+        "label": "KS2 Managing money",
+        "lead": "Pupils should be taught to",
+        "text": "look after their money and realise that future wants and needs may be met through saving"
+      },
+      {
+        "ks": "KS2",
+        "label": "KS2 Rights, rules and responsibilities",
+        "lead": "Pupils should be taught to",
+        "text": "realise that there are different kinds of responsibilities, rights and duties at home, at school and in the community, and that these can sometimes conflict with each other"
+      },
+      {
+        "ks": "KS2",
+        "label": "KS2 Preparing to play an active role as citizens",
+        "lead": "Pupils should be taught to",
+        "text": "research, discuss and debate topical issues, problems and events, and learn why and how rules and laws are made and enforced, why different rules are needed in different situations and how to take part in making and changing rules"
+      }
+    ]
+  },
+  "aaliyahs-finance-lab": {
+    "subject": "citizenship",
+    "stages": [
+      "KS3"
+    ],
+    "summary": "Pupils step into a Finance Lab to master the functions of money, decode UK payslips and taxation, manage personal budgets and UK bank accounts, compare compound saving with APR borrowing and debt, and protect themselves against financial risks through inflation awareness, insurance, scam defence and UK consumer law. Building briefly on Part 1 pocket-money foundations, they explain how money overcomes barter's 'double coincidence of wants' as a medium of exchange, measure of value and store of value, distinguish Gross Pay (before deductions) from Net take-home pay (after PAYE Income Tax, National Insurance and workplace pension deductions), and trace how taxation pools contributions to fund shared UK public services including the NHS, state schools, roads, emergency services and the State Pension. Next, they structure a personal budget around Net pay — covering fixed essential bills, variable discretionary spending and a 3-to-6-month emergency fund (illustrated by the 50/30/20 guide) — and compare Current Accounts (Direct Debits and Standing Orders) with Savings Accounts and tax-free ISAs protected up to £85,000 per eligible person per UK-authorised bank under the FSCS. They then contrast saving and compound interest (earning interest on earlier interest) against borrowing costs measured by APR (Annual Percentage Rate), weigh manageable planned debt against high-cost problem debt (payday loans, unarranged overdrafts and Buy Now Pay Later traps), understand credit scores, and learn where free, confidential, impartial UK debt help is available (Citizens Advice, StepChange and National Debtline). Finally, they analyse four key risk shields — how inflation erodes cash's purchasing power, how insurance pools affordable premiums (including policy excesses) to cover rare costly losses, how to counter APP and phishing scams (2FA, checking the FCA Register, avoiding money-mule traps and dialling 159), and shopper protections under the UK Consumer Rights Act 2015 (satisfactory quality, fit for purpose, as described, and the 30-day short-term right to reject) alongside the 14-day online cooling-off right — synthesised on a Strategic Toolkit Framework. It covers KS3 Citizenship: the functions and uses of money, the importance and practice of budgeting, and managing risk.",
+    "points": [
+      {
+        "ks": "KS3",
+        "label": "KS3 Citizenship",
+        "lead": "Financial literacy: pupils should be taught about",
+        "text": "the functions and uses of money, the importance and practice of budgeting, and managing risk"
+      },
+      {
+        "ks": "KS3",
+        "label": "KS3 Citizenship",
+        "lead": "Democracy and government: pupils should be taught about",
+        "text": "the development of the political system of democratic government in the United Kingdom, including the roles of citizens, Parliament and the monarch"
+      }
+    ]
+  },
+  "money-budgeting-and-financial-skills-part-2-quiz": {
+    "subject": "citizenship",
+    "stages": [
+      "KS3"
+    ],
+    "summary": "This 20-question quiz checks understanding of the lesson \"Money, Budgeting and Financial Skills (Part 2) - Aaliyah's Finance Lab (KS3)\", so it covers the same curriculum points as that video.",
+    "points": [
+      {
+        "ks": "KS3",
+        "label": "KS3 Citizenship",
+        "lead": "Financial literacy: pupils should be taught about",
+        "text": "the functions and uses of money, the importance and practice of budgeting, and managing risk"
+      },
+      {
+        "ks": "KS3",
+        "label": "KS3 Citizenship",
+        "lead": "Democracy and government: pupils should be taught about",
+        "text": "the development of the political system of democratic government in the United Kingdom, including the roles of citizens, Parliament and the monarch"
+      }
+    ]
+  },
+  "selmas-celebration-of-communities": {
+    "subject": "citizenship",
+    "stages": [
+      "KS2"
+    ],
+    "summary": "Children open a Celebration of Communities to explore personal and shared identities, appreciate Britain's rich mix of four nations, languages, cultures, faiths and beliefs, unpack all four Fundamental British Values, and practise challenging stereotypes, prejudice and unkindness through everyday inclusion. First, they discover that every person holds overlapping identities combining personal hobbies and talents, family heritage and home languages, and school or local neighbourhood pride, and celebrate diversity across England, Scotland, Wales and Northern Ireland — including regional dialects, Welsh, Scottish Gaelic and Irish, vibrant world foods, festivals (Eid, Christmas, Hanukkah, Diwali, Vaisakhi and Burns Night), and diverse faith communities living peacefully side by side. Next, they explore how the four Fundamental British Values — Democracy (fair school and national voting), the Rule of Law (equal safety rules for all), Individual Liberty (making safe personal choices responsibly), and Mutual Respect and Tolerance of those with different faiths and beliefs — help diverse communities live together harmoniously. Finally, they distinguish stereotypes (unfair group generalisations) and prejudice (negative pre-judgement) from getting to know individuals fairly, learn how kind upstanders welcome new classmates and wheelchair users into inclusive play, and practise reporting bullying or exclusion promptly to a trusted adult — summarised on a Four-Step Respect and Inclusion Guide. It covers KS2 Citizenship: community and diversity, appreciating national, regional, religious and ethnic identities in the United Kingdom, shared values and challenging discrimination.",
+    "points": [
+      {
+        "ks": "KS2",
+        "label": "KS2 Community and diversity",
+        "lead": "Pupils should be taught to",
+        "text": "think about the lives of people living in other places and times, and people with different values and customs, and appreciate the range of national, regional, religious and ethnic identities in the United Kingdom"
+      },
+      {
+        "ks": "KS2",
+        "label": "KS2 Rights, rules and responsibilities",
+        "lead": "Pupils should be taught to",
+        "text": "realise that there are different kinds of responsibilities, rights and duties at home, at school and in the community, and that these can sometimes conflict with each other"
+      },
+      {
+        "ks": "KS2",
+        "label": "KS2 Preparing to play an active role as citizens",
+        "lead": "Pupils should be taught to",
+        "text": "recognise the role of voluntary, community and pressure groups and realise the consequences of anti-social and aggressive behaviours on individuals and communities"
+      }
+    ]
+  },
+  "identity-diversity-and-respect-part-1-quiz": {
+    "subject": "citizenship",
+    "stages": [
+      "KS2"
+    ],
+    "summary": "This 20-question quiz checks understanding of the lesson \"Identity, Diversity and Respect (Part 1) - Selma's Celebration of Communities (KS2)\", so it covers the same curriculum points as that video.",
+    "points": [
+      {
+        "ks": "KS2",
+        "label": "KS2 Community and diversity",
+        "lead": "Pupils should be taught to",
+        "text": "think about the lives of people living in other places and times, and people with different values and customs, and appreciate the range of national, regional, religious and ethnic identities in the United Kingdom"
+      },
+      {
+        "ks": "KS2",
+        "label": "KS2 Rights, rules and responsibilities",
+        "lead": "Pupils should be taught to",
+        "text": "realise that there are different kinds of responsibilities, rights and duties at home, at school and in the community, and that these can sometimes conflict with each other"
+      },
+      {
+        "ks": "KS2",
+        "label": "KS2 Preparing to play an active role as citizens",
+        "lead": "Pupils should be taught to",
+        "text": "recognise the role of voluntary, community and pressure groups and realise the consequences of anti-social and aggressive behaviours on individuals and communities"
+      }
+    ]
+  },
+  "aaliyahs-diverse-britain-study": {
+    "subject": "citizenship",
+    "stages": [
+      "KS3"
+    ],
+    "summary": "Pupils conduct a Diverse Britain Study to examine layered national, regional, religious and ethnic identities across the United Kingdom, trace how centuries of migration shaped modern Britain, analyse legal safeguards under the Equality Act 2010, and evaluate practical ways citizens counter prejudice and strengthen community cohesion. Building briefly on Part 1 diversity and Fundamental British Values foundations, they unpack how UK citizens hold overlapping national, regional, heritage, faith and personal identities simultaneously, and trace over two millennia of migration — from Romans, Anglo-Saxons, Vikings, Normans, French Huguenots and Irish communities to the post-1948 Windrush generation and Commonwealth arrivals whose skills helped power the newly created NHS, public transport, industry and modern multicultural British life. Next, they examine the Equality Act 2010 in Great Britain (merging over 100 earlier rules to cover nine protected characteristics across work, education and public services), distinguish direct from indirect discrimination, explain reasonable adjustments for disabled people (wheelchair ramps, hearing loops, accessible formats and extra exam time), and unpack harassment, victimisation, the Public Sector Equality Duty, and hate-crime law alongside safe reporting channels (999, 101, True Vision and safeguarding leads). Finally, they explore how confirmation bias, unconscious bias and scapegoating sustain stereotypes, practise respectful democratic dialogue that critiques ideas without dehumanising people, and examine how shared civic spaces, interfaith dialogue and diverse representation build lasting community cohesion — synthesised on a UK Diversity, Equality and Cohesion Framework. It covers KS3 Citizenship: mutual respect, diverse UK identities, equality law, liberties and community cohesion.",
+    "points": [
+      {
+        "ks": "KS3",
+        "label": "KS3 Citizenship",
+        "lead": "Active citizenship: pupils should be taught about",
+        "text": "the roles played by public institutions and voluntary groups in society, and the ways in which citizens work together to improve their communities, including opportunities to participate in school-based activities"
+      },
+      {
+        "ks": "KS3",
+        "label": "KS3 Citizenship",
+        "lead": "Justice and the law: pupils should be taught about",
+        "text": "the precious liberties enjoyed by the citizens of the United Kingdom, and the nature of rules and laws and the justice system, including the role of the police and the operation of courts and tribunals"
+      },
+      {
+        "ks": "KS3",
+        "label": "KS3 Citizenship",
+        "lead": "Democracy and government: pupils should be taught about",
+        "text": "the development of the political system of democratic government in the United Kingdom, including the roles of citizens, Parliament and the monarch"
+      }
+    ]
+  },
+  "identity-diversity-and-respect-part-2-quiz": {
+    "subject": "citizenship",
+    "stages": [
+      "KS3"
+    ],
+    "summary": "This 20-question quiz checks understanding of the lesson \"Identity, Diversity and Respect (Part 2) - Aaliyah's Diverse Britain Study (KS3)\", so it covers the same curriculum points as that video.",
+    "points": [
+      {
+        "ks": "KS3",
+        "label": "KS3 Citizenship",
+        "lead": "Active citizenship: pupils should be taught about",
+        "text": "the roles played by public institutions and voluntary groups in society, and the ways in which citizens work together to improve their communities, including opportunities to participate in school-based activities"
+      },
+      {
+        "ks": "KS3",
+        "label": "KS3 Citizenship",
+        "lead": "Justice and the law: pupils should be taught about",
+        "text": "the precious liberties enjoyed by the citizens of the United Kingdom, and the nature of rules and laws and the justice system, including the role of the police and the operation of courts and tribunals"
+      },
+      {
+        "ks": "KS3",
+        "label": "KS3 Citizenship",
+        "lead": "Democracy and government: pupils should be taught about",
+        "text": "the development of the political system of democratic government in the United Kingdom, including the roles of citizens, Parliament and the monarch"
+      }
+    ]
+  },
+  "selmas-newsroom-check": {
+    "subject": "citizenship",
+    "stages": [
+      "KS2"
+    ],
+    "summary": "Children open a Newsroom Check to discover how different types of news and media present information, practise distinguishing verified facts from personal opinions, persuasive adverts and unreliable online rumours, learn the golden rules of polite classroom debate, and explore how everyday choices connect citizens across the wider world. First, they survey four everyday media formats — print newspapers and reference books, television and radio broadcasts, educational websites and podcasts, and social media clips — before contrasting checkable facts with subjective opinions, labelled adverts or sponsored promotions, and sensational clickbait rumours that should always be verified with trustworthy sources or a trusted adult before sharing. Next, they practise four habits of respectful debate: active listening, fair turn-taking, backing ideas with clear reasons and evidence, and disagreeing politely by focusing on the idea rather than teasing the person. Finally, they trace global connections through everyday food, clothes and shared climate care, international school friendships and humanitarian charity, and simple responsible choices such as Fairtrade and saving energy — organised onto a Four-Step Newsroom and Global Check. It covers KS2 Citizenship: exploring how the media present information, researching and debating topical issues respectfully, and thinking about lives and global connections around the world.",
+    "points": [
+      {
+        "ks": "KS2",
+        "label": "KS2 Media and critical thinking",
+        "lead": "Pupils should be taught to",
+        "text": "explore how the media present information"
+      },
+      {
+        "ks": "KS2",
+        "label": "KS2 Preparing to play an active role as citizens",
+        "lead": "Pupils should be taught to",
+        "text": "research, discuss and debate topical issues, problems and events, and learn why and how rules and laws are made and enforced, why different rules are needed in different situations and how to take part in making and changing rules"
+      },
+      {
+        "ks": "KS2",
+        "label": "KS2 Community and diversity",
+        "lead": "Pupils should be taught to",
+        "text": "think about the lives of people living in other places and times, and people with different values and customs, and appreciate the range of national, regional, religious and ethnic identities in the United Kingdom"
+      }
+    ]
+  },
+  "media-literacy-debate-and-global-citizenship-part-1-quiz": {
+    "subject": "citizenship",
+    "stages": [
+      "KS2"
+    ],
+    "summary": "This 20-question quiz checks understanding of the lesson \"Media Literacy, Debate and Global Citizenship (Part 1) - Selma's Newsroom Check (KS2)\", so it covers the same curriculum points as that video.",
+    "points": [
+      {
+        "ks": "KS2",
+        "label": "KS2 Media and critical thinking",
+        "lead": "Pupils should be taught to",
+        "text": "explore how the media present information"
+      },
+      {
+        "ks": "KS2",
+        "label": "KS2 Preparing to play an active role as citizens",
+        "lead": "Pupils should be taught to",
+        "text": "research, discuss and debate topical issues, problems and events, and learn why and how rules and laws are made and enforced, why different rules are needed in different situations and how to take part in making and changing rules"
+      },
+      {
+        "ks": "KS2",
+        "label": "KS2 Community and diversity",
+        "lead": "Pupils should be taught to",
+        "text": "think about the lives of people living in other places and times, and people with different values and customs, and appreciate the range of national, regional, religious and ethnic identities in the United Kingdom"
+      }
+    ]
+  },
+  "aaliyahs-media-and-global-summit": {
+    "subject": "citizenship",
+    "stages": [
+      "KS3"
+    ],
+    "summary": "Pupils convene a Media and Global Summit to analyse why a free, independent press strengthens democracy, identify media bias, echo chambers, misinformation and disinformation, practise weighing reliable evidence in reasoned debate, and examine global citizenship alongside international organisations. Building briefly on Part 1 fact-checking, debate and global-connection foundations, they unpack how investigative journalism holds decision-makers to account, contrast independent reporting with state censorship, and examine UK safeguards including Ofcom's statutory broadcast impartiality rules and press standards corrections. Next, they diagnose framing and selection bias, algorithmic echo chambers and filter bubbles, the distinction between accidental misinformation and deliberate disinformation (including manipulated or synthetic media), and lateral-reading verification across multiple independent sources. They then practise weighing primary and peer-reviewed evidence, spotting common logical fallacies (straw-man arguments, ad hominem personal attacks and cherry-picking), and updating viewpoints gracefully when stronger evidence emerges. Finally, they explore global interdependence and international cooperation through the United Nations (General Assembly, Security Council, peacekeeping and UNICEF), the 56-nation Commonwealth, international humanitarian NGOs such as the Red Cross, and shared global challenges including climate, public health and digital safety — synthesised on a KS3 Media, Debate and Global Citizenship Framework. It covers KS3 Citizenship: critical thinking, weighing evidence, debating political and social questions respectfully, democratic accountability, and active global citizenship.",
+    "points": [
+      {
+        "ks": "KS3",
+        "label": "KS3 Citizenship",
+        "lead": "Democracy and government: pupils should be taught about",
+        "text": "the development of the political system of democratic government in the United Kingdom, including the roles of citizens, Parliament and the monarch"
+      },
+      {
+        "ks": "KS3",
+        "label": "KS3 Citizenship",
+        "lead": "Justice and the law: pupils should be taught about",
+        "text": "the precious liberties enjoyed by the citizens of the United Kingdom, and the nature of rules and laws and the justice system, including the role of the police and the operation of courts and tribunals"
+      },
+      {
+        "ks": "KS3",
+        "label": "KS3 Citizenship",
+        "lead": "Active citizenship: pupils should be taught about",
+        "text": "the roles played by public institutions and voluntary groups in society, and the ways in which citizens work together to improve their communities, including opportunities to participate in school-based activities"
+      }
+    ]
+  },
+  "media-literacy-debate-and-global-citizenship-part-2-quiz": {
+    "subject": "citizenship",
+    "stages": [
+      "KS3"
+    ],
+    "summary": "This 20-question quiz checks understanding of the lesson \"Media Literacy, Debate and Global Citizenship (Part 2) - Aaliyah's Media & Global Summit (KS3)\", so it covers the same curriculum points as that video.",
+    "points": [
+      {
+        "ks": "KS3",
+        "label": "KS3 Citizenship",
+        "lead": "Democracy and government: pupils should be taught about",
+        "text": "the development of the political system of democratic government in the United Kingdom, including the roles of citizens, Parliament and the monarch"
+      },
+      {
+        "ks": "KS3",
+        "label": "KS3 Citizenship",
+        "lead": "Justice and the law: pupils should be taught about",
+        "text": "the precious liberties enjoyed by the citizens of the United Kingdom, and the nature of rules and laws and the justice system, including the role of the police and the operation of courts and tribunals"
+      },
+      {
+        "ks": "KS3",
+        "label": "KS3 Citizenship",
+        "lead": "Active citizenship: pupils should be taught about",
+        "text": "the roles played by public institutions and voluntary groups in society, and the ways in which citizens work together to improve their communities, including opportunities to participate in school-based activities"
+      }
+    ]
   }
 }

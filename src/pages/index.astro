@@ -48,7 +48,7 @@ const liveSubjects = subjects.filter((s) => s.live);
     <div class="hero-inner">
       <h1>Key Stage <span>Learning</span></h1>
       <div class="tagline">Fun, clear lessons for every subject</div>
-      <p class="lead">Free video lessons that make tricky ideas click. Join Pengbot, Aaliyah and Selma as they explore Computing, Science, Geography and more.</p>
+      <p class="lead">Free video lessons that make tricky ideas click. Join Pengbot, Aaliyah and Selma as they explore Computing, Science, Geography, Citizenship and more.</p>
       <div class="hero-ctas">
         <a class="btn btn-yellow" href="#stages">Pick your key stage</a>
         <a class="btn btn-ghost" href="/subjects/">Browse subjects</a>
@@ -83,7 +83,7 @@ const liveSubjects = subjects.filter((s) => s.live);
     <div class="wrap">
       <span class="eyebrow">Just added</span>
       <h2>Newest videos</h2>
-      <p class="intro">The latest lessons across Computing, Science and Geography.</p>
+      <p class="intro">The latest lessons across Computing, Science, Geography and Citizenship.</p>
       <div class="video-grid">{newest.map((v) => <VideoCard video={v} showTopic />)}</div>
     </div>
   </section>
@@ -92,7 +92,7 @@ const liveSubjects = subjects.filter((s) => s.live);
     <div class="wrap">
       <span class="eyebrow">What you can learn</span>
       <h2>Subjects</h2>
-      <p class="intro">Computing and IT, Science and Geography are live now, with more subjects on the way.</p>
+      <p class="intro">Computing and IT, Science, Geography and Citizenship are live now, with more subjects on the way.</p>
       <div class="subject-grid">
         {subjects.map((s) => s.live ? (
           <a class="subject live" href={`/${s.id}/`}>

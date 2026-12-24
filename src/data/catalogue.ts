@@ -38,6 +38,8 @@ export const subjects: Subject[] = [
     blurb: 'Matched to the England National Curriculum for Science at KS2 and KS3.' },
   { id: 'geography', name: 'Geography', icon: '🌍', live: true,
     blurb: 'Matched to the England National Curriculum for Geography at KS2 and KS3.' },
+  { id: 'citizenship', name: 'Citizenship', icon: '🏛️', live: true,
+    blurb: 'Matched to the England National Curriculum for Citizenship at KS2 and KS3.' },
   { id: 'maths', name: 'Maths', icon: '➗', live: false, blurb: 'Coming soon' },
 ];
 
@@ -157,6 +159,24 @@ export const topics: Topic[] = [
     blurb: "Comparing the Lake District with Italy's Bay of Naples in Selma's UK & Europe Explorer, then Kenya's Great Rift Valley, altitude climates, Nairobi and innovation in Aaliyah's East Africa & Kenya Study." },
   { id: 'regions-the-americas-and-asia', subject: 'geography', twoPart: true, title: 'Regions of the World: The Americas and Asia',
     blurb: "Comparing the UK with Brazil's Amazon Basin in Selma's UK & Amazon Basin Explorer, then India, China, Russia, the Middle East, Himalayas, monsoons and megacities in Aaliyah's Asia Regional Study." },
+
+  // Citizenship
+  { id: 'democracy-government-and-the-uk', subject: 'citizenship', twoPart: true, title: 'Democracy, Government and the UK',
+    blurb: "Secret ballots, local councils and UK Parliament in Selma's School Council Challenge, then Magna Carta, constitutional monarchy, devolution and separation of powers in Aaliyah's Democracy Timeline." },
+  { id: 'parliament-elections-and-voting', subject: 'citizenship', twoPart: true, title: 'Parliament, Elections and Voting',
+    blurb: "Polling stations, constituencies, MPs and making laws in Selma's Election Day Studio, then political parties, First Past the Post vs proportional systems and scrutiny in Aaliyah's Parliament Briefing." },
+  { id: 'rights-responsibilities-and-liberties', subject: 'citizenship', twoPart: true, title: 'Rights, Responsibilities and Liberties',
+    blurb: "Needs vs wants, UNCRC children's rights and everyday fairness in Selma's Rights Charter, then civil liberties, the Human Rights Act 1998 and balancing freedoms in Aaliyah's Liberty Forum." },
+  { id: 'rules-laws-and-the-justice-system', subject: 'citizenship', twoPart: true, title: 'Rules, Laws and the Justice System',
+    blurb: "Why communities need fair laws, police and judges in Selma's Fairness Court, then criminal vs civil law, UK courts, juries and sentencing aims in Aaliyah's Justice Investigation." },
+  { id: 'communities-charities-and-active-citizenship', subject: 'citizenship', twoPart: true, title: 'Communities, Charities and Active Citizenship',
+    blurb: "Public services, charities, volunteering and school projects in Selma's Community Action Project, then pressure groups, UK e-petitions and campaigning impact in Aaliyah's Civic Action Campaign." },
+  { id: 'money-budgeting-and-financial-skills', subject: 'citizenship', twoPart: true, title: 'Money, Budgeting and Financial Skills',
+    blurb: "Earning, needs vs wants, Three-Jar budgeting and scam safety in Selma's Pocket Money Planner, then payslips, tax, compound interest, APR and consumer rights in Aaliyah's Finance Lab." },
+  { id: 'identity-diversity-and-respect', subject: 'citizenship', twoPart: true, title: 'Identity, Diversity and Respect',
+    blurb: "Personal and shared identities, Britain's diversity and Fundamental British Values in Selma's Celebration of Communities, then migration heritage, the Equality Act 2010 and cohesion in Aaliyah's Diverse Britain Study." },
+  { id: 'media-literacy-debate-and-global-citizenship', subject: 'citizenship', twoPart: true, title: 'Media Literacy, Debate and Global Citizenship',
+    blurb: "Fact vs opinion, online rumours, respectful debate and global ties in Selma's Newsroom Check, then press freedom, bias, logical fallacies, the UN and NGOs in Aaliyah's Media & Global Summit." },
 ];
 
 /** Topics that are written or filmed but not live yet. Shown as "coming soon". */
@@ -481,10 +501,67 @@ export const videos: Video[] = [
   v('', 'regions-the-americas-and-asia-part-1-quiz', 'Regions of the World (Americas) Part 1: Bonus Quiz', 'Regions of the World - The Americas and Asia (Part 1): Bonus Quiz, 20 Questions', 'regions-the-americas-and-asia', ['ks2'], 'quiz', 1, 'selmas-uk-and-amazon-basin-explorer'),
   v('', 'aaliyahs-asia-regional-study', "Aaliyah's Asia Regional Study", "Regions of the World - The Americas and Asia (Part 2): Aaliyah's Asia Regional Study", 'regions-the-americas-and-asia', ['ks3'], 'lesson', 2),
   v('', 'regions-the-americas-and-asia-part-2-quiz', 'Regions of the World (Asia) Part 2: Bonus Quiz', 'Regions of the World - The Americas and Asia (Part 2): Bonus Quiz, 20 Questions', 'regions-the-americas-and-asia', ['ks3'], 'quiz', 2, 'aaliyahs-asia-regional-study'),
+
+  // ---------- CITIZENSHIP ----------
+  // Democracy, Government and the UK
+  v('', 'selmas-school-council-challenge', "Selma's School Council Challenge", "Democracy, Government and the UK (Part 1): Selma's School Council Challenge", 'democracy-government-and-the-uk', ['ks2'], 'lesson', 1),
+  v('', 'democracy-government-and-the-uk-part-1-quiz', 'Democracy, Government and the UK Part 1: Bonus Quiz', 'Democracy, Government and the UK (Part 1): Bonus Quiz, 20 Questions', 'democracy-government-and-the-uk', ['ks2'], 'quiz', 1, 'selmas-school-council-challenge'),
+  v('', 'aaliyahs-democracy-timeline', "Aaliyah's Democracy Timeline", "Democracy, Government and the UK (Part 2): Aaliyah's Democracy Timeline", 'democracy-government-and-the-uk', ['ks3'], 'lesson', 2),
+  v('', 'democracy-government-and-the-uk-part-2-quiz', 'Democracy, Government and the UK Part 2: Bonus Quiz', 'Democracy, Government and the UK (Part 2): Bonus Quiz, 20 Questions', 'democracy-government-and-the-uk', ['ks3'], 'quiz', 2, 'aaliyahs-democracy-timeline'),
+
+  // Parliament, Elections and Voting
+  v('', 'selmas-election-day-studio', "Selma's Election Day Studio", "Parliament, Elections and Voting (Part 1): Selma's Election Day Studio", 'parliament-elections-and-voting', ['ks2'], 'lesson', 1),
+  v('', 'parliament-elections-and-voting-part-1-quiz', 'Parliament, Elections and Voting Part 1: Bonus Quiz', 'Parliament, Elections and Voting (Part 1): Bonus Quiz, 20 Questions', 'parliament-elections-and-voting', ['ks2'], 'quiz', 1, 'selmas-election-day-studio'),
+  v('', 'aaliyahs-parliament-briefing', "Aaliyah's Parliament Briefing", "Parliament, Elections and Voting (Part 2): Aaliyah's Parliament Briefing", 'parliament-elections-and-voting', ['ks3'], 'lesson', 2),
+  v('', 'parliament-elections-and-voting-part-2-quiz', 'Parliament, Elections and Voting Part 2: Bonus Quiz', 'Parliament, Elections and Voting (Part 2): Bonus Quiz, 20 Questions', 'parliament-elections-and-voting', ['ks3'], 'quiz', 2, 'aaliyahs-parliament-briefing'),
+
+  // Rights, Responsibilities and Liberties
+  v('', 'selmas-rights-charter', "Selma's Rights Charter", "Rights, Responsibilities and Liberties (Part 1): Selma's Rights Charter", 'rights-responsibilities-and-liberties', ['ks2'], 'lesson', 1),
+  v('', 'rights-responsibilities-and-liberties-part-1-quiz', 'Rights, Responsibilities and Liberties Part 1: Bonus Quiz', 'Rights, Responsibilities and Liberties (Part 1): Bonus Quiz, 20 Questions', 'rights-responsibilities-and-liberties', ['ks2'], 'quiz', 1, 'selmas-rights-charter'),
+  v('', 'aaliyahs-liberty-forum', "Aaliyah's Liberty Forum", "Rights, Responsibilities and Liberties (Part 2): Aaliyah's Liberty Forum", 'rights-responsibilities-and-liberties', ['ks3'], 'lesson', 2),
+  v('', 'rights-responsibilities-and-liberties-part-2-quiz', 'Rights, Responsibilities and Liberties Part 2: Bonus Quiz', 'Rights, Responsibilities and Liberties (Part 2): Bonus Quiz, 20 Questions', 'rights-responsibilities-and-liberties', ['ks3'], 'quiz', 2, 'aaliyahs-liberty-forum'),
+
+  // Rules, Laws and the Justice System
+  v('', 'selmas-fairness-court', "Selma's Fairness Court", "Rules, Laws and the Justice System (Part 1): Selma's Fairness Court", 'rules-laws-and-the-justice-system', ['ks2'], 'lesson', 1),
+  v('', 'rules-laws-and-the-justice-system-part-1-quiz', 'Rules, Laws and the Justice System Part 1: Bonus Quiz', 'Rules, Laws and the Justice System (Part 1): Bonus Quiz, 20 Questions', 'rules-laws-and-the-justice-system', ['ks2'], 'quiz', 1, 'selmas-fairness-court'),
+  v('', 'aaliyahs-justice-investigation', "Aaliyah's Justice Investigation", "Rules, Laws and the Justice System (Part 2): Aaliyah's Justice Investigation", 'rules-laws-and-the-justice-system', ['ks3'], 'lesson', 2),
+  v('', 'rules-laws-and-the-justice-system-part-2-quiz', 'Rules, Laws and the Justice System Part 2: Bonus Quiz', 'Rules, Laws and the Justice System (Part 2): Bonus Quiz, 20 Questions', 'rules-laws-and-the-justice-system', ['ks3'], 'quiz', 2, 'aaliyahs-justice-investigation'),
+
+  // Communities, Charities and Active Citizenship
+  v('', 'selmas-community-action-project', "Selma's Community Action Project", "Communities, Charities and Active Citizenship (Part 1): Selma's Community Action Project", 'communities-charities-and-active-citizenship', ['ks2'], 'lesson', 1),
+  v('', 'communities-charities-and-active-citizenship-part-1-quiz', 'Communities, Charities and Active Citizenship Part 1: Bonus Quiz', 'Communities, Charities and Active Citizenship (Part 1): Bonus Quiz, 20 Questions', 'communities-charities-and-active-citizenship', ['ks2'], 'quiz', 1, 'selmas-community-action-project'),
+  v('', 'aaliyahs-civic-action-campaign', "Aaliyah's Civic Action Campaign", "Communities, Charities and Active Citizenship (Part 2): Aaliyah's Civic Action Campaign", 'communities-charities-and-active-citizenship', ['ks3'], 'lesson', 2),
+  v('', 'communities-charities-and-active-citizenship-part-2-quiz', 'Communities, Charities and Active Citizenship Part 2: Bonus Quiz', 'Communities, Charities and Active Citizenship (Part 2): Bonus Quiz, 20 Questions', 'communities-charities-and-active-citizenship', ['ks3'], 'quiz', 2, 'aaliyahs-civic-action-campaign'),
+
+  // Money, Budgeting and Financial Skills
+  v('', 'selmas-pocket-money-planner', "Selma's Pocket Money Planner", "Money, Budgeting and Financial Skills (Part 1): Selma's Pocket Money Planner", 'money-budgeting-and-financial-skills', ['ks2'], 'lesson', 1),
+  v('', 'money-budgeting-and-financial-skills-part-1-quiz', 'Money, Budgeting and Financial Skills Part 1: Bonus Quiz', 'Money, Budgeting and Financial Skills (Part 1): Bonus Quiz, 20 Questions', 'money-budgeting-and-financial-skills', ['ks2'], 'quiz', 1, 'selmas-pocket-money-planner'),
+  v('', 'aaliyahs-finance-lab', "Aaliyah's Finance Lab", "Money, Budgeting and Financial Skills (Part 2): Aaliyah's Finance Lab", 'money-budgeting-and-financial-skills', ['ks3'], 'lesson', 2),
+  v('', 'money-budgeting-and-financial-skills-part-2-quiz', 'Money, Budgeting and Financial Skills Part 2: Bonus Quiz', 'Money, Budgeting and Financial Skills (Part 2): Bonus Quiz, 20 Questions', 'money-budgeting-and-financial-skills', ['ks3'], 'quiz', 2, 'aaliyahs-finance-lab'),
+
+  // Identity, Diversity and Respect
+  v('', 'selmas-celebration-of-communities', "Selma's Celebration of Communities", "Identity, Diversity and Respect (Part 1): Selma's Celebration of Communities", 'identity-diversity-and-respect', ['ks2'], 'lesson', 1),
+  v('', 'identity-diversity-and-respect-part-1-quiz', 'Identity, Diversity and Respect Part 1: Bonus Quiz', 'Identity, Diversity and Respect (Part 1): Bonus Quiz, 20 Questions', 'identity-diversity-and-respect', ['ks2'], 'quiz', 1, 'selmas-celebration-of-communities'),
+  v('', 'aaliyahs-diverse-britain-study', "Aaliyah's Diverse Britain Study", "Identity, Diversity and Respect (Part 2): Aaliyah's Diverse Britain Study", 'identity-diversity-and-respect', ['ks3'], 'lesson', 2),
+  v('', 'identity-diversity-and-respect-part-2-quiz', 'Identity, Diversity and Respect Part 2: Bonus Quiz', 'Identity, Diversity and Respect (Part 2): Bonus Quiz, 20 Questions', 'identity-diversity-and-respect', ['ks3'], 'quiz', 2, 'aaliyahs-diverse-britain-study'),
+
+  // Media Literacy, Debate and Global Citizenship
+  v('', 'selmas-newsroom-check', "Selma's Newsroom Check", "Media Literacy, Debate and Global Citizenship (Part 1): Selma's Newsroom Check", 'media-literacy-debate-and-global-citizenship', ['ks2'], 'lesson', 1),
+  v('', 'media-literacy-debate-and-global-citizenship-part-1-quiz', 'Media Literacy, Debate and Global Citizenship Part 1: Bonus Quiz', 'Media Literacy, Debate and Global Citizenship (Part 1): Bonus Quiz, 20 Questions', 'media-literacy-debate-and-global-citizenship', ['ks2'], 'quiz', 1, 'selmas-newsroom-check'),
+  v('', 'aaliyahs-media-and-global-summit', "Aaliyah's Media & Global Summit", "Media Literacy, Debate and Global Citizenship (Part 2): Aaliyah's Media & Global Summit", 'media-literacy-debate-and-global-citizenship', ['ks3'], 'lesson', 2),
+  v('', 'media-literacy-debate-and-global-citizenship-part-2-quiz', 'Media Literacy, Debate and Global Citizenship Part 2: Bonus Quiz', 'Media Literacy, Debate and Global Citizenship (Part 2): Bonus Quiz, 20 Questions', 'media-literacy-debate-and-global-citizenship', ['ks3'], 'quiz', 2, 'aaliyahs-media-and-global-summit'),
 ];
 
 // Newest videos first.
 export const newestFirst: string[] = [
+  'aaliyahs-media-and-global-summit', 'selmas-newsroom-check',
+  'aaliyahs-diverse-britain-study', 'selmas-celebration-of-communities',
+  'aaliyahs-finance-lab', 'selmas-pocket-money-planner',
+  'aaliyahs-civic-action-campaign', 'selmas-community-action-project',
+  'aaliyahs-justice-investigation', 'selmas-fairness-court',
+  'aaliyahs-liberty-forum', 'selmas-rights-charter',
+  'aaliyahs-parliament-briefing', 'selmas-election-day-studio',
+  'aaliyahs-democracy-timeline', 'selmas-school-council-challenge',
   'aaliyahs-asia-regional-study', 'selmas-uk-and-amazon-basin-explorer',
   'aaliyahs-east-africa-and-kenya-study', 'selmas-uk-and-europe-explorer',
   'aaliyahs-sustainable-futures-lab', 'selmas-eco-resources-quest',

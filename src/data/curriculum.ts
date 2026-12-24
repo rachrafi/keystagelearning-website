@@ -1,5 +1,5 @@
 // National Curriculum in England programmes of study (Department for Education)
-// for Computing, Science and Geography.
+// for Computing, Science, Geography and Citizenship.
 // Contains public sector information licensed under the Open Government Licence v3.0.
 //
 // Which videos cover which statements comes from the "National Curriculum.txt" file in each video
@@ -7,7 +7,7 @@
 import data from './curriculum.json';
 import { videoBySlug, type KeyStage, type Video } from './catalogue';
 
-export type CurriculumSubject = 'computing' | 'science' | 'geography';
+export type CurriculumSubject = 'computing' | 'science' | 'geography' | 'citizenship';
 
 export interface SubjectSource {
   id: CurriculumSubject;
@@ -35,12 +35,19 @@ export const SUBJECT_SOURCES: Record<CurriculumSubject, SubjectSource> = {
     source: 'National Curriculum in England: geography programmes of study (Department for Education). Contains public sector information licensed under the Open Government Licence v3.0.',
     url: 'https://www.gov.uk/government/publications/national-curriculum-in-england-geography-programmes-of-study',
   },
+  citizenship: {
+    id: 'citizenship',
+    name: 'Citizenship',
+    source: 'National Curriculum in England: citizenship programmes of study for key stages 3 and 4, and DfE non-statutory Citizenship framework for key stages 1 and 2 (Department for Education). Contains public sector information licensed under the Open Government Licence v3.0.',
+    url: 'https://www.gov.uk/government/publications/national-curriculum-in-england-citizenship-programmes-of-study',
+  },
 };
 
 export const CURRICULUM_SUBJECTS: SubjectSource[] = [
   SUBJECT_SOURCES.computing,
   SUBJECT_SOURCES.science,
   SUBJECT_SOURCES.geography,
+  SUBJECT_SOURCES.citizenship,
 ];
 
 // Keep backwards-compatible exports for Computing.
@@ -138,7 +145,7 @@ function statementFor(subject: CurriculumSubject, p: RawPoint): Statement | null
 }
 
 for (const [slug, raw] of Object.entries(data as Record<string, Raw>)) {
-  const subject: CurriculumSubject = raw.subject === 'science' || raw.subject === 'geography' ? raw.subject : 'computing';
+  const subject: CurriculumSubject = raw.subject === 'science' || raw.subject === 'geography' || raw.subject === 'citizenship' ? raw.subject : 'computing';
   const statements = raw.points
     .map((p) => statementFor(subject, p))
     .filter((s): s is Statement => Boolean(s));

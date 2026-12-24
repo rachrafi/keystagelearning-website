@@ -8,7 +8,7 @@ interface Props {
   active?: string;
   noindex?: boolean;
 }
-const { title, description = 'Free, fun video lessons for KS2, KS3 and GCSE across Computing, Science and Geography.', active = '' } = Astro.props;
+const { title, description = 'Free, fun video lessons for KS2, KS3 and GCSE across Computing, Science, Geography and Citizenship.', active = '' } = Astro.props;
 const fullTitle = title === 'Home' ? 'Key Stage Learning | Fun, clear lessons for KS2, KS3 and GCSE' : `${title} | Key Stage Learning`;
 const canonical = new URL(Astro.url.pathname, Astro.site ?? 'https://www.keystagelearning.org');
 const cur = (k: string) => (active === k ? 'page' : undefined);

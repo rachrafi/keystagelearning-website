@@ -9,12 +9,12 @@ const stages: { ks: KeyStage; title: string; years: string }[] = [
   { ks: 'ks3', title: 'Key Stage 3', years: 'Years 7 to 9' },
 ];
 ---
-<Base title="Curriculum map" description="Every point of the National Curriculum for Computing, Science and Geography at KS2 and KS3, and the Key Stage Learning lessons that teach it." active="parents">
+<Base title="Curriculum map" description="Every point of the National Curriculum for Computing, Science, Geography and Citizenship at KS2 and KS3, and the Key Stage Learning lessons that teach it." active="parents">
   <div class="page-hero">
     <div class="wrap">
       <Crumbs items={[{ label: 'Parents and teachers', href: '/parents-and-teachers/' }, { label: 'Curriculum map' }]} />
       <h1>Curriculum map</h1>
-      <p>Every point of the National Curriculum in England for Computing, Science and Geography at KS2 and KS3, and the lessons that teach it. Many lessons also have a bonus quiz to check understanding.</p>
+      <p>Every point of the National Curriculum in England for Computing, Science, Geography and Citizenship at KS2 and KS3, and the lessons that teach it. Many lessons also have a bonus quiz to check understanding.</p>
       <div class="cta-row" style="margin-top:20px">
         {CURRICULUM_SUBJECTS.map((subj) => (
           <a class="btn btn-ghost" href={`#${subj.id}`}>{subj.name}</a>
